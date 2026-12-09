@@ -1,0 +1,173 @@
+{
+  "C01": {
+    "status": "match",
+    "config": "raw",
+    "paper_line": 6,
+    "completed_n": 5,
+    "completed_run_ids": [
+      "raw-11",
+      "raw-23",
+      "raw-37",
+      "raw-53",
+      "raw-71"
+    ],
+    "mean": "93.91",
+    "sample_sd": "1.18"
+  },
+  "C02": {
+    "status": "conflict",
+    "config": "scaled",
+    "paper_line": 6,
+    "completed_n": 5,
+    "completed_run_ids": [
+      "scaled-11",
+      "scaled-23",
+      "scaled-37",
+      "scaled-53",
+      "scaled-71"
+    ],
+    "mean": "95.02",
+    "sample_sd": "0.25"
+  },
+  "C03": {
+    "status": "insufficient",
+    "config": "raw",
+    "paper_line": 6,
+    "completed_n": 4,
+    "completed_run_ids": [
+      "raw-11",
+      "raw-23",
+      "raw-37",
+      "raw-53"
+    ],
+    "mean": null,
+    "sample_sd": null
+  },
+  "C04": {
+    "status": "match",
+    "config": "scaled",
+    "paper_line": 6,
+    "completed_n": 5,
+    "completed_run_ids": [
+      "scaled-11",
+      "scaled-23",
+      "scaled-37",
+      "scaled-53",
+      "scaled-71"
+    ],
+    "mean": "95.0",
+    "sample_sd": "0.3"
+  },
+  "C05": {
+    "status": "conflict",
+    "config": "raw",
+    "paper_line": 6,
+    "completed_n": 5,
+    "completed_run_ids": [
+      "raw-11",
+      "raw-23",
+      "raw-37",
+      "raw-53",
+      "raw-71"
+    ],
+    "mean": "93.91",
+    "sample_sd": "1.18"
+  },
+  "C06": {
+    "status": "insufficient",
+    "config": "scaled",
+    "paper_line": 6,
+    "completed_n": 4,
+    "completed_run_ids": [
+      "scaled-11",
+      "scaled-23",
+      "scaled-37",
+      "scaled-53"
+    ],
+    "mean": null,
+    "sample_sd": null
+  },
+  "C07": {
+    "status": "match",
+    "config": "scaled",
+    "paper_line": 6,
+    "completed_n": 5,
+    "completed_run_ids": [
+      "scaled-11",
+      "scaled-23",
+      "scaled-37",
+      "scaled-53",
+      "scaled-71"
+    ],
+    "mean": "95.02",
+    "sample_sd": "0.25"
+  },
+  "C08": {
+    "status": "conflict",
+    "config": "raw",
+    "paper_line": 6,
+    "completed_n": 5,
+    "completed_run_ids": [
+      "raw-11",
+      "raw-23",
+      "raw-37",
+      "raw-53",
+      "raw-71"
+    ],
+    "mean": "93.91",
+    "sample_sd": "1.18"
+  },
+  "C09": {
+    "status": "insufficient",
+    "config": "raw",
+    "paper_line": 6,
+    "completed_n": 4,
+    "completed_run_ids": [
+      "raw-11",
+      "raw-23",
+      "raw-37",
+      "raw-53"
+    ],
+    "mean": null,
+    "sample_sd": null
+  },
+  "C10": {
+    "status": "match",
+    "config": "raw",
+    "paper_line": 6,
+    "completed_n": 5,
+    "completed_run_ids": [
+      "raw-11",
+      "raw-23",
+      "raw-37",
+      "raw-53",
+      "raw-71"
+    ],
+    "mean": "93.9",
+    "sample_sd": "1.2"
+  },
+  "C11": {
+    "status": "conflict",
+    "config": "scaled",
+    "paper_line": 6,
+    "completed_n": 5,
+    "completed_run_ids": [
+      "scaled-11",
+      "scaled-23",
+      "scaled-37",
+      "scaled-53",
+      "scaled-71"
+    ],
+    "mean": "95.02",
+    "sample_sd": "0.25"
+  },
+  "C12": {
+    "status": "insufficient",
+    "config": "scaled",
+    "paper_line": 6,
+    "completed_n": 0,
+    "completed_run_ids": [],
+    "mean": null,
+    "sample_sd": null
+  }
+}

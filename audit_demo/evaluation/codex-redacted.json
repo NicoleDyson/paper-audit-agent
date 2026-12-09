@@ -1,0 +1,69 @@
+{
+  "host": "Codex CLI",
+  "version": "codex-cli 0.175.0",
+  "model": "gpt-6.2-sol",
+  "arm": "project",
+  "cases": [
+    "T01"
+  ],
+  "selection": null,
+  "elapsed_seconds": 50.33,
+  "source": "real authenticated codex exec; locally approved projection",
+  "codex": {
+    "pid": 29252,
+    "exit_code": 0,
+    "timed_out": false,
+    "active_before_cleanup": 0,
+    "active_after_cleanup": 0
+  },
+  "mcp_events": [
+    {
+      "server": "paper_audit",
+      "tool": "audit_table",
+      "status": "completed"
+    }
+  ],
+  "service_receipts": [
+    {
+      "event": "bridge_start",
+      "pid": 24916
+    },
+    {
+      "event": "audit",
+      "case": "T01",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 18160,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    }
+  ],
+  "answer": {
+    "findings": [
+      {
+        "case": "T01",
+        "status": "conflict",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "table_line": 6,
+        "refs": [
+          "run-01@7",
+          "run-02@8",
+          "run-03@9",
+          "run-04@10",
+          "run-05@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ],
+    "question": null
+  }
+}

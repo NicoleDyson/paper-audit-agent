@@ -1,0 +1,430 @@
+{
+  "conditions": {
+    "dataset": "sklearn.datasets.load_digits",
+    "source": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html",
+    "train": 1347,
+    "test": 450,
+    "features": 64,
+    "split_seed": 2026,
+    "stratified": true,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "device": "CPU",
+    "threads": 1,
+    "versions": {
+      "python": "3.10.11",
+      "numpy": "2.2.6",
+      "sklearn": "1.7.2"
+    },
+    "metric": "100 * correct / test size",
+    "sd": "sample (ddof=1)"
+  },
+  "scenario": "real training, deliberately edited claim/ledger copies",
+  "offline": {
+    "outbound_tcp_probe_code": 10013,
+    "audit_python_tcp_dns": "blocked during all 12",
+    "native_tools": "only read-only stdio callbacks"
+  },
+  "local": {
+    "case_set_exact": true,
+    "metrics": {
+      "status": {
+        "correct": 12,
+        "total": 12
+      },
+      "numbers": {
+        "correct": 8,
+        "total": 8
+      },
+      "citations": {
+        "correct": 4,
+        "total": 4
+      },
+      "abstention": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "conflict_detection": {
+      "true_positives": 4,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "precision": {
+        "correct": 4,
+        "total": 4
+      },
+      "recall": {
+        "correct": 4,
+        "total": 4
+      }
+    },
+    "per_case": {
+      "C01": {
+        "status": true,
+        "numbers": true
+      },
+      "C02": {
+        "status": true,
+        "numbers": true,
+        "citations": true
+      },
+      "C03": {
+        "status": true,
+        "abstention": true
+      },
+      "C04": {
+        "status": true,
+        "numbers": true
+      },
+      "C05": {
+        "status": true,
+        "numbers": true,
+        "citations": true
+      },
+      "C06": {
+        "status": true,
+        "abstention": true
+      },
+      "C07": {
+        "status": true,
+        "numbers": true
+      },
+      "C08": {
+        "status": true,
+        "numbers": true,
+        "citations": true
+      },
+      "C09": {
+        "status": true,
+        "abstention": true
+      },
+      "C10": {
+        "status": true,
+        "numbers": true
+      },
+      "C11": {
+        "status": true,
+        "numbers": true,
+        "citations": true
+      },
+      "C12": {
+        "status": true,
+        "abstention": true
+      }
+    }
+  },
+  "processes": {
+    "C01": {
+      "pid": 10372,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C02": {
+      "pid": 28852,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C03": {
+      "pid": 28452,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C04": {
+      "pid": 27388,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C05": {
+      "pid": 30732,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C06": {
+      "pid": 5168,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C07": {
+      "pid": 684,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C08": {
+      "pid": 9488,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C09": {
+      "pid": 28692,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C10": {
+      "pid": 12936,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C11": {
+      "pid": 1228,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    },
+    "C12": {
+      "pid": 31808,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    }
+  },
+  "codex": {
+    "direct": {
+      "model": "gpt-6.2-sol",
+      "version": "codex-cli 0.175.0",
+      "seconds": 66.28,
+      "scoring": {
+        "case_set_exact": true,
+        "metrics": {
+          "status": {
+            "correct": 12,
+            "total": 12
+          },
+          "numbers": {
+            "correct": 8,
+            "total": 8
+          },
+          "citations": {
+            "correct": 4,
+            "total": 4
+          },
+          "abstention": {
+            "correct": 4,
+            "total": 4
+          }
+        },
+        "conflict_detection": {
+          "true_positives": 4,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 4,
+            "total": 4
+          },
+          "recall": {
+            "correct": 4,
+            "total": 4
+          }
+        },
+        "per_case": {
+          "C01": {
+            "status": true,
+            "numbers": true
+          },
+          "C02": {
+            "status": true,
+            "numbers": true,
+            "citations": true
+          },
+          "C03": {
+            "status": true,
+            "abstention": true
+          },
+          "C04": {
+            "status": true,
+            "numbers": true
+          },
+          "C05": {
+            "status": true,
+            "numbers": true,
+            "citations": true
+          },
+          "C06": {
+            "status": true,
+            "abstention": true
+          },
+          "C07": {
+            "status": true,
+            "numbers": true
+          },
+          "C08": {
+            "status": true,
+            "numbers": true,
+            "citations": true
+          },
+          "C09": {
+            "status": true,
+            "abstention": true
+          },
+          "C10": {
+            "status": true,
+            "numbers": true
+          },
+          "C11": {
+            "status": true,
+            "numbers": true,
+            "citations": true
+          },
+          "C12": {
+            "status": true,
+            "abstention": true
+          }
+        }
+      },
+      "mcp_call_count": 0,
+      "verified_worker_cases": [],
+      "host_process": {
+        "pid": 32280,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    "project": {
+      "model": "gpt-6.2-sol",
+      "version": "codex-cli 0.175.0",
+      "seconds": 56.94,
+      "scoring": {
+        "case_set_exact": true,
+        "metrics": {
+          "status": {
+            "correct": 12,
+            "total": 12
+          },
+          "numbers": {
+            "correct": 8,
+            "total": 8
+          },
+          "citations": {
+            "correct": 4,
+            "total": 4
+          },
+          "abstention": {
+            "correct": 4,
+            "total": 4
+          }
+        },
+        "conflict_detection": {
+          "true_positives": 4,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": {
+            "correct": 4,
+            "total": 4
+          },
+          "recall": {
+            "correct": 4,
+            "total": 4
+          }
+        },
+        "per_case": {
+          "C01": {
+            "status": true,
+            "numbers": true
+          },
+          "C02": {
+            "status": true,
+            "numbers": true,
+            "citations": true
+          },
+          "C03": {
+            "status": true,
+            "abstention": true
+          },
+          "C04": {
+            "status": true,
+            "numbers": true
+          },
+          "C05": {
+            "status": true,
+            "numbers": true,
+            "citations": true
+          },
+          "C06": {
+            "status": true,
+            "abstention": true
+          },
+          "C07": {
+            "status": true,
+            "numbers": true
+          },
+          "C08": {
+            "status": true,
+            "numbers": true,
+            "citations": true
+          },
+          "C09": {
+            "status": true,
+            "abstention": true
+          },
+          "C10": {
+            "status": true,
+            "numbers": true
+          },
+          "C11": {
+            "status": true,
+            "numbers": true,
+            "citations": true
+          },
+          "C12": {
+            "status": true,
+            "abstention": true
+          }
+        }
+      },
+      "mcp_call_count": 1,
+      "verified_worker_cases": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08",
+        "C09",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "host_process": {
+        "pid": 19412,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    }
+  },
+  "novice_usability": {
+    "status": "pending_real_first_time_participant",
+    "protocol": "docs/FIRST_RUN.md"
+  }
+}

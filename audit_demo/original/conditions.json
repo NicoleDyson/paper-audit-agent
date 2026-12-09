@@ -1,0 +1,25 @@
+{
+  "dataset": "sklearn.datasets.load_digits",
+  "source": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html",
+  "train": 1347,
+  "test": 450,
+  "features": 64,
+  "split_seed": 2026,
+  "stratified": true,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "device": "CPU",
+  "threads": 1,
+  "versions": {
+    "python": "3.10.11",
+    "numpy": "2.2.6",
+    "sklearn": "1.7.2"
+  },
+  "metric": "100 * correct / test size",
+  "sd": "sample (ddof=1)"
+}

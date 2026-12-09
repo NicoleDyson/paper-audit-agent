@@ -1,0 +1,12 @@
+{
+  "estimator": "SGDClassifier",
+  "parameters": {
+    "loss": "log_loss",
+    "alpha": 0.0001,
+    "max_iter": 20,
+    "tol": null,
+    "random_state": 71
+  },
+  "standardize": false,
+  "split_seed": 2026
+}

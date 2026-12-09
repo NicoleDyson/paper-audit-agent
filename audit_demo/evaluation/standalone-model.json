@@ -1,0 +1,47 @@
+{
+  "result": {
+    "candidates": [
+      "raw",
+      "scaled"
+    ],
+    "case": "Q01",
+    "computed": null,
+    "evidence": [],
+    "paper": {
+      "expected_n": 5,
+      "file": "table.tex",
+      "line": 6,
+      "mean": "95.02",
+      "row": "SGD",
+      "sample_sd": "0.25",
+      "table_id": "tab:ablation",
+      "unit": "percent"
+    },
+    "question": "Which experiment configuration did the author intend?",
+    "status": "needs_choice"
+  },
+  "runtime": "ARIS ConversationRuntime",
+  "policy": "codex",
+  "actions": [
+    "find_evidence",
+    "ask_author"
+  ],
+  "iterations": 3,
+  "worker": {
+    "pid": 29388,
+    "exit_code": 0,
+    "timed_out": false,
+    "active_before_cleanup": 0,
+    "active_after_cleanup": 0
+  },
+  "planner_processes": [
+    {
+      "pid": 29912,
+      "exit_code": 0,
+      "timed_out": false,
+      "active_before_cleanup": 0,
+      "active_after_cleanup": 0
+    }
+  ],
+  "model": "gpt-6.2-sol"
+}

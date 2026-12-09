@@ -1,0 +1,133 @@
+{
+  "host": "Codex CLI",
+  "version": "codex-cli 0.175.0",
+  "model": "gpt-6.2-sol",
+  "arm": "project",
+  "cases": [
+    "C02",
+    "C03",
+    "Q01"
+  ],
+  "selection": null,
+  "elapsed_seconds": 69.22,
+  "source": "real authenticated codex exec; public demo approval",
+  "codex": {
+    "pid": 18896,
+    "exit_code": 0,
+    "timed_out": false,
+    "active_before_cleanup": 0,
+    "active_after_cleanup": 0
+  },
+  "mcp_events": [
+    {
+      "server": "paper_audit",
+      "tool": "audit_table",
+      "status": "completed"
+    }
+  ],
+  "service_receipts": [
+    {
+      "event": "bridge_start",
+      "pid": 29600
+    },
+    {
+      "event": "audit",
+      "case": "C02",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 8292,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C03",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 12036,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "Q01",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "ask_author"
+      ],
+      "worker": {
+        "pid": 31264,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    }
+  ],
+  "answer": {
+    "findings": [
+      {
+        "case": "C02",
+        "status": "conflict",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "table_line": 6,
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "C03",
+        "status": "insufficient",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 6,
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5"
+        ],
+        "missing_seeds": [
+          71
+        ],
+        "candidates": []
+      },
+      {
+        "case": "Q01",
+        "status": "needs_choice",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 6,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "raw",
+          "scaled"
+        ]
+      }
+    ],
+    "question": "Which configuration did you intend for Q01’s SGD row on table line 6, raw or scaled?"
+  }
+}

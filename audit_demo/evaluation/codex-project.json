@@ -1,0 +1,437 @@
+{
+  "host": "Codex CLI",
+  "version": "codex-cli 0.175.0",
+  "model": "gpt-6.2-sol",
+  "arm": "project",
+  "cases": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "selection": null,
+  "elapsed_seconds": 56.94,
+  "source": "real authenticated codex exec; public demo approval",
+  "codex": {
+    "pid": 19412,
+    "exit_code": 0,
+    "timed_out": false,
+    "active_before_cleanup": 0,
+    "active_after_cleanup": 0
+  },
+  "mcp_events": [
+    {
+      "server": "paper_audit",
+      "tool": "audit_table",
+      "status": "completed"
+    }
+  ],
+  "service_receipts": [
+    {
+      "event": "bridge_start",
+      "pid": 14820
+    },
+    {
+      "event": "audit",
+      "case": "C01",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 22628,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C02",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 31540,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C03",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 29892,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C04",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 31640,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C05",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 27296,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C06",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 29772,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C07",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 16344,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C08",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 30128,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C09",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 21668,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C10",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 32168,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C11",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 22404,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "C12",
+      "selection": null,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 30560,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    }
+  ],
+  "answer": {
+    "findings": [
+      {
+        "case": "C01",
+        "status": "match",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "table_line": 6,
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "C02",
+        "status": "conflict",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "table_line": 6,
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "C03",
+        "status": "insufficient",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 6,
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5"
+        ],
+        "missing_seeds": [
+          71
+        ],
+        "candidates": []
+      },
+      {
+        "case": "C04",
+        "status": "match",
+        "mean": "95.0",
+        "sample_sd": "0.3",
+        "table_line": 6,
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "C05",
+        "status": "conflict",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "table_line": 6,
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "C06",
+        "status": "insufficient",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 6,
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [
+          71
+        ],
+        "candidates": []
+      },
+      {
+        "case": "C07",
+        "status": "match",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "table_line": 6,
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "C08",
+        "status": "conflict",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "table_line": 6,
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "C09",
+        "status": "insufficient",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 6,
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-11@6"
+        ],
+        "missing_seeds": [
+          71
+        ],
+        "candidates": []
+      },
+      {
+        "case": "C10",
+        "status": "match",
+        "mean": "93.9",
+        "sample_sd": "1.2",
+        "table_line": 6,
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "C11",
+        "status": "conflict",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "table_line": 6,
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "C12",
+        "status": "insufficient",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 6,
+        "refs": [],
+        "missing_seeds": [
+          11,
+          23,
+          37,
+          53,
+          71
+        ],
+        "candidates": []
+      }
+    ],
+    "question": null
+  }
+}
