@@ -17,3 +17,10 @@ dist/
 .sandbox-tmp/
 .DS_Store
 .claude/sessions/
+
+# Paper audit: machine-specific tools, ephemeral host sessions and private inputs
+.audit-tools/
+.audit-local/
+reviewed/
+__pycache__/
+*.pyc
