@@ -212,7 +212,7 @@ def main():
                     print(finding_text(finding))
                     paper = papers.get(finding["case"])
                     if paper:
-                        print(f'  原稿：{paper["variant"]}，{paper["mean"]} ± {paper["sample_sd"]}%。\n')
+                        print(f"  原稿：{paper['variant']}，{paper['mean']} ± {paper['sample_sd']}%。\n")
                 print(
                     f"\nCodex：{result['version']}；工具调用 {len(result['mcp_events'])} 次；本次进程树剩余 {result['codex']['active_after_cleanup']}。"
                 )

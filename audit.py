@@ -6,6 +6,10 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 if __name__ == "__main__":
+    # Codex consumes piped UTF-8 even on Windows installations using a legacy code page.
+    for stream in (sys.stdout, sys.stderr):
+        if not stream.isatty():
+            stream.reconfigure(encoding="utf-8")
     if sys.argv[1:] == ["prepare"]:
         from audit_scripts.train import train
         from audit_scripts.cases import build
