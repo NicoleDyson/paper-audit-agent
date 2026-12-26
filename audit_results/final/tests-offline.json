@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-26T11:43:24.984389+00:00",
+  "offline_only": true,
+  "tests_run": 35,
+  "passed": 33,
+  "skipped": [
+    {
+      "test": "test_audit.TableAuditTests.test_stdio_contract_and_scoped_cases",
+      "reason": "offline-only suite: Windows MCP SDK requires local asyncio sockets"
+    },
+    {
+      "test": "test_table.TableTests.test_private_mcp_whole_table_revocation_and_no_leaks",
+      "reason": "requires local asyncio sockets on Windows"
+    }
+  ],
+  "failures": [],
+  "errors": []
+}

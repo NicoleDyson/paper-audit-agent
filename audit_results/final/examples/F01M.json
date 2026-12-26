@@ -1,0 +1,317 @@
+{
+  "result": {
+    "case": "F01M",
+    "table_id": "tab:results",
+    "ledger": "runs.csv",
+    "scope": {
+      "mode": "table",
+      "table_rows": 3
+    },
+    "rows": [
+      {
+        "case": "F01M",
+        "completed_n": 4,
+        "computed": null,
+        "config": "extra",
+        "evidence": [
+          {
+            "accuracy_pct": "93.555556",
+            "correct": 421,
+            "file": "runs.csv",
+            "line": 3,
+            "n_test": 450,
+            "run_id": "F01-extra-41",
+            "seed": 41,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "94.000000",
+            "correct": 423,
+            "file": "runs.csv",
+            "line": 8,
+            "n_test": 450,
+            "run_id": "F01-extra-13",
+            "seed": 13,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "92.888889",
+            "correct": 418,
+            "file": "runs.csv",
+            "line": 10,
+            "n_test": 450,
+            "run_id": "F01-extra-29",
+            "seed": 29,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "93.777778",
+            "correct": 422,
+            "file": "runs.csv",
+            "line": 14,
+            "n_test": 450,
+            "run_id": "F01-extra-59",
+            "seed": 59,
+            "status": "completed"
+          }
+        ],
+        "issues": [
+          {
+            "code": "missing_seed",
+            "seeds": [
+              83
+            ]
+          }
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "paper": {
+          "expected_n": 5,
+          "file": "table.tex",
+          "line": 8,
+          "mean": "93.5",
+          "row": "Extra trees",
+          "sample_sd": "0.4",
+          "table_id": "tab:results",
+          "unit": "percent"
+        },
+        "reasons": [
+          "missing_seed"
+        ],
+        "status": "insufficient"
+      },
+      {
+        "case": "F01M",
+        "completed_n": 5,
+        "computed": {
+          "best": "94.67",
+          "best_run_ids": [
+            "F01-deep-83",
+            "F01-deep-41"
+          ],
+          "mean": "94.09",
+          "sample_sd": "0.73"
+        },
+        "config": "deep",
+        "evidence": [
+          {
+            "accuracy_pct": "94.666667",
+            "correct": 426,
+            "file": "runs.csv",
+            "line": 7,
+            "n_test": 450,
+            "run_id": "F01-deep-83",
+            "seed": 83,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "92.888889",
+            "correct": 418,
+            "file": "runs.csv",
+            "line": 9,
+            "n_test": 450,
+            "run_id": "F01-deep-13",
+            "seed": 13,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "94.000000",
+            "correct": 423,
+            "file": "runs.csv",
+            "line": 11,
+            "n_test": 450,
+            "run_id": "F01-deep-59",
+            "seed": 59,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "94.666667",
+            "correct": 426,
+            "file": "runs.csv",
+            "line": 13,
+            "n_test": 450,
+            "run_id": "F01-deep-41",
+            "seed": 41,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "94.222222",
+            "correct": 424,
+            "file": "runs.csv",
+            "line": 15,
+            "n_test": 450,
+            "run_id": "F01-deep-29",
+            "seed": 29,
+            "status": "completed"
+          }
+        ],
+        "issues": [],
+        "missing_seeds": [],
+        "paper": {
+          "expected_n": 5,
+          "file": "table.tex",
+          "line": 10,
+          "mean": "94.67",
+          "row": "Forest (deep)",
+          "sample_sd": "0.73",
+          "table_id": "tab:results",
+          "unit": "percent"
+        },
+        "reasons": [
+          "mean_matches_best_run"
+        ],
+        "status": "conflict"
+      },
+      {
+        "case": "F01M",
+        "completed_n": 5,
+        "computed": {
+          "best": "78.22",
+          "best_run_ids": [
+            "F01-short-59"
+          ],
+          "mean": "75.38",
+          "sample_sd": "2.52"
+        },
+        "config": "short",
+        "evidence": [
+          {
+            "accuracy_pct": "71.777778",
+            "correct": 323,
+            "file": "runs.csv",
+            "line": 2,
+            "n_test": 450,
+            "run_id": "F01-short-83",
+            "seed": 83,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "77.111111",
+            "correct": 347,
+            "file": "runs.csv",
+            "line": 4,
+            "n_test": 450,
+            "run_id": "F01-short-29",
+            "seed": 29,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "74.222222",
+            "correct": 334,
+            "file": "runs.csv",
+            "line": 5,
+            "n_test": 450,
+            "run_id": "F01-short-41",
+            "seed": 41,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "75.555556",
+            "correct": 340,
+            "file": "runs.csv",
+            "line": 6,
+            "n_test": 450,
+            "run_id": "F01-short-13",
+            "seed": 13,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "78.222222",
+            "correct": 352,
+            "file": "runs.csv",
+            "line": 12,
+            "n_test": 450,
+            "run_id": "F01-short-59",
+            "seed": 59,
+            "status": "completed"
+          }
+        ],
+        "issues": [],
+        "missing_seeds": [],
+        "paper": {
+          "expected_n": 5,
+          "file": "table.tex",
+          "line": 11,
+          "mean": "75.38",
+          "row": "Forest (shallow)",
+          "sample_sd": "2.52",
+          "table_id": "tab:results",
+          "unit": "percent"
+        },
+        "reasons": [],
+        "status": "match"
+      }
+    ],
+    "coverage": {
+      "total": 3,
+      "parsed": 3,
+      "verified": 2,
+      "match": 1,
+      "conflict": 1,
+      "insufficient": 1,
+      "needs_choice": 0,
+      "unparsed": 0
+    }
+  },
+  "receipts": [
+    {
+      "table_line": 8,
+      "runtime": "ARIS ConversationRuntime",
+      "policy": "rules",
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "iterations": 3,
+      "worker": {
+        "pid": 57324,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      },
+      "planner_processes": [],
+      "model": null
+    },
+    {
+      "table_line": 10,
+      "runtime": "ARIS ConversationRuntime",
+      "policy": "rules",
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "iterations": 3,
+      "worker": {
+        "pid": 55284,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      },
+      "planner_processes": [],
+      "model": null
+    },
+    {
+      "table_line": 11,
+      "runtime": "ARIS ConversationRuntime",
+      "policy": "rules",
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "iterations": 3,
+      "worker": {
+        "pid": 32832,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      },
+      "planner_processes": [],
+      "model": null
+    }
+  ],
+  "policy": "rules"
+}

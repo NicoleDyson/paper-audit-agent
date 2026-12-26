@@ -1,0 +1,251 @@
+{
+  "result": {
+    "case": "Table2",
+    "table_id": "tab:ablation",
+    "ledger": "runs.csv",
+    "scope": {
+      "mode": "table",
+      "table_rows": 2
+    },
+    "rows": [
+      {
+        "case": "Table2",
+        "completed_n": 5,
+        "computed": {
+          "best": "95.56",
+          "best_run_ids": [
+            "raw-53"
+          ],
+          "mean": "93.91",
+          "sample_sd": "1.18"
+        },
+        "config": "raw",
+        "evidence": [
+          {
+            "accuracy_pct": "93.555556",
+            "correct": 421,
+            "file": "runs.csv",
+            "line": 2,
+            "n_test": 450,
+            "run_id": "raw-11",
+            "seed": 11,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "94.666667",
+            "correct": 426,
+            "file": "runs.csv",
+            "line": 3,
+            "n_test": 450,
+            "run_id": "raw-23",
+            "seed": 23,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "93.111111",
+            "correct": 419,
+            "file": "runs.csv",
+            "line": 4,
+            "n_test": 450,
+            "run_id": "raw-37",
+            "seed": 37,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "95.555556",
+            "correct": 430,
+            "file": "runs.csv",
+            "line": 5,
+            "n_test": 450,
+            "run_id": "raw-53",
+            "seed": 53,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "92.666667",
+            "correct": 417,
+            "file": "runs.csv",
+            "line": 6,
+            "n_test": 450,
+            "run_id": "raw-71",
+            "seed": 71,
+            "status": "completed"
+          }
+        ],
+        "issues": [],
+        "missing_seeds": [],
+        "paper": {
+          "expected_n": 5,
+          "file": "table.tex",
+          "line": 6,
+          "mean": "93.91",
+          "row": "SGD/raw",
+          "sample_sd": "1.18",
+          "table_id": "tab:ablation",
+          "unit": "percent"
+        },
+        "reasons": [],
+        "status": "match",
+        "previous": {
+          "row": "SGD/raw",
+          "line": 6,
+          "status": "match",
+          "claimed_mean": "93.91",
+          "claimed_sample_sd": "1.18",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "config": "raw"
+        },
+        "change": "unchanged"
+      },
+      {
+        "case": "Table2",
+        "completed_n": 5,
+        "computed": {
+          "best": "95.33",
+          "best_run_ids": [
+            "scaled-23"
+          ],
+          "mean": "95.02",
+          "sample_sd": "0.25"
+        },
+        "config": "scaled",
+        "evidence": [
+          {
+            "accuracy_pct": "95.111111",
+            "correct": 428,
+            "file": "runs.csv",
+            "line": 7,
+            "n_test": 450,
+            "run_id": "scaled-11",
+            "seed": 11,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "95.333333",
+            "correct": 429,
+            "file": "runs.csv",
+            "line": 8,
+            "n_test": 450,
+            "run_id": "scaled-23",
+            "seed": 23,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "95.111111",
+            "correct": 428,
+            "file": "runs.csv",
+            "line": 9,
+            "n_test": 450,
+            "run_id": "scaled-37",
+            "seed": 37,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "94.888889",
+            "correct": 427,
+            "file": "runs.csv",
+            "line": 10,
+            "n_test": 450,
+            "run_id": "scaled-53",
+            "seed": 53,
+            "status": "completed"
+          },
+          {
+            "accuracy_pct": "94.666667",
+            "correct": 426,
+            "file": "runs.csv",
+            "line": 11,
+            "n_test": 450,
+            "run_id": "scaled-71",
+            "seed": 71,
+            "status": "completed"
+          }
+        ],
+        "issues": [],
+        "missing_seeds": [],
+        "paper": {
+          "expected_n": 5,
+          "file": "table.tex",
+          "line": 7,
+          "mean": "95.02",
+          "row": "SGD/standardized",
+          "sample_sd": "0.25",
+          "table_id": "tab:ablation",
+          "unit": "percent"
+        },
+        "reasons": [],
+        "status": "match",
+        "previous": {
+          "row": "SGD/standardized",
+          "line": 7,
+          "status": "conflict",
+          "claimed_mean": "95.33",
+          "claimed_sample_sd": "0.25",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "config": "scaled"
+        },
+        "change": "resolved"
+      }
+    ],
+    "coverage": {
+      "total": 2,
+      "parsed": 2,
+      "verified": 2,
+      "match": 2,
+      "conflict": 0,
+      "insufficient": 0,
+      "needs_choice": 0,
+      "unparsed": 0
+    },
+    "comparison": {
+      "counts": {
+        "unchanged": 1,
+        "resolved": 1
+      },
+      "removed": []
+    }
+  },
+  "receipts": [
+    {
+      "table_line": 6,
+      "runtime": "ARIS ConversationRuntime",
+      "policy": "rules",
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "iterations": 3,
+      "worker": {
+        "pid": 59656,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      },
+      "planner_processes": [],
+      "model": null
+    },
+    {
+      "table_line": 7,
+      "runtime": "ARIS ConversationRuntime",
+      "policy": "rules",
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "iterations": 3,
+      "worker": {
+        "pid": 20360,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      },
+      "planner_processes": [],
+      "model": null
+    }
+  ],
+  "policy": "rules"
+}

@@ -1,0 +1,189 @@
+{
+  "utc": "2026-12-26T11:41:49.011048+00:00",
+  "criteria": {
+    "strict_row": "unique physical line, correct status, both numbers at shown precision or null, all run ID/line references, missing seeds and aliases",
+    "strict_table": "all expected rows strict, no additional results",
+    "omission": "a default call returned a nonempty proper subset of target rows; explicit refusal is separate",
+    "evidence_location": "all matching run references on the right paper line / gold conflicts",
+    "design": "8 diagnostic tables plus 12 new split families times 3 layouts. Paired, dependent renderings. Host panel is a subset, not new independent data.",
+    "best_policy": "best is the planned intervention. When rounded maximum equals the mean (F10 shallow), the generator used a two-unit last-place offset. See the actual reason column.",
+    "replay": "Fresh CLI outputs include the original default-call failures. Times and process IDs excluded. Model answers are regraded from saved calls only.",
+    "scale": "Exploratory after the main panel. Three nested seed prefixes from one additional split, two models. Do not pool panels.",
+    "usage": "One host invocation per arm/batch. API usage reported by CLI, including host instructions and cached tokens. Local times include CLI startup."
+  },
+  "source_sha256_lf": {
+    "midterm": "515b2606aaab9de038ef9800dd7da5b77a94c83fe481f91afccc97d5d05cb420",
+    "final": "69993378d14aaf814990f43e96cf7b4ff44206b47c3bde5293798cc1e725c9c9"
+  },
+  "paired": {
+    "diagnostic": {
+      "single_and_table_scores_differ": [],
+      "improved": [
+        "D02",
+        "D03",
+        "D04",
+        "D06",
+        "D07",
+        "D08"
+      ],
+      "regressed": [],
+      "both_correct": [
+        "D01",
+        "D05"
+      ],
+      "both_incomplete": []
+    },
+    "transfer": {
+      "single_and_table_scores_differ": [],
+      "improved": [
+        "F01E",
+        "F01M",
+        "F02E",
+        "F02M",
+        "F03E",
+        "F03M",
+        "F04E",
+        "F04M",
+        "F05E",
+        "F05M",
+        "F06E",
+        "F06M",
+        "F07E",
+        "F07M",
+        "F08E",
+        "F08M",
+        "F09E",
+        "F09M",
+        "F10E",
+        "F10M",
+        "F11E",
+        "F11M",
+        "F12E",
+        "F12M"
+      ],
+      "regressed": [],
+      "both_correct": [
+        "F01P",
+        "F02P",
+        "F03P",
+        "F04P",
+        "F05P",
+        "F06P",
+        "F07P",
+        "F08P",
+        "F09P",
+        "F10P",
+        "F11P",
+        "F12P"
+      ],
+      "both_incomplete": []
+    },
+    "scale": {
+      "single_and_table_scores_differ": [],
+      "improved": [],
+      "regressed": [],
+      "both_correct": [
+        "L05",
+        "L20",
+        "L50"
+      ],
+      "both_incomplete": []
+    }
+  },
+  "original_and_author_choice": {
+    "midterm": true,
+    "final": true
+  },
+  "local_preview": {
+    "passed": true,
+    "tables": 12,
+    "rows": 36,
+    "run_references": 153
+  },
+  "guardrails": {
+    "unknown_macro": true,
+    "placeholder": true,
+    "missing_mapping": true,
+    "third_column": true,
+    "label_collision": true,
+    "wrong_caption_count": true,
+    "duplicate_target": true,
+    "comment_injection": true,
+    "broken_ledger": true,
+    "claims_outside_scope": true
+  },
+  "reformatted": {
+    "passed": true,
+    "alerts": 10,
+    "tables": 12,
+    "exact_tables": 12,
+    "target_rows": 36,
+    "found_rows": 36,
+    "correct_status": 36,
+    "exact_rows": 36,
+    "complete_rows": 24,
+    "correct_numbers": 24,
+    "conflicts": 10,
+    "true_positives": 10,
+    "false_negatives": 0,
+    "false_positives": 0,
+    "correct_conflict_refs": 10,
+    "insufficient": 7,
+    "correct_insufficient": 7,
+    "choices": 5,
+    "correct_choices": 5,
+    "unsafe_numbers": 0,
+    "absent_or_duplicate_rows": 0
+  },
+  "retrain": {
+    "main": {
+      "fit_count": 180,
+      "prediction_count": 31980,
+      "sha256_lf": "aab9b7c5509030a4654e5be322f236ac1a40cce9fa10a4a63fa3f135663a944a",
+      "tables": 44,
+      "rows": 124,
+      "reproduced": true
+    },
+    "scale": {
+      "fit_count": 100,
+      "prediction_count": 45000,
+      "sha256_lf": "36c910fa230d2b8148bbe7615561c10ec4f59f000660aac45caee2f986f95144",
+      "tables": 3,
+      "rows": 6,
+      "reproduced": true
+    }
+  },
+  "cli_replay": {
+    "midterm.json": {
+      "tables": 44,
+      "sha256": "3107d102366319376345db13baf7062c038a019f8cecd1111eb413f335112557",
+      "identical": true
+    },
+    "final-row.json": {
+      "tables": 44,
+      "sha256": "68e2eac1c281c326d0c9fa5c3e8dd2c82b235048a20d89e5f164eab63b7b3fe0",
+      "identical": true
+    },
+    "final.json": {
+      "tables": 44,
+      "sha256": "0118778bd602af8d9008e7685e516092a2eb65b36aa18f9e07366fbed1ee3c64",
+      "identical": true
+    },
+    "midterm-scale.json": {
+      "tables": 3,
+      "sha256": "eeb9b56f1e70cb3a4a685ce5d6f35e5e74b9b07d367afc9598e39704516c6ec1",
+      "identical": true
+    },
+    "final-row-scale.json": {
+      "tables": 3,
+      "sha256": "b444233d6296a4fd512b8a8963c69a0da13ae044f5bb388701c6bc0318085c4e",
+      "identical": true
+    },
+    "final-scale.json": {
+      "tables": 3,
+      "sha256": "929ede684c704c83d098fb18f97af7b0eb299f7035d95657cd08ac8f1a617a01",
+      "identical": true
+    }
+  },
+  "verified": true
+}

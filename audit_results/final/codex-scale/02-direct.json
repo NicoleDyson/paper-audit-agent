@@ -1,0 +1,97 @@
+{
+  "host": "Codex CLI",
+  "version": "codex-cli 0.175.0",
+  "model": "gpt-6.2-sol",
+  "arm": "direct",
+  "cases": [
+    "L20"
+  ],
+  "selection": null,
+  "elapsed_seconds": 52.53,
+  "usage": {
+    "input_tokens": 32400,
+    "cached_input_tokens": 26831,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 646,
+    "reasoning_output_tokens": 0
+  },
+  "source": "real authenticated codex exec; frozen benchmark",
+  "codex": {
+    "pid": 12980,
+    "exit_code": 0,
+    "timed_out": false,
+    "active_before_cleanup": 0,
+    "active_after_cleanup": 0
+  },
+  "mcp_events": [],
+  "service_receipts": [],
+  "answer": {
+    "findings": [
+      {
+        "case": "L20",
+        "status": "match",
+        "mean": "86.489",
+        "sample_sd": "1.479",
+        "table_line": 6,
+        "refs": [
+          "leaf-8226@2",
+          "leaf-9261@3",
+          "leaf-8679@4",
+          "leaf-7453@5",
+          "leaf-5225@7",
+          "leaf-6266@8",
+          "leaf-9470@9",
+          "leaf-6843@11",
+          "leaf-6259@12",
+          "leaf-9036@13",
+          "leaf-6061@14",
+          "leaf-4396@17",
+          "leaf-7496@19",
+          "leaf-6691@22",
+          "leaf-1146@23",
+          "leaf-8596@29",
+          "leaf-6637@30",
+          "leaf-4435@35",
+          "leaf-2617@37",
+          "leaf-5420@41"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "L20",
+        "status": "conflict",
+        "mean": "94.467",
+        "sample_sd": "0.687",
+        "table_line": 7,
+        "refs": [
+          "branch-6691@6",
+          "branch-6843@10",
+          "branch-6259@15",
+          "branch-6061@16",
+          "branch-7453@18",
+          "branch-9261@20",
+          "branch-6637@21",
+          "branch-1146@24",
+          "branch-8226@25",
+          "branch-5225@26",
+          "branch-9036@27",
+          "branch-6266@28",
+          "branch-7496@31",
+          "branch-4435@32",
+          "branch-9470@33",
+          "branch-2617@34",
+          "branch-8596@36",
+          "branch-8679@38",
+          "branch-5420@39",
+          "branch-4396@40"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ],
+    "question": null
+  },
+  "utc": "2026-12-26T11:20:22.978308+00:00",
+  "task_sha256": "84de9fb7a9270daa9d9519e2fddfc12aac640723123e01153bcf2d99540ba9e4"
+}

@@ -1,0 +1,23 @@
+{
+  "table_id": "tab:results",
+  "metric": "accuracy_percent",
+  "seeds": [
+    13,
+    29,
+    41,
+    59,
+    83
+  ],
+  "variants": {
+    "Ensemble": [
+      "deep",
+      "short"
+    ],
+    "Forest (deep)": [
+      "deep"
+    ],
+    "Extra trees": [
+      "extra"
+    ]
+  }
+}

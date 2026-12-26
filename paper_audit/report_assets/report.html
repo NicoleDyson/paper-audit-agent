@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-{{ js_sha }}'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ report.case }} · 实验表核查</title>
+<!-- {{ lic }} -->
+<style>{{ css }}</style>
+</head>
+<body>
+<header><div class="wrap head">
+  <span class="logo">{{ icons['table-properties'] }}</span>
+  <strong>论文实验一致性核查</strong>
+  <span class="local">{{ icons['shield-check'] }}本机核算</span>
+  <span class="tag">{{ '作者已复核' if review else '样例预览' }}</span>
+  <button class="icon tool" id="print" aria-label="打印报告" title="打印报告">{{ icons.printer }}</button>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <p class="meta">{{ report.case }} <span>/</span> {{ rows[0].paper.table_id }}</p>
+      <h1>{{ '实验表复查结果' if report.comparison is defined else '实验表核查结果' }}</h1>
+      <p class="note">table.tex <span>·</span> {{ report.ledger }} <span>·</span> 每组 {{ rows[0].paper.expected_n }} 个随机种子</p>
+    </div>
+    <div class="tally"><div>完成数值核验</div><b>{{ stats.verified }}</b> / {{ stats.total }} 行</div>
+  </section>
+  {% if report.scope.mode == "selected" %}
+  <p class="notice">本次仅核查所选行，原表共 {{ report.scope.table_rows }} 个数据行。</p>
+  {% endif %}
+  {% if stats.unparsed %}
+  <p class="notice">有 {{ stats.unparsed }} 行未解析，请查看原表中标出的行及排版。</p>
+  {% endif %}
+  <div class="bar" aria-hidden="true">
+    {% for code in status if stats[code] %}<i class="{{ code }}" style="flex:{{ stats[code] }}"></i>{% endfor %}
+  </div>
+  <nav class="stats" aria-label="按结论筛选">
+    {% for code, name in status.items() %}
+    <button class="{{ code }}" data-state="{{ code }}" aria-pressed="false" {% if not stats[code] %}disabled{% endif %}>
+      {{ icons[state_icons[code]] }} {{ name }} <b>{{ stats[code] }}</b>
+    </button>
+    {% endfor %}
+  </nav>
+  {% if report.comparison is defined %}
+  <section class="diff">
+    <b>{{ icons.history }} 与上次核查对照</b>
+    {% for code,label in changes.items() if report.comparison.counts.get(code) %}
+    <span>{{ label }} {{ report.comparison.counts[code] }}</span>
+    {% endfor %}
+    {% for old in report.comparison.removed %}
+    <p>本次未见原行 {{ old.row }}（上次：{{ status[old.status] }}），请核对改名或删除。</p>
+    {% endfor %}
+  </section>
+  {% endif %}
+  <section class="entries">
+    <div class="controls">
+      <h2>逐行依据</h2>
+      <div class="filters tool">
+        <button data-state="all" aria-pressed="true">全部</button>
+        <button data-state="pending" aria-pressed="false">待处理</button>
+        {% if report.comparison is defined %}<button data-state="changed" aria-pressed="false">有变化</button>{% endif %}
+      </div>
+      <label class="search tool">{{ icons.search }}
+        <input id="query" type="search" placeholder="搜索实验组或运行编号" aria-label="搜索实验组或运行编号">
+      </label>
+      <button class="icon tool" id="expand" aria-label="全部展开" title="全部展开">
+        {{ icons['chevrons-up-down'] }}{{ icons['chevrons-down-up'] }}
+      </button>
+    </div>
+    <div class="columns columns-head" aria-hidden="true">
+      <span>实验组 / 论文行号</span><span>原稿（均值 ± SD）</span><span>重算（均值 ± SD）</span><span>核查结论</span>
+    </div>
+    {% for r in rows %}
+    <details class="entry {{ r.status }}" data-kind="{{ r.status }}" data-change="{{ r.get('change','') }}"
+             data-query="{{ r.paper.row }} {{ r.get('config','') }} {{ r.evidence | map(attribute='run_id') | join(' ') }}"
+             {% if loop.index0 == focus %}open{% endif %}>
+      <summary class="columns">
+        <span class="name">{{ icons['chevron-right'] }}<span><strong>{{ r.paper.row }}</strong>
+          <small>table.tex:{{ r.paper.line }}{% if r.get('config') %} · {{ r.config }}{% endif %}</small></span>
+        </span>
+        <span class="num claim"><small>原稿</small>{{ metric(r.paper.mean,r.paper.sample_sd) }}</span>
+        <span class="num calc"><small>重算</small>{{ metric(r.computed.mean,r.computed.sample_sd) if r.computed else '待核验' }}</span>
+        <span class="badge">{{ icons[state_icons[r.status]] }} {{ status[r.status] }}</span>
+      </summary>
+      <div class="body">
+        {% if r.change is defined %}
+        <p class="change"><strong>{{ changes[r.change] }}</strong>
+          {% if r.previous is defined %}上次：{{ status[r.previous.status] }} · 原稿 {{ metric(r.previous.claimed_mean, r.previous.claimed_sample_sd) }} · 重算 {{ metric(r.previous.mean, r.previous.sample_sd) }}{% endif %}
+        </p>
+        {% endif %}
+        {% for msg in advice(r) %}<p class="msg">{{ msg }}</p>{% endfor %}
+        {% if r.evidence %}
+        <div class="evidence-title">
+          <b>运行依据</b><code>{{ report.ledger }}</code>
+          <span>已完成种子 {{ r.completed_n }} / {{ r.paper.expected_n }}</span>
+        </div>
+        <table>
+          <thead><tr><th>行号</th><th>运行编号</th><th>种子</th><th>正确<span class="sep"> / </span>总数</th><th>准确率</th></tr></thead>
+          <tbody>
+          {% for e in r.evidence %}
+          {% set best = r.computed and e.run_id in r.computed.best_run_ids %}
+          <tr {% if best %}class="best"{% endif %}>
+            <td>{{ e.line }}</td><td>{{ e.run_id }}{% if best %}<span>最高</span>{% endif %}</td><td>{{ e.seed }}</td>
+            {% if e.accuracy_pct is defined %}
+            <td>{{ e.correct }}<span class="sep"> / </span>{{ e.n_test }}</td><td>{{ run_accuracy(e) }}%</td>
+            {% else %}<td colspan="2">{{ e.status if e.status != 'completed' else '计数无效' }}</td>{% endif %}
+          </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+        {% endif %}
+      </div>
+    </details>
+    {% endfor %}
+    <p id="empty" hidden role="status">没有符合条件的实验组。</p>
+  </section>
+  <div class="method"><b>核算口径</b><p>每次准确率 = 正确数 ÷ 测试总数 × 100%。用各次未舍入的准确率计算算术均值和样本标准差（分母 n − 1），按原稿各自显示的精度比较。吻合仅表示所选记录与这一行数值一致。</p></div>
+  {% if review %}
+  <section class="review"><h2>作者复核</h2><p>{{ review.note or '未附意见' }}</p>
+    <span>{{ review.name }} · {{ review.confirmed_at }}</span></section>
+  {% endif %}
+</main>
+<script>{{ js }}</script>
+</body>
+</html>

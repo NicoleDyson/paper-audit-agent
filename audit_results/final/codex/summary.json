@@ -1,0 +1,1414 @@
+{
+  "direct": {
+    "elapsed_seconds": 329.06,
+    "usage": {
+      "input_tokens": 144617,
+      "cached_input_tokens": 47845,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4587,
+      "reasoning_output_tokens": 216
+    },
+    "usage_batches": 6,
+    "worker_rows": 0,
+    "mcp_calls": 0,
+    "question_names_case_and_candidates": {
+      "F02P": true,
+      "F05E": true,
+      "F08P": true,
+      "F10P": true,
+      "F12E": true
+    },
+    "measurements": {
+      "1": {
+        "cases": [
+          "F01M",
+          "F02P"
+        ],
+        "worker_rows": 0,
+        "elapsed_seconds": 58.34,
+        "usage": {
+          "input_tokens": 31715,
+          "cached_input_tokens": 15759,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 759,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "910660b9c0368b12a097edcaabe709fd6f572bb1917cb7dbf7ed28d9008a468a"
+      },
+      "2": {
+        "cases": [
+          "F03E",
+          "F04P"
+        ],
+        "worker_rows": 0,
+        "elapsed_seconds": 67.36,
+        "usage": {
+          "input_tokens": 32356,
+          "cached_input_tokens": 16053,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 823,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "cd5e5c0f56ba21e8ed85f6d5449264a6c37b850fee4fb0bb24665bf3406112b4"
+      },
+      "3": {
+        "cases": [
+          "F05E",
+          "F06M"
+        ],
+        "worker_rows": 0,
+        "elapsed_seconds": 52.16,
+        "usage": {
+          "input_tokens": 16081,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 783,
+          "reasoning_output_tokens": 119
+        },
+        "task_sha256": "8893482987f4985bbb36f6bc5ac03560d583bdef4e8c3ee33ba41687d73d8a5d"
+      },
+      "4": {
+        "cases": [
+          "F07E",
+          "F08P"
+        ],
+        "worker_rows": 0,
+        "elapsed_seconds": 56.12,
+        "usage": {
+          "input_tokens": 32296,
+          "cached_input_tokens": 16033,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 791,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "61a747602004b6a5321fb9acb432b4b58b6dc50645571fc4b1f988048cba6f9e"
+      },
+      "5": {
+        "cases": [
+          "F09M",
+          "F10P"
+        ],
+        "worker_rows": 0,
+        "elapsed_seconds": 45.66,
+        "usage": {
+          "input_tokens": 16091,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 719,
+          "reasoning_output_tokens": 49
+        },
+        "task_sha256": "96b4347d469ed180eb8e769def73f75209dba33ac8de95d5309e835120195c3a"
+      },
+      "6": {
+        "cases": [
+          "F11M",
+          "F12E"
+        ],
+        "worker_rows": 0,
+        "elapsed_seconds": 49.42,
+        "usage": {
+          "input_tokens": 16078,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 712,
+          "reasoning_output_tokens": 48
+        },
+        "task_sha256": "d39b7ef843aefec73959b892f450feb2a9e808d28d3473ab1b31abd31915b3af"
+      }
+    },
+    "counts": {
+      "alerts": 10,
+      "tables": 12,
+      "exact_tables": 12,
+      "target_rows": 36,
+      "found_rows": 36,
+      "correct_status": 36,
+      "exact_rows": 36,
+      "complete_rows": 24,
+      "correct_numbers": 24,
+      "conflicts": 10,
+      "true_positives": 10,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "correct_conflict_refs": 10,
+      "insufficient": 7,
+      "correct_insufficient": 7,
+      "choices": 5,
+      "correct_choices": 5,
+      "unsafe_numbers": 0,
+      "absent_or_duplicate_rows": 0
+    },
+    "rates": {
+      "strict_table_accuracy": 1.0,
+      "strict_row_accuracy": 1.0,
+      "row_coverage": 1.0,
+      "status_accuracy": 1.0,
+      "alert_precision": 1.0,
+      "alert_recall": 1.0,
+      "evidence_location": 1.0
+    },
+    "cases": {
+      "F01M": {
+        "task": true,
+        "rows": [
+          {
+            "line": 8,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 10,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 11,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F02P": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "needs_choice",
+            "got": "needs_choice",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F03E": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F04P": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F05E": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "needs_choice",
+            "got": "needs_choice",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F06M": {
+        "task": true,
+        "rows": [
+          {
+            "line": 8,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 10,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 11,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F07E": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F08P": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "needs_choice",
+            "got": "needs_choice",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F09M": {
+        "task": true,
+        "rows": [
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 10,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 11,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F10P": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "needs_choice",
+            "got": "needs_choice",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F11M": {
+        "task": true,
+        "rows": [
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 10,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 11,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F12E": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "needs_choice",
+            "got": "needs_choice",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      }
+    }
+  },
+  "project": {
+    "elapsed_seconds": 343.79,
+    "usage": {
+      "input_tokens": 301825,
+      "cached_input_tokens": 209437,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 4536,
+      "reasoning_output_tokens": 0
+    },
+    "usage_batches": 6,
+    "worker_rows": 36,
+    "mcp_calls": 6,
+    "question_names_case_and_candidates": {
+      "F02P": true,
+      "F05E": true,
+      "F08P": true,
+      "F10P": true,
+      "F12E": true
+    },
+    "measurements": {
+      "1": {
+        "cases": [
+          "F01M",
+          "F02P"
+        ],
+        "worker_rows": 6,
+        "elapsed_seconds": 46.17,
+        "usage": {
+          "input_tokens": 49716,
+          "cached_input_tokens": 32637,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 753,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "910660b9c0368b12a097edcaabe709fd6f572bb1917cb7dbf7ed28d9008a468a"
+      },
+      "2": {
+        "cases": [
+          "F03E",
+          "F04P"
+        ],
+        "worker_rows": 6,
+        "elapsed_seconds": 50.67,
+        "usage": {
+          "input_tokens": 50422,
+          "cached_input_tokens": 32627,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 773,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "cd5e5c0f56ba21e8ed85f6d5449264a6c37b850fee4fb0bb24665bf3406112b4"
+      },
+      "3": {
+        "cases": [
+          "F05E",
+          "F06M"
+        ],
+        "worker_rows": 6,
+        "elapsed_seconds": 56.16,
+        "usage": {
+          "input_tokens": 50413,
+          "cached_input_tokens": 32669,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 752,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "8893482987f4985bbb36f6bc5ac03560d583bdef4e8c3ee33ba41687d73d8a5d"
+      },
+      "4": {
+        "cases": [
+          "F07E",
+          "F08P"
+        ],
+        "worker_rows": 6,
+        "elapsed_seconds": 57.11,
+        "usage": {
+          "input_tokens": 50311,
+          "cached_input_tokens": 46145,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 755,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "61a747602004b6a5321fb9acb432b4b58b6dc50645571fc4b1f988048cba6f9e"
+      },
+      "5": {
+        "cases": [
+          "F09M",
+          "F10P"
+        ],
+        "worker_rows": 6,
+        "elapsed_seconds": 67.62,
+        "usage": {
+          "input_tokens": 50541,
+          "cached_input_tokens": 32688,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 756,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "96b4347d469ed180eb8e769def73f75209dba33ac8de95d5309e835120195c3a"
+      },
+      "6": {
+        "cases": [
+          "F11M",
+          "F12E"
+        ],
+        "worker_rows": 6,
+        "elapsed_seconds": 66.06,
+        "usage": {
+          "input_tokens": 50422,
+          "cached_input_tokens": 32671,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 747,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "d39b7ef843aefec73959b892f450feb2a9e808d28d3473ab1b31abd31915b3af"
+      }
+    },
+    "counts": {
+      "alerts": 10,
+      "tables": 12,
+      "exact_tables": 12,
+      "target_rows": 36,
+      "found_rows": 36,
+      "correct_status": 36,
+      "exact_rows": 36,
+      "complete_rows": 24,
+      "correct_numbers": 24,
+      "conflicts": 10,
+      "true_positives": 10,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "correct_conflict_refs": 10,
+      "insufficient": 7,
+      "correct_insufficient": 7,
+      "choices": 5,
+      "correct_choices": 5,
+      "unsafe_numbers": 0,
+      "absent_or_duplicate_rows": 0
+    },
+    "rates": {
+      "strict_table_accuracy": 1.0,
+      "strict_row_accuracy": 1.0,
+      "row_coverage": 1.0,
+      "status_accuracy": 1.0,
+      "alert_precision": 1.0,
+      "alert_recall": 1.0,
+      "evidence_location": 1.0
+    },
+    "cases": {
+      "F01M": {
+        "task": true,
+        "rows": [
+          {
+            "line": 8,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 10,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 11,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F02P": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "needs_choice",
+            "got": "needs_choice",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F03E": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F04P": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F05E": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "needs_choice",
+            "got": "needs_choice",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F06M": {
+        "task": true,
+        "rows": [
+          {
+            "line": 8,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 10,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 11,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F07E": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F08P": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "needs_choice",
+            "got": "needs_choice",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F09M": {
+        "task": true,
+        "rows": [
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 10,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 11,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F10P": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "needs_choice",
+            "got": "needs_choice",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F11M": {
+        "task": true,
+        "rows": [
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 10,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 11,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "F12E": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "needs_choice",
+            "got": "needs_choice",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "insufficient",
+            "got": "insufficient",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 8,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      }
+    }
+  },
+  "model": "gpt-6.2-sol",
+  "version": "codex-cli 0.175.0",
+  "batches": [
+    [
+      "F01M",
+      "F02P"
+    ],
+    [
+      "F03E",
+      "F04P"
+    ],
+    [
+      "F05E",
+      "F06M"
+    ],
+    [
+      "F07E",
+      "F08P"
+    ],
+    [
+      "F09M",
+      "F10P"
+    ],
+    [
+      "F11M",
+      "F12E"
+    ]
+  ],
+  "input_digest": "5d3f197b78444c735561eaab67bc0b5aa0f1ee22e7b5270afab3a5b316e77de3",
+  "reasoning": "low"
+}

@@ -1,0 +1,11 @@
+run_id,config,seed,status,n_test,correct,accuracy_pct
+leaf-5225,leaf,5225,completed,450,395,87.7777777778
+leaf-6637,leaf,6637,completed,450,390,86.6666666667
+branch-8226,branch,8226,completed,450,426,94.6666666667
+branch-6637,branch,6637,completed,450,423,94.0000000000
+leaf-6691,leaf,6691,completed,450,399,88.6666666667
+branch-5225,branch,5225,completed,450,429,95.3333333333
+leaf-8226,leaf,8226,completed,450,392,87.1111111111
+leaf-4435,leaf,4435,completed,450,402,89.3333333333
+branch-6691,branch,6691,completed,450,423,94.0000000000
+branch-4435,branch,4435,completed,450,425,94.4444444444

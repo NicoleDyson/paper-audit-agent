@@ -1,0 +1,238 @@
+{
+  "host": "Codex CLI",
+  "version": "codex-cli 0.175.0",
+  "model": "gpt-6.2-sol",
+  "arm": "project",
+  "cases": [
+    "F11M",
+    "F12E"
+  ],
+  "selection": null,
+  "elapsed_seconds": 66.06,
+  "usage": {
+    "input_tokens": 50422,
+    "cached_input_tokens": 32671,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 747,
+    "reasoning_output_tokens": 0
+  },
+  "source": "real authenticated codex exec; frozen benchmark",
+  "codex": {
+    "pid": 1784,
+    "exit_code": 0,
+    "timed_out": false,
+    "active_before_cleanup": 0,
+    "active_after_cleanup": 0
+  },
+  "mcp_events": [
+    {
+      "server": "paper_audit",
+      "tool": "audit_table",
+      "status": "completed"
+    }
+  ],
+  "service_receipts": [
+    {
+      "event": "bridge_start",
+      "pid": 58728
+    },
+    {
+      "event": "audit",
+      "case": "F11M",
+      "table_line": 8,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 21276,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "F11M",
+      "table_line": 10,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 59948,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "F11M",
+      "table_line": 11,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 57768,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "F12E",
+      "table_line": 6,
+      "actions": [
+        "find_evidence",
+        "ask_author"
+      ],
+      "worker": {
+        "pid": 54084,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "F12E",
+      "table_line": 7,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 53984,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    },
+    {
+      "event": "audit",
+      "case": "F12E",
+      "table_line": 8,
+      "actions": [
+        "find_evidence",
+        "verify_stats"
+      ],
+      "worker": {
+        "pid": 33748,
+        "exit_code": 0,
+        "timed_out": false,
+        "active_before_cleanup": 0,
+        "active_after_cleanup": 0
+      }
+    }
+  ],
+  "answer": {
+    "findings": [
+      {
+        "case": "F11M",
+        "status": "match",
+        "mean": "94.74",
+        "sample_sd": "1.86",
+        "table_line": 8,
+        "refs": [
+          "F11-short-59@5",
+          "F11-short-29@7",
+          "F11-short-13@11",
+          "F11-short-83@14",
+          "F11-short-41@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "F11M",
+        "status": "conflict",
+        "mean": "94.21",
+        "sample_sd": "2.20",
+        "table_line": 10,
+        "refs": [
+          "F11-deep-13@3",
+          "F11-deep-83@4",
+          "F11-deep-41@8",
+          "F11-deep-29@10",
+          "F11-deep-59@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "F11M",
+        "status": "insufficient",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 11,
+        "refs": [
+          "F11-extra-59@2",
+          "F11-extra-13@6",
+          "F11-extra-83@9",
+          "F11-extra-41@12",
+          "F11-extra-29@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "F12E",
+        "status": "needs_choice",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 6,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "deep",
+          "short"
+        ]
+      },
+      {
+        "case": "F12E",
+        "status": "insufficient",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 7,
+        "refs": [
+          "F12-deep-59@2",
+          "F12-deep-13@3",
+          "F12-deep-83@6",
+          "F12-deep-41@11",
+          "F12-deep-29@15"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "case": "F12E",
+        "status": "match",
+        "mean": "94.74",
+        "sample_sd": "0.00",
+        "table_line": 8,
+        "refs": [
+          "F12-extra-83@5",
+          "F12-extra-29@7",
+          "F12-extra-59@8",
+          "F12-extra-41@10",
+          "F12-extra-13@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ],
+    "question": "Which configuration should be used for the Ensemble row in F12E at table.tex line 6, deep or short?"
+  },
+  "utc": "2026-12-26T11:14:55.032053+00:00",
+  "task_sha256": "d39b7ef843aefec73959b892f450feb2a9e808d28d3473ab1b31abd31915b3af"
+}

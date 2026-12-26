@@ -1,0 +1,67 @@
+{
+  "host": "Codex CLI",
+  "version": "codex-cli 0.175.0",
+  "model": "gpt-6.2-sol",
+  "arm": "direct",
+  "cases": [
+    "L05"
+  ],
+  "selection": null,
+  "elapsed_seconds": 30.69,
+  "usage": {
+    "input_tokens": 15291,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 406,
+    "reasoning_output_tokens": 171
+  },
+  "source": "real authenticated codex exec; frozen benchmark",
+  "codex": {
+    "pid": 53992,
+    "exit_code": 0,
+    "timed_out": false,
+    "active_before_cleanup": 0,
+    "active_after_cleanup": 0
+  },
+  "mcp_events": [],
+  "service_receipts": [],
+  "answer": {
+    "findings": [
+      {
+        "case": "L05",
+        "status": "match",
+        "mean": "87.911",
+        "sample_sd": "1.095",
+        "table_line": 6,
+        "refs": [
+          "leaf-5225@2",
+          "leaf-6637@3",
+          "leaf-6691@6",
+          "leaf-8226@8",
+          "leaf-4435@9"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "L05",
+        "status": "conflict",
+        "mean": "94.489",
+        "sample_sd": "0.553",
+        "table_line": 7,
+        "refs": [
+          "branch-8226@4",
+          "branch-6637@5",
+          "branch-5225@7",
+          "branch-6691@10",
+          "branch-4435@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ],
+    "question": null
+  },
+  "utc": "2026-12-26T11:18:35.011584+00:00",
+  "task_sha256": "bf4de9e435f5f244d1c95c34ee912c496b587f7521ebe182e954f743a6d18af8"
+}

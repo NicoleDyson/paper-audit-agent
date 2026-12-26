@@ -1,11 +1,11 @@
 import argparse
-from datetime import datetime, timezone
 import json
-from pathlib import Path
 import sys
+from datetime import datetime, timezone
+from pathlib import Path
 
-from .evidence import DEMO, ROOT, write_json
-from .runner import audit
+from .evidence import DEMO, ROOT, read_json, write_json
+from .table import check_case, compare
 
 
 def emit(value):
@@ -18,33 +18,39 @@ def emit(value):
     )
 
 
-def export_review(result, destination, root, confirmation, reviewer, note):
+def export_review(result, destination, root, confirmation, reviewer, note, html=None):
     if confirmation != "APPROVE " + result["case"] or not reviewer.strip():
         raise ValueError("local author confirmation required; export cancelled")
-    target = destination.resolve()
-    if any(target.is_relative_to(p.resolve()) for p in (root, DEMO / "original", DEMO / "evaluation")):
-        raise ValueError("export requires a separate output directory")
-    target.parent.mkdir(parents=True, exist_ok=True)
-    with target.open("x", encoding="utf-8") as stream:
-        json.dump(
-            {
-                "original_finding": result,
-                "author_review": {
-                    "name": reviewer.strip(),
-                    "note": note,
-                    "confirmed_at": datetime.now(timezone.utc).isoformat(),
-                },
-            },
-            stream,
-            indent=2,
-            ensure_ascii=False,
-        )
-        stream.write("\n")
+    paths = [destination.resolve()]
+    if html is not None:
+        paths.append(html.resolve())
+    for target, suffix in zip(paths, (".json", ".html")):
+        if any(target.is_relative_to(p.resolve()) for p in (root, DEMO)):
+            raise ValueError("export requires a separate output directory")
+        if target.suffix.lower() != suffix:
+            raise ValueError(f"expected an output with extension {suffix}")
+        if target.exists():
+            raise FileExistsError(f"existing report: {target}")
+    review = {
+        "name": reviewer.strip(),
+        "note": note,
+        "confirmed_at": datetime.now(timezone.utc).isoformat(),
+    }
+    package = {"original_finding": result, "author_review": review}
+    payloads = [json.dumps(package, indent=2, ensure_ascii=False, allow_nan=False) + "\n"]
+    if html is not None:
+        from .html_report import render
+
+        payloads.append(render(result, review=review))
+    for path, content in zip(paths, payloads):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("x", encoding="utf-8") as stream:
+            stream.write(content)
 
 
 def save_demo_receipt(target, data):
     target = target.resolve()
-    protected = (DEMO / "original", DEMO / "cases")
+    protected = (DEMO / "original", DEMO / "cases", DEMO / "final")
     if (
         any(target.is_relative_to(p.resolve()) for p in protected)
         or target == (DEMO / "evaluation" / "gold.json").resolve()
@@ -55,6 +61,16 @@ def save_demo_receipt(target, data):
     write_json(target, data)
 
 
+def assignments(values):
+    mapping = {}
+    for item in values:
+        name, sep, alias = item.rpartition("=")
+        if not sep or not name or not alias or name in mapping:
+            raise ValueError("use one --choose 'ROW=CONFIG' per row")
+        mapping[name] = alias
+    return mapping
+
+
 def main():
     cli = argparse.ArgumentParser(description="ARIS paper table audit")
     c = cli.add_subparsers(dest="command", required=True)
@@ -62,8 +78,18 @@ def main():
         p = c.add_parser(verb)
         p.add_argument("case")
         p.add_argument("--root", type=Path, default=DEMO / "cases")
-        p.add_argument("--row")
+        mode = p.add_mutually_exclusive_group()
+        mode.add_argument("--row", help="check a single named row; default: all data rows")
+        mode.add_argument("--all", action="store_true", help="always return the whole-table schema")
         p.add_argument("--select")
+        p.add_argument(
+            "--choose",
+            metavar="ROW=CONFIG",
+            action="append",
+            default=[],
+            help="author choice for one row (repeatable)",
+        )
+        p.add_argument("--compare", type=Path, help="prior JSON check or reviewed JSON for this table")
         if verb == "check":
             p.add_argument("--brief", action="store_true", help="show a short Chinese report")
             p.add_argument("--policy", choices=["rules", "codex"], default="rules")
@@ -72,6 +98,7 @@ def main():
             p.add_argument("--save-demo-receipt", type=Path)
         else:
             p.add_argument("--out", type=Path, required=True)
+            p.add_argument("--html", type=Path, help="optional standalone HTML alongside the reviewed JSON")
     for verb in ("preview", "host", "mcp"):
         p = c.add_parser(verb)
         p.add_argument("--only", required=True, help="comma-separated public case aliases")
@@ -81,6 +108,7 @@ def main():
         if verb == "mcp":
             p.add_argument("--journal", type=Path)
             p.add_argument("--permit", type=Path, help=argparse.SUPPRESS)
+            p.add_argument("--approve-public-benchmark", action="store_true", help=argparse.SUPPRESS)
         if verb == "host":
             p.add_argument("--brief", action="store_true", help="show the returned Codex findings in Chinese")
             p.add_argument("--arm", choices=["direct", "project", "tool-only"], default="project")
@@ -91,7 +119,12 @@ def main():
         p = c.add_parser(verb)
         p.add_argument("case")
         p.add_argument("--root", type=Path, required=True)
-        p.add_argument("--row")
+        mode = p.add_mutually_exclusive_group()
+        mode.add_argument("--row")
+        mode.add_argument(
+            "--all", action="store_true", help="preview/authorize all rows using opaque row aliases"
+        )
+        p.add_argument("--choose", metavar="T01=v1", action="append", default=[])
         p.add_argument("--select", help="opaque configuration alias from local preview")
         if verb == "host-private":
             p.add_argument("--approve", required=True)
@@ -133,16 +166,20 @@ def main():
                 )
             return 0 if result.wasSuccessful() else 1
         if a.command in ("check", "export"):
-            ev = audit(
+            ev = check_case(
                 a.case,
                 root=a.root,
                 selection=a.select,
                 row=a.row,
+                whole=a.all,
+                choices=assignments(a.choose),
                 policy=getattr(a, "policy", "rules"),
                 consent=getattr(a, "approve_routing_fields", False),
                 model=getattr(a, "model", "gpt-6.2-sol"),
             )
-            if getattr(a, "brief", False):
+            if a.compare:
+                compare(ev["result"], read_json(a.compare))
+            if getattr(a, "brief", False) or a.command == "export":
                 from .display import local_text
 
                 print(local_text(ev))
@@ -152,7 +189,7 @@ def main():
                 from .host import public_ids
 
                 public_ids([a.case])
-                if a.root.resolve() != (DEMO / "cases").resolve():
+                if a.root.resolve() != (DEMO / "cases").resolve() or a.compare:
                     raise ValueError("receipt command accepts only public fixtures")
                 save_demo_receipt(a.save_demo_receipt, ev)
             if a.command == "export":
@@ -161,15 +198,15 @@ def main():
                 reviewer = input("Author name: ")
                 note = input("Author note: ")
                 answer = input(f"Type APPROVE {a.case} to export this original finding: ")
-                export_review(ev["result"], a.out, a.root, answer, reviewer, note)
+                export_review(ev["result"], a.out, a.root, answer, reviewer, note, a.html)
             return 0
-        from .host import preview, run_host, mcp_server
+        from .host import mcp_server, preview, run_host
 
         if a.command in ("preview-private", "host-private"):
             from .disclosure import prepare
 
             if a.command == "preview-private":
-                p = prepare(a.root, a.case, a.row, a.select)
+                p = prepare(a.root, a.case, a.row, a.select, whole=a.all, choices=assignments(a.choose))
                 emit({k: p[k] for k in ("projection", "approval", "local_config_key")})
             else:
                 grant = {
@@ -177,6 +214,8 @@ def main():
                     "case": a.case,
                     "row": a.row,
                     "selection": a.select,
+                    "whole": a.all,
+                    "choices": assignments(a.choose),
                     "approval": a.approve,
                 }
                 receipt = run_host(["T01"], arm="project", model=a.model, consent=True, private=grant)
@@ -190,9 +229,9 @@ def main():
         if a.command == "preview":
             emit(preview(ids, a.select))
         elif a.command == "mcp":
-            if not (a.approve_public_demo or a.permit):
+            if not (a.approve_public_demo or a.permit or a.approve_public_benchmark):
                 raise ValueError("local consent required")
-            mcp_server(ids, a.select, a.journal, a.permit)
+            mcp_server(ids, a.select, a.journal, a.permit, benchmark=a.approve_public_benchmark)
         else:
             result = run_host(
                 ids,

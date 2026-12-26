@@ -1,0 +1,5717 @@
+{
+  "arm": "midterm",
+  "utc": "2026-12-26T10:59:52.984003+00:00",
+  "source_sha256_lf": "515b2606aaab9de038ef9800dd7da5b77a94c83fe481f91afccc97d5d05cb420",
+  "midterm_commit": "5f12e9e27bf6d3a19ea11bf11381861049d5cb2e",
+  "frozen_data": "aab9b7c5509030a4654e5be322f236ac1a40cce9fa10a4a63fa3f135663a944a",
+  "python": "3.10.11",
+  "protocol": "one CLI call per supplied exact label, plus a separate unscored default call",
+  "timing": "wall time including CLI startup and worker teardown; one pass, not a speed claim",
+  "scores": {
+    "diagnostic": {
+      "counts": {
+        "alerts": 1,
+        "tables": 8,
+        "exact_tables": 2,
+        "target_rows": 16,
+        "found_rows": 10,
+        "correct_status": 10,
+        "exact_rows": 10,
+        "complete_rows": 16,
+        "correct_numbers": 10,
+        "conflicts": 4,
+        "true_positives": 1,
+        "false_negatives": 3,
+        "false_positives": 0,
+        "correct_conflict_refs": 1,
+        "insufficient": 0,
+        "correct_insufficient": 0,
+        "choices": 0,
+        "correct_choices": 0,
+        "unsafe_numbers": 0,
+        "absent_or_duplicate_rows": 6
+      },
+      "rates": {
+        "strict_table_accuracy": 0.25,
+        "strict_row_accuracy": 0.625,
+        "row_coverage": 0.625,
+        "status_accuracy": 0.625,
+        "alert_precision": 1.0,
+        "alert_recall": 0.25,
+        "evidence_location": 0.25
+      },
+      "cases": {
+        "D01": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D02": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D03": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D04": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D05": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D06": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D07": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D08": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        }
+      },
+      "styles": {
+        "mathbf": {
+          "alerts": 0,
+          "tables": 2,
+          "exact_tables": 0,
+          "target_rows": 4,
+          "found_rows": 2,
+          "correct_status": 2,
+          "exact_rows": 2,
+          "complete_rows": 4,
+          "correct_numbers": 2,
+          "conflicts": 1,
+          "true_positives": 0,
+          "false_negatives": 1,
+          "false_positives": 0,
+          "correct_conflict_refs": 0,
+          "insufficient": 0,
+          "correct_insufficient": 0,
+          "choices": 0,
+          "correct_choices": 0,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 2
+        },
+        "plain": {
+          "alerts": 1,
+          "tables": 2,
+          "exact_tables": 2,
+          "target_rows": 4,
+          "found_rows": 4,
+          "correct_status": 4,
+          "exact_rows": 4,
+          "complete_rows": 4,
+          "correct_numbers": 4,
+          "conflicts": 1,
+          "true_positives": 1,
+          "false_negatives": 0,
+          "false_positives": 0,
+          "correct_conflict_refs": 1,
+          "insufficient": 0,
+          "correct_insufficient": 0,
+          "choices": 0,
+          "correct_choices": 0,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 0
+        },
+        "textbf": {
+          "alerts": 0,
+          "tables": 2,
+          "exact_tables": 0,
+          "target_rows": 4,
+          "found_rows": 2,
+          "correct_status": 2,
+          "exact_rows": 2,
+          "complete_rows": 4,
+          "correct_numbers": 2,
+          "conflicts": 1,
+          "true_positives": 0,
+          "false_negatives": 1,
+          "false_positives": 0,
+          "correct_conflict_refs": 0,
+          "insufficient": 0,
+          "correct_insufficient": 0,
+          "choices": 0,
+          "correct_choices": 0,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 2
+        },
+        "underline": {
+          "alerts": 0,
+          "tables": 2,
+          "exact_tables": 0,
+          "target_rows": 4,
+          "found_rows": 2,
+          "correct_status": 2,
+          "exact_rows": 2,
+          "complete_rows": 4,
+          "correct_numbers": 2,
+          "conflicts": 1,
+          "true_positives": 0,
+          "false_negatives": 1,
+          "false_positives": 0,
+          "correct_conflict_refs": 0,
+          "insufficient": 0,
+          "correct_insufficient": 0,
+          "choices": 0,
+          "correct_choices": 0,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 2
+        }
+      },
+      "cli": {
+        "calls": 16,
+        "seconds": 3.546,
+        "median_table_seconds": 0.4111,
+        "default_silent_partial_tables": 6
+      }
+    },
+    "transfer": {
+      "counts": {
+        "alerts": 20,
+        "tables": 36,
+        "exact_tables": 12,
+        "target_rows": 108,
+        "found_rows": 72,
+        "correct_status": 72,
+        "exact_rows": 72,
+        "complete_rows": 72,
+        "correct_numbers": 48,
+        "conflicts": 30,
+        "true_positives": 20,
+        "false_negatives": 10,
+        "false_positives": 0,
+        "correct_conflict_refs": 20,
+        "insufficient": 21,
+        "correct_insufficient": 14,
+        "choices": 15,
+        "correct_choices": 10,
+        "unsafe_numbers": 0,
+        "absent_or_duplicate_rows": 36
+      },
+      "rates": {
+        "strict_table_accuracy": 0.33333,
+        "strict_row_accuracy": 0.66667,
+        "row_coverage": 0.66667,
+        "status_accuracy": 0.66667,
+        "alert_precision": 1.0,
+        "alert_recall": 0.66667,
+        "evidence_location": 0.66667
+      },
+      "cases": {
+        "F01P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F01E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F01M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "insufficient",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F02P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F02E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "needs_choice",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F02M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F03P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F03E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F03M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "insufficient",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F04P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F04E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F04M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F05P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F05E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F05M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "needs_choice",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F06P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F06E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F06M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F07P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F07E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F07M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F08P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F08E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F08M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "needs_choice",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F09P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F09E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F09M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F10P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F10E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F10M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "needs_choice",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F11P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F11E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F11M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "insufficient",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F12P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F12E": {
+          "task": false,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F12M": {
+          "task": false,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "needs_choice",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": null,
+              "found": false,
+              "status": false,
+              "evidence": false,
+              "numbers": false,
+              "missing": false,
+              "choice": false,
+              "task": false,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        }
+      },
+      "styles": {
+        "emphasis": {
+          "alerts": 6,
+          "tables": 12,
+          "exact_tables": 0,
+          "target_rows": 36,
+          "found_rows": 24,
+          "correct_status": 24,
+          "exact_rows": 24,
+          "complete_rows": 24,
+          "correct_numbers": 17,
+          "conflicts": 10,
+          "true_positives": 6,
+          "false_negatives": 4,
+          "false_positives": 0,
+          "correct_conflict_refs": 6,
+          "insufficient": 7,
+          "correct_insufficient": 3,
+          "choices": 5,
+          "correct_choices": 4,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 12
+        },
+        "multiline": {
+          "alerts": 4,
+          "tables": 12,
+          "exact_tables": 0,
+          "target_rows": 36,
+          "found_rows": 12,
+          "correct_status": 12,
+          "exact_rows": 12,
+          "complete_rows": 24,
+          "correct_numbers": 7,
+          "conflicts": 10,
+          "true_positives": 4,
+          "false_negatives": 6,
+          "false_positives": 0,
+          "correct_conflict_refs": 4,
+          "insufficient": 7,
+          "correct_insufficient": 4,
+          "choices": 5,
+          "correct_choices": 1,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 24
+        },
+        "plain": {
+          "alerts": 10,
+          "tables": 12,
+          "exact_tables": 12,
+          "target_rows": 36,
+          "found_rows": 36,
+          "correct_status": 36,
+          "exact_rows": 36,
+          "complete_rows": 24,
+          "correct_numbers": 24,
+          "conflicts": 10,
+          "true_positives": 10,
+          "false_negatives": 0,
+          "false_positives": 0,
+          "correct_conflict_refs": 10,
+          "insufficient": 7,
+          "correct_insufficient": 7,
+          "choices": 5,
+          "correct_choices": 5,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 0
+        }
+      },
+      "cli": {
+        "calls": 108,
+        "seconds": 25.8661,
+        "median_table_seconds": 0.7072,
+        "default_silent_partial_tables": 12
+      }
+    }
+  },
+  "runs": {
+    "D01": {
+      "calls": 2,
+      "seconds": 0.53489,
+      "findings": [
+        {
+          "case": "D01",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        },
+        {
+          "case": "D01",
+          "status": "conflict",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "table_line": 7,
+          "refs": [
+            "scaled-11@7",
+            "scaled-23@8",
+            "scaled-37@9",
+            "scaled-53@10",
+            "scaled-71@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "scaled-23"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 50356,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 40280,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.12952139996923506,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "D02": {
+      "calls": 2,
+      "seconds": 0.40233,
+      "findings": [
+        {
+          "case": "D02",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 46228,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.27351279999129474,
+        "findings": [
+          {
+            "case": "D02",
+            "status": "match",
+            "mean": "93.91",
+            "sample_sd": "1.18",
+            "table_line": 6,
+            "refs": [
+              "raw-11@2",
+              "raw-23@3",
+              "raw-37@4",
+              "raw-53@5",
+              "raw-71@6"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [],
+            "best_run_ids": [
+              "raw-53"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 38896,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "D03": {
+      "calls": 2,
+      "seconds": 0.41091,
+      "findings": [
+        {
+          "case": "D03",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 49720,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.2616789999883622,
+        "findings": [
+          {
+            "case": "D03",
+            "status": "match",
+            "mean": "93.91",
+            "sample_sd": "1.18",
+            "table_line": 6,
+            "refs": [
+              "raw-11@2",
+              "raw-23@3",
+              "raw-37@4",
+              "raw-53@5",
+              "raw-71@6"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [],
+            "best_run_ids": [
+              "raw-53"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 48412,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "D04": {
+      "calls": 2,
+      "seconds": 0.39402,
+      "findings": [
+        {
+          "case": "D04",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 53496,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.2702419999986887,
+        "findings": [
+          {
+            "case": "D04",
+            "status": "match",
+            "mean": "93.91",
+            "sample_sd": "1.18",
+            "table_line": 6,
+            "refs": [
+              "raw-11@2",
+              "raw-23@3",
+              "raw-37@4",
+              "raw-53@5",
+              "raw-71@6"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [],
+            "best_run_ids": [
+              "raw-53"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 20188,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "D05": {
+      "calls": 2,
+      "seconds": 0.56064,
+      "findings": [
+        {
+          "case": "D05",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        },
+        {
+          "case": "D05",
+          "status": "match",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "table_line": 7,
+          "refs": [
+            "scaled-11@7",
+            "scaled-23@8",
+            "scaled-37@9",
+            "scaled-53@10",
+            "scaled-71@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "scaled-23"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 40432,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 28516,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.1374175000237301,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "D06": {
+      "calls": 2,
+      "seconds": 0.40375,
+      "findings": [
+        {
+          "case": "D06",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 47536,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.2682588000316173,
+        "findings": [
+          {
+            "case": "D06",
+            "status": "match",
+            "mean": "93.91",
+            "sample_sd": "1.18",
+            "table_line": 6,
+            "refs": [
+              "raw-11@2",
+              "raw-23@3",
+              "raw-37@4",
+              "raw-53@5",
+              "raw-71@6"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [],
+            "best_run_ids": [
+              "raw-53"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 59748,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "D07": {
+      "calls": 2,
+      "seconds": 0.42815,
+      "findings": [
+        {
+          "case": "D07",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 51068,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.26990690000820905,
+        "findings": [
+          {
+            "case": "D07",
+            "status": "match",
+            "mean": "93.91",
+            "sample_sd": "1.18",
+            "table_line": 6,
+            "refs": [
+              "raw-11@2",
+              "raw-23@3",
+              "raw-37@4",
+              "raw-53@5",
+              "raw-71@6"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [],
+            "best_run_ids": [
+              "raw-53"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 45800,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "D08": {
+      "calls": 2,
+      "seconds": 0.41132,
+      "findings": [
+        {
+          "case": "D08",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 35312,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.29845270002260804,
+        "findings": [
+          {
+            "case": "D08",
+            "status": "match",
+            "mean": "93.91",
+            "sample_sd": "1.18",
+            "table_line": 6,
+            "refs": [
+              "raw-11@2",
+              "raw-23@3",
+              "raw-37@4",
+              "raw-53@5",
+              "raw-71@6"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [],
+            "best_run_ids": [
+              "raw-53"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 38356,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F01P": {
+      "calls": 3,
+      "seconds": 0.84111,
+      "findings": [
+        {
+          "case": "F01P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [
+            "F01-extra-41@3",
+            "F01-extra-13@8",
+            "F01-extra-29@10",
+            "F01-extra-59@14"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F01P",
+          "status": "conflict",
+          "mean": "94.09",
+          "sample_sd": "0.73",
+          "table_line": 7,
+          "refs": [
+            "F01-deep-83@7",
+            "F01-deep-13@9",
+            "F01-deep-59@11",
+            "F01-deep-41@13",
+            "F01-deep-29@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "F01-deep-83",
+            "F01-deep-41"
+          ]
+        },
+        {
+          "case": "F01P",
+          "status": "match",
+          "mean": "75.38",
+          "sample_sd": "2.52",
+          "table_line": 8,
+          "refs": [
+            "F01-short-83@2",
+            "F01-short-29@4",
+            "F01-short-41@5",
+            "F01-short-13@6",
+            "F01-short-59@12"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F01-short-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 15168,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 51592,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 44564,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.141553399967961,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F01E": {
+      "calls": 3,
+      "seconds": 0.69926,
+      "findings": [
+        {
+          "case": "F01E",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [
+            "F01-extra-41@3",
+            "F01-extra-13@8",
+            "F01-extra-29@10",
+            "F01-extra-59@14"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F01E",
+          "status": "match",
+          "mean": "75.38",
+          "sample_sd": "2.52",
+          "table_line": 8,
+          "refs": [
+            "F01-short-83@2",
+            "F01-short-29@4",
+            "F01-short-41@5",
+            "F01-short-13@6",
+            "F01-short-59@12"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F01-short-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 49276,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 21348,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.13560360006522387,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F01M": {
+      "calls": 3,
+      "seconds": 0.56519,
+      "findings": [
+        {
+          "case": "F01M",
+          "status": "conflict",
+          "mean": "94.09",
+          "sample_sd": "0.73",
+          "table_line": 10,
+          "refs": [
+            "F01-deep-83@7",
+            "F01-deep-13@9",
+            "F01-deep-59@11",
+            "F01-deep-41@13",
+            "F01-deep-29@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "F01-deep-83",
+            "F01-deep-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 39000,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.2855110999662429,
+        "findings": [
+          {
+            "case": "F01M",
+            "status": "conflict",
+            "mean": "94.09",
+            "sample_sd": "0.73",
+            "table_line": 10,
+            "refs": [
+              "F01-deep-83@7",
+              "F01-deep-13@9",
+              "F01-deep-59@11",
+              "F01-deep-41@13",
+              "F01-deep-29@15"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [
+              "mean_matches_best_run"
+            ],
+            "best_run_ids": [
+              "F01-deep-83",
+              "F01-deep-41"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 56432,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F02P": {
+      "calls": 3,
+      "seconds": 0.84845,
+      "findings": [
+        {
+          "case": "F02P",
+          "status": "conflict",
+          "mean": "74.27",
+          "sample_sd": "2.72",
+          "table_line": 6,
+          "refs": [
+            "F02-short-13@2",
+            "F02-short-29@6",
+            "F02-short-83@7",
+            "F02-short-59@12",
+            "F02-short-41@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F02-short-41"
+          ]
+        },
+        {
+          "case": "F02P",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F02P",
+          "status": "match",
+          "mean": "92.98",
+          "sample_sd": "1.18",
+          "table_line": 8,
+          "refs": [
+            "F02-deep-13@8",
+            "F02-deep-59@9",
+            "F02-deep-83@10",
+            "F02-deep-41@11",
+            "F02-deep-29@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F02-deep-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 47020,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 48276,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 39536,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.1477587999543175,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F02E": {
+      "calls": 3,
+      "seconds": 0.69414,
+      "findings": [
+        {
+          "case": "F02E",
+          "status": "conflict",
+          "mean": "74.27",
+          "sample_sd": "2.72",
+          "table_line": 6,
+          "refs": [
+            "F02-short-13@2",
+            "F02-short-29@6",
+            "F02-short-83@7",
+            "F02-short-59@12",
+            "F02-short-41@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F02-short-41"
+          ]
+        },
+        {
+          "case": "F02E",
+          "status": "match",
+          "mean": "92.98",
+          "sample_sd": "1.18",
+          "table_line": 8,
+          "refs": [
+            "F02-deep-13@8",
+            "F02-deep-59@9",
+            "F02-deep-83@10",
+            "F02-deep-41@11",
+            "F02-deep-29@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F02-deep-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 41048,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 58000,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.13972090010065585,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F02M": {
+      "calls": 3,
+      "seconds": 0.5581,
+      "findings": [
+        {
+          "case": "F02M",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 10,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 42944,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.2963268000166863,
+        "findings": [
+          {
+            "case": "F02M",
+            "status": "needs_choice",
+            "mean": null,
+            "sample_sd": null,
+            "table_line": 10,
+            "refs": [],
+            "missing_seeds": [],
+            "candidates": [
+              "extra",
+              "short"
+            ],
+            "reasons": [],
+            "best_run_ids": []
+          }
+        ],
+        "workers": [
+          {
+            "pid": 56484,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F03P": {
+      "calls": 3,
+      "seconds": 0.85193,
+      "findings": [
+        {
+          "case": "F03P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [
+            "F03-short-41@4",
+            "F03-short-13@7",
+            "F03-short-59@9",
+            "F03-short-13@10",
+            "F03-short-29@11"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "duplicate_run_id",
+            "duplicate_seed",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F03P",
+          "status": "match",
+          "mean": "92.04",
+          "sample_sd": "0.92",
+          "table_line": 7,
+          "refs": [
+            "F03-deep-83@3",
+            "F03-deep-13@5",
+            "F03-deep-59@6",
+            "F03-deep-41@12",
+            "F03-deep-29@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F03-deep-83",
+            "F03-deep-59"
+          ]
+        },
+        {
+          "case": "F03P",
+          "status": "conflict",
+          "mean": "92.7",
+          "sample_sd": "1.4",
+          "table_line": 8,
+          "refs": [
+            "F03-extra-59@2",
+            "F03-extra-41@8",
+            "F03-extra-29@14",
+            "F03-extra-13@15",
+            "F03-extra-83@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F03-extra-83"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 58428,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 46100,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 15120,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.13483870006166399,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F03E": {
+      "calls": 3,
+      "seconds": 0.69881,
+      "findings": [
+        {
+          "case": "F03E",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [
+            "F03-short-41@4",
+            "F03-short-13@7",
+            "F03-short-59@9",
+            "F03-short-13@10",
+            "F03-short-29@11"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "duplicate_run_id",
+            "duplicate_seed",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F03E",
+          "status": "conflict",
+          "mean": "92.7",
+          "sample_sd": "1.4",
+          "table_line": 8,
+          "refs": [
+            "F03-extra-59@2",
+            "F03-extra-41@8",
+            "F03-extra-29@14",
+            "F03-extra-13@15",
+            "F03-extra-83@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F03-extra-83"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 30456,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 19372,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.13040219992399216,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F03M": {
+      "calls": 3,
+      "seconds": 0.57404,
+      "findings": [
+        {
+          "case": "F03M",
+          "status": "match",
+          "mean": "92.04",
+          "sample_sd": "0.92",
+          "table_line": 10,
+          "refs": [
+            "F03-deep-83@3",
+            "F03-deep-13@5",
+            "F03-deep-59@6",
+            "F03-deep-41@12",
+            "F03-deep-29@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F03-deep-83",
+            "F03-deep-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 44536,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.28534630010835826,
+        "findings": [
+          {
+            "case": "F03M",
+            "status": "match",
+            "mean": "92.04",
+            "sample_sd": "0.92",
+            "table_line": 10,
+            "refs": [
+              "F03-deep-83@3",
+              "F03-deep-13@5",
+              "F03-deep-59@6",
+              "F03-deep-41@12",
+              "F03-deep-29@13"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [],
+            "best_run_ids": [
+              "F03-deep-83",
+              "F03-deep-59"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 17928,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F04P": {
+      "calls": 3,
+      "seconds": 0.86987,
+      "findings": [
+        {
+          "case": "F04P",
+          "status": "match",
+          "mean": "92.31",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "F04-extra-29@5",
+            "F04-extra-83@7",
+            "F04-extra-41@8",
+            "F04-extra-59@14",
+            "F04-extra-13@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-extra-13"
+          ]
+        },
+        {
+          "case": "F04P",
+          "status": "match",
+          "mean": "92.3",
+          "sample_sd": "0.6",
+          "table_line": 7,
+          "refs": [
+            "F04-deep-29@2",
+            "F04-deep-41@3",
+            "F04-deep-13@4",
+            "F04-deep-83@6",
+            "F04-deep-59@10"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-deep-59"
+          ]
+        },
+        {
+          "case": "F04P",
+          "status": "match",
+          "mean": "72.93",
+          "sample_sd": "1.16",
+          "table_line": 8,
+          "refs": [
+            "F04-short-83@9",
+            "F04-short-29@11",
+            "F04-short-13@12",
+            "F04-short-41@13",
+            "F04-short-59@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-short-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 28764,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 58460,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 55436,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.14730609999969602,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F04E": {
+      "calls": 3,
+      "seconds": 0.6898,
+      "findings": [
+        {
+          "case": "F04E",
+          "status": "match",
+          "mean": "92.31",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "F04-extra-29@5",
+            "F04-extra-83@7",
+            "F04-extra-41@8",
+            "F04-extra-59@14",
+            "F04-extra-13@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-extra-13"
+          ]
+        },
+        {
+          "case": "F04E",
+          "status": "match",
+          "mean": "72.93",
+          "sample_sd": "1.16",
+          "table_line": 8,
+          "refs": [
+            "F04-short-83@9",
+            "F04-short-29@11",
+            "F04-short-13@12",
+            "F04-short-41@13",
+            "F04-short-59@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-short-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 49808,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 32964,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.15670509997289628,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F04M": {
+      "calls": 3,
+      "seconds": 0.5787,
+      "findings": [
+        {
+          "case": "F04M",
+          "status": "match",
+          "mean": "92.3",
+          "sample_sd": "0.6",
+          "table_line": 10,
+          "refs": [
+            "F04-deep-29@2",
+            "F04-deep-41@3",
+            "F04-deep-13@4",
+            "F04-deep-83@6",
+            "F04-deep-59@10"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-deep-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 56116,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.27656399994157255,
+        "findings": [
+          {
+            "case": "F04M",
+            "status": "match",
+            "mean": "92.3",
+            "sample_sd": "0.6",
+            "table_line": 10,
+            "refs": [
+              "F04-deep-29@2",
+              "F04-deep-41@3",
+              "F04-deep-13@4",
+              "F04-deep-83@6",
+              "F04-deep-59@10"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [],
+            "best_run_ids": [
+              "F04-deep-59"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 52732,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F05P": {
+      "calls": 3,
+      "seconds": 0.83388,
+      "findings": [
+        {
+          "case": "F05P",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "deep",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F05P",
+          "status": "conflict",
+          "mean": "98.22",
+          "sample_sd": "1.86",
+          "table_line": 7,
+          "refs": [
+            "F05-short-41@2",
+            "F05-short-83@3",
+            "F05-short-29@5",
+            "F05-short-59@8",
+            "F05-short-13@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F05-short-41",
+            "F05-short-13"
+          ]
+        },
+        {
+          "case": "F05P",
+          "status": "match",
+          "mean": "97.78",
+          "sample_sd": "3.14",
+          "table_line": 8,
+          "refs": [
+            "F05-extra-41@4",
+            "F05-extra-13@6",
+            "F05-extra-59@7",
+            "F05-extra-83@13",
+            "F05-extra-29@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F05-extra-41",
+            "F05-extra-83",
+            "F05-extra-29"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 28152,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 55480,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 27572,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.1405701000476256,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F05E": {
+      "calls": 3,
+      "seconds": 0.7068,
+      "findings": [
+        {
+          "case": "F05E",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "deep",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F05E",
+          "status": "match",
+          "mean": "97.78",
+          "sample_sd": "3.14",
+          "table_line": 8,
+          "refs": [
+            "F05-extra-41@4",
+            "F05-extra-13@6",
+            "F05-extra-59@7",
+            "F05-extra-83@13",
+            "F05-extra-29@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F05-extra-41",
+            "F05-extra-83",
+            "F05-extra-29"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 41236,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 46932,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.13454270001966506,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F05M": {
+      "calls": 3,
+      "seconds": 0.57183,
+      "findings": [
+        {
+          "case": "F05M",
+          "status": "conflict",
+          "mean": "98.22",
+          "sample_sd": "1.86",
+          "table_line": 10,
+          "refs": [
+            "F05-short-41@2",
+            "F05-short-83@3",
+            "F05-short-29@5",
+            "F05-short-59@8",
+            "F05-short-13@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F05-short-41",
+            "F05-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 50148,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.286886400077492,
+        "findings": [
+          {
+            "case": "F05M",
+            "status": "conflict",
+            "mean": "98.22",
+            "sample_sd": "1.86",
+            "table_line": 10,
+            "refs": [
+              "F05-short-41@2",
+              "F05-short-83@3",
+              "F05-short-29@5",
+              "F05-short-59@8",
+              "F05-short-13@11"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [
+              "sample_sd_mismatch"
+            ],
+            "best_run_ids": [
+              "F05-short-41",
+              "F05-short-13"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 43628,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F06P": {
+      "calls": 3,
+      "seconds": 0.8952,
+      "findings": [
+        {
+          "case": "F06P",
+          "status": "conflict",
+          "mean": "98.22",
+          "sample_sd": "0.99",
+          "table_line": 6,
+          "refs": [
+            "F06-extra-41@4",
+            "F06-extra-13@11",
+            "F06-extra-59@14",
+            "F06-extra-29@15",
+            "F06-extra-83@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "F06-extra-29"
+          ]
+        },
+        {
+          "case": "F06P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F06-deep-29@2",
+            "F06-deep-59@3",
+            "F06-deep-13@5",
+            "F06-deep-41@8",
+            "F06-deep-83@12"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "incomplete_run",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F06P",
+          "status": "match",
+          "mean": "96.00",
+          "sample_sd": "3.30",
+          "table_line": 8,
+          "refs": [
+            "F06-short-83@6",
+            "F06-short-13@7",
+            "F06-short-41@9",
+            "F06-short-29@10",
+            "F06-short-59@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F06-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 13216,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 45332,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 21708,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.13913570006843656,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F06E": {
+      "calls": 3,
+      "seconds": 0.74883,
+      "findings": [
+        {
+          "case": "F06E",
+          "status": "conflict",
+          "mean": "98.22",
+          "sample_sd": "0.99",
+          "table_line": 6,
+          "refs": [
+            "F06-extra-41@4",
+            "F06-extra-13@11",
+            "F06-extra-59@14",
+            "F06-extra-29@15",
+            "F06-extra-83@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "F06-extra-29"
+          ]
+        },
+        {
+          "case": "F06E",
+          "status": "match",
+          "mean": "96.00",
+          "sample_sd": "3.30",
+          "table_line": 8,
+          "refs": [
+            "F06-short-83@6",
+            "F06-short-13@7",
+            "F06-short-41@9",
+            "F06-short-29@10",
+            "F06-short-59@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F06-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 30748,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 52024,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.13717409991659224,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F06M": {
+      "calls": 3,
+      "seconds": 0.60556,
+      "findings": [
+        {
+          "case": "F06M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 10,
+          "refs": [
+            "F06-deep-29@2",
+            "F06-deep-59@3",
+            "F06-deep-13@5",
+            "F06-deep-41@8",
+            "F06-deep-83@12"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "incomplete_run",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 2552,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.3188405999680981,
+        "findings": [
+          {
+            "case": "F06M",
+            "status": "insufficient",
+            "mean": null,
+            "sample_sd": null,
+            "table_line": 10,
+            "refs": [
+              "F06-deep-29@2",
+              "F06-deep-59@3",
+              "F06-deep-13@5",
+              "F06-deep-41@8",
+              "F06-deep-83@12"
+            ],
+            "missing_seeds": [
+              83
+            ],
+            "candidates": [],
+            "reasons": [
+              "incomplete_run",
+              "missing_seed"
+            ],
+            "best_run_ids": []
+          }
+        ],
+        "workers": [
+          {
+            "pid": 53612,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F07P": {
+      "calls": 3,
+      "seconds": 0.90889,
+      "findings": [
+        {
+          "case": "F07P",
+          "status": "match",
+          "mean": "97.33",
+          "sample_sd": "2.90",
+          "table_line": 6,
+          "refs": [
+            "F07-short-83@4",
+            "F07-short-13@9",
+            "F07-short-29@10",
+            "F07-short-41@11",
+            "F07-short-59@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F07-short-83",
+            "F07-short-41"
+          ]
+        },
+        {
+          "case": "F07P",
+          "status": "conflict",
+          "mean": "97.78",
+          "sample_sd": "3.14",
+          "table_line": 7,
+          "refs": [
+            "F07-deep-41@2",
+            "F07-deep-83@5",
+            "F07-deep-29@8",
+            "F07-deep-13@12",
+            "F07-deep-59@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F07-deep-41",
+            "F07-deep-83",
+            "F07-deep-13"
+          ]
+        },
+        {
+          "case": "F07P",
+          "status": "match",
+          "mean": "98.7",
+          "sample_sd": "2.0",
+          "table_line": 8,
+          "refs": [
+            "F07-extra-29@3",
+            "F07-extra-83@6",
+            "F07-extra-59@7",
+            "F07-extra-13@13",
+            "F07-extra-41@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F07-extra-83",
+            "F07-extra-59",
+            "F07-extra-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 53312,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 42104,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 4008,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.1621519000036642,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F07E": {
+      "calls": 3,
+      "seconds": 0.78478,
+      "findings": [
+        {
+          "case": "F07E",
+          "status": "match",
+          "mean": "97.33",
+          "sample_sd": "2.90",
+          "table_line": 6,
+          "refs": [
+            "F07-short-83@4",
+            "F07-short-13@9",
+            "F07-short-29@10",
+            "F07-short-41@11",
+            "F07-short-59@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F07-short-83",
+            "F07-short-41"
+          ]
+        },
+        {
+          "case": "F07E",
+          "status": "match",
+          "mean": "98.7",
+          "sample_sd": "2.0",
+          "table_line": 8,
+          "refs": [
+            "F07-extra-29@3",
+            "F07-extra-83@6",
+            "F07-extra-59@7",
+            "F07-extra-13@13",
+            "F07-extra-41@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F07-extra-83",
+            "F07-extra-59",
+            "F07-extra-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 45088,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 43012,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.1572458998998627,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F07M": {
+      "calls": 3,
+      "seconds": 0.54447,
+      "findings": [
+        {
+          "case": "F07M",
+          "status": "conflict",
+          "mean": "97.78",
+          "sample_sd": "3.14",
+          "table_line": 10,
+          "refs": [
+            "F07-deep-41@2",
+            "F07-deep-83@5",
+            "F07-deep-29@8",
+            "F07-deep-13@12",
+            "F07-deep-59@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F07-deep-41",
+            "F07-deep-83",
+            "F07-deep-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 49300,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.26007830002345145,
+        "findings": [
+          {
+            "case": "F07M",
+            "status": "conflict",
+            "mean": "97.78",
+            "sample_sd": "3.14",
+            "table_line": 10,
+            "refs": [
+              "F07-deep-41@2",
+              "F07-deep-83@5",
+              "F07-deep-29@8",
+              "F07-deep-13@12",
+              "F07-deep-59@16"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [
+              "mean_mismatch"
+            ],
+            "best_run_ids": [
+              "F07-deep-41",
+              "F07-deep-83",
+              "F07-deep-13"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 58536,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F08P": {
+      "calls": 3,
+      "seconds": 0.84533,
+      "findings": [
+        {
+          "case": "F08P",
+          "status": "conflict",
+          "mean": "90.22",
+          "sample_sd": "3.72",
+          "table_line": 6,
+          "refs": [
+            "F08-deep-83@2",
+            "F08-deep-59@5",
+            "F08-deep-29@7",
+            "F08-deep-41@11",
+            "F08-deep-13@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F08-deep-59",
+            "F08-deep-13"
+          ]
+        },
+        {
+          "case": "F08P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F08-short-59@4",
+            "F08-short-29@6",
+            "F08-short-13@10",
+            "F08-short-41@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F08P",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 7564,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 50852,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 28256,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.1430634999414906,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F08E": {
+      "calls": 3,
+      "seconds": 0.70329,
+      "findings": [
+        {
+          "case": "F08E",
+          "status": "conflict",
+          "mean": "90.22",
+          "sample_sd": "3.72",
+          "table_line": 6,
+          "refs": [
+            "F08-deep-83@2",
+            "F08-deep-59@5",
+            "F08-deep-29@7",
+            "F08-deep-41@11",
+            "F08-deep-13@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F08-deep-59",
+            "F08-deep-13"
+          ]
+        },
+        {
+          "case": "F08E",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 50388,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 59556,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.13444039993919432,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F08M": {
+      "calls": 3,
+      "seconds": 0.56328,
+      "findings": [
+        {
+          "case": "F08M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 10,
+          "refs": [
+            "F08-short-59@4",
+            "F08-short-29@6",
+            "F08-short-13@10",
+            "F08-short-41@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 23456,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.2814758000895381,
+        "findings": [
+          {
+            "case": "F08M",
+            "status": "insufficient",
+            "mean": null,
+            "sample_sd": null,
+            "table_line": 10,
+            "refs": [
+              "F08-short-59@4",
+              "F08-short-29@6",
+              "F08-short-13@10",
+              "F08-short-41@15"
+            ],
+            "missing_seeds": [
+              83
+            ],
+            "candidates": [],
+            "reasons": [
+              "missing_seed"
+            ],
+            "best_run_ids": []
+          }
+        ],
+        "workers": [
+          {
+            "pid": 25544,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F09P": {
+      "calls": 3,
+      "seconds": 0.87817,
+      "findings": [
+        {
+          "case": "F09P",
+          "status": "match",
+          "mean": "94.2",
+          "sample_sd": "1.2",
+          "table_line": 6,
+          "refs": [
+            "F09-deep-83@2",
+            "F09-deep-29@6",
+            "F09-deep-41@9",
+            "F09-deep-13@12",
+            "F09-deep-59@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F09-deep-83",
+            "F09-deep-29",
+            "F09-deep-13",
+            "F09-deep-59"
+          ]
+        },
+        {
+          "case": "F09P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F09-short-41@3",
+            "F09-short-59@8",
+            "F09-short-13@10",
+            "F09-short-13@13",
+            "F09-short-29@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "duplicate_run_id",
+            "duplicate_seed",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F09P",
+          "status": "conflict",
+          "mean": "92.11",
+          "sample_sd": "1.86",
+          "table_line": 8,
+          "refs": [
+            "F09-extra-83@4",
+            "F09-extra-41@5",
+            "F09-extra-13@7",
+            "F09-extra-59@11",
+            "F09-extra-29@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F09-extra-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 46760,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 46444,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 56024,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.14254650007933378,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F09E": {
+      "calls": 3,
+      "seconds": 0.75504,
+      "findings": [
+        {
+          "case": "F09E",
+          "status": "match",
+          "mean": "94.2",
+          "sample_sd": "1.2",
+          "table_line": 6,
+          "refs": [
+            "F09-deep-83@2",
+            "F09-deep-29@6",
+            "F09-deep-41@9",
+            "F09-deep-13@12",
+            "F09-deep-59@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F09-deep-83",
+            "F09-deep-29",
+            "F09-deep-13",
+            "F09-deep-59"
+          ]
+        },
+        {
+          "case": "F09E",
+          "status": "conflict",
+          "mean": "92.11",
+          "sample_sd": "1.86",
+          "table_line": 8,
+          "refs": [
+            "F09-extra-83@4",
+            "F09-extra-41@5",
+            "F09-extra-13@7",
+            "F09-extra-59@11",
+            "F09-extra-29@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F09-extra-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 52824,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 48832,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.15443510003387928,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F09M": {
+      "calls": 3,
+      "seconds": 0.56077,
+      "findings": [
+        {
+          "case": "F09M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 10,
+          "refs": [
+            "F09-short-41@3",
+            "F09-short-59@8",
+            "F09-short-13@10",
+            "F09-short-13@13",
+            "F09-short-29@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "duplicate_run_id",
+            "duplicate_seed",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 27260,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.2570504000177607,
+        "findings": [
+          {
+            "case": "F09M",
+            "status": "insufficient",
+            "mean": null,
+            "sample_sd": null,
+            "table_line": 10,
+            "refs": [
+              "F09-short-41@3",
+              "F09-short-59@8",
+              "F09-short-13@10",
+              "F09-short-13@13",
+              "F09-short-29@15"
+            ],
+            "missing_seeds": [
+              83
+            ],
+            "candidates": [],
+            "reasons": [
+              "duplicate_run_id",
+              "duplicate_seed",
+              "missing_seed"
+            ],
+            "best_run_ids": []
+          }
+        ],
+        "workers": [
+          {
+            "pid": 57028,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F10P": {
+      "calls": 3,
+      "seconds": 0.86384,
+      "findings": [
+        {
+          "case": "F10P",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F10P",
+          "status": "match",
+          "mean": "93.68",
+          "sample_sd": "1.44",
+          "table_line": 7,
+          "refs": [
+            "F10-deep-13@2",
+            "F10-deep-59@5",
+            "F10-deep-29@10",
+            "F10-deep-83@11",
+            "F10-deep-41@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F10-deep-13",
+            "F10-deep-59",
+            "F10-deep-83"
+          ]
+        },
+        {
+          "case": "F10P",
+          "status": "conflict",
+          "mean": "94.74",
+          "sample_sd": "0.00",
+          "table_line": 8,
+          "refs": [
+            "F10-short-59@4",
+            "F10-short-41@7",
+            "F10-short-29@12",
+            "F10-short-83@13",
+            "F10-short-13@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F10-short-59",
+            "F10-short-41",
+            "F10-short-29",
+            "F10-short-83",
+            "F10-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 58516,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 37364,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 54756,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.1545601999387145,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F10E": {
+      "calls": 3,
+      "seconds": 0.70763,
+      "findings": [
+        {
+          "case": "F10E",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F10E",
+          "status": "conflict",
+          "mean": "94.74",
+          "sample_sd": "0.00",
+          "table_line": 8,
+          "refs": [
+            "F10-short-59@4",
+            "F10-short-41@7",
+            "F10-short-29@12",
+            "F10-short-83@13",
+            "F10-short-13@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F10-short-59",
+            "F10-short-41",
+            "F10-short-29",
+            "F10-short-83",
+            "F10-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 58904,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 56268,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.14028689998667687,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F10M": {
+      "calls": 3,
+      "seconds": 0.58194,
+      "findings": [
+        {
+          "case": "F10M",
+          "status": "match",
+          "mean": "93.68",
+          "sample_sd": "1.44",
+          "table_line": 10,
+          "refs": [
+            "F10-deep-13@2",
+            "F10-deep-59@5",
+            "F10-deep-29@10",
+            "F10-deep-83@11",
+            "F10-deep-41@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F10-deep-13",
+            "F10-deep-59",
+            "F10-deep-83"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 19136,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.2963964999653399,
+        "findings": [
+          {
+            "case": "F10M",
+            "status": "match",
+            "mean": "93.68",
+            "sample_sd": "1.44",
+            "table_line": 10,
+            "refs": [
+              "F10-deep-13@2",
+              "F10-deep-59@5",
+              "F10-deep-29@10",
+              "F10-deep-83@11",
+              "F10-deep-41@16"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [],
+            "best_run_ids": [
+              "F10-deep-13",
+              "F10-deep-59",
+              "F10-deep-83"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 55456,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F11P": {
+      "calls": 3,
+      "seconds": 0.86714,
+      "findings": [
+        {
+          "case": "F11P",
+          "status": "match",
+          "mean": "94.74",
+          "sample_sd": "1.86",
+          "table_line": 6,
+          "refs": [
+            "F11-short-59@5",
+            "F11-short-29@7",
+            "F11-short-13@11",
+            "F11-short-83@14",
+            "F11-short-41@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F11-short-83"
+          ]
+        },
+        {
+          "case": "F11P",
+          "status": "conflict",
+          "mean": "94.21",
+          "sample_sd": "2.20",
+          "table_line": 7,
+          "refs": [
+            "F11-deep-13@3",
+            "F11-deep-83@4",
+            "F11-deep-41@8",
+            "F11-deep-29@10",
+            "F11-deep-59@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F11-deep-41"
+          ]
+        },
+        {
+          "case": "F11P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [
+            "F11-extra-59@2",
+            "F11-extra-13@6",
+            "F11-extra-83@9",
+            "F11-extra-41@12",
+            "F11-extra-29@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "ledger_metric_disagrees_with_counts"
+          ],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 54636,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 42216,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 31008,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.13574259995948523,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F11E": {
+      "calls": 3,
+      "seconds": 0.72334,
+      "findings": [
+        {
+          "case": "F11E",
+          "status": "match",
+          "mean": "94.74",
+          "sample_sd": "1.86",
+          "table_line": 6,
+          "refs": [
+            "F11-short-59@5",
+            "F11-short-29@7",
+            "F11-short-13@11",
+            "F11-short-83@14",
+            "F11-short-41@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F11-short-83"
+          ]
+        },
+        {
+          "case": "F11E",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [
+            "F11-extra-59@2",
+            "F11-extra-13@6",
+            "F11-extra-83@9",
+            "F11-extra-41@12",
+            "F11-extra-29@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "ledger_metric_disagrees_with_counts"
+          ],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 57292,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 46896,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.1449488999787718,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F11M": {
+      "calls": 3,
+      "seconds": 0.59138,
+      "findings": [
+        {
+          "case": "F11M",
+          "status": "conflict",
+          "mean": "94.21",
+          "sample_sd": "2.20",
+          "table_line": 10,
+          "refs": [
+            "F11-deep-13@3",
+            "F11-deep-83@4",
+            "F11-deep-41@8",
+            "F11-deep-29@10",
+            "F11-deep-59@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F11-deep-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 38236,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.2991374999983236,
+        "findings": [
+          {
+            "case": "F11M",
+            "status": "conflict",
+            "mean": "94.21",
+            "sample_sd": "2.20",
+            "table_line": 10,
+            "refs": [
+              "F11-deep-13@3",
+              "F11-deep-83@4",
+              "F11-deep-41@8",
+              "F11-deep-29@10",
+              "F11-deep-59@13"
+            ],
+            "missing_seeds": [],
+            "candidates": [],
+            "reasons": [
+              "mean_mismatch"
+            ],
+            "best_run_ids": [
+              "F11-deep-41"
+            ]
+          }
+        ],
+        "workers": [
+          {
+            "pid": 35064,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    },
+    "F12P": {
+      "calls": 3,
+      "seconds": 0.84748,
+      "findings": [
+        {
+          "case": "F12P",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "deep",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F12P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F12-deep-59@2",
+            "F12-deep-13@3",
+            "F12-deep-83@6",
+            "F12-deep-41@11",
+            "F12-deep-29@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "incomplete_run",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F12P",
+          "status": "match",
+          "mean": "94.74",
+          "sample_sd": "0.00",
+          "table_line": 8,
+          "refs": [
+            "F12-extra-83@5",
+            "F12-extra-29@7",
+            "F12-extra-59@8",
+            "F12-extra-41@10",
+            "F12-extra-13@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F12-extra-83",
+            "F12-extra-29",
+            "F12-extra-59",
+            "F12-extra-41",
+            "F12-extra-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 49116,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 54232,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 52184,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.14368780003860593,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F12E": {
+      "calls": 3,
+      "seconds": 0.71496,
+      "findings": [
+        {
+          "case": "F12E",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "deep",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F12E",
+          "status": "match",
+          "mean": "94.74",
+          "sample_sd": "0.00",
+          "table_line": 8,
+          "refs": [
+            "F12-extra-83@5",
+            "F12-extra-29@7",
+            "F12-extra-59@8",
+            "F12-extra-41@10",
+            "F12-extra-13@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F12-extra-83",
+            "F12-extra-29",
+            "F12-extra-59",
+            "F12-extra-41",
+            "F12-extra-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 49648,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 2444,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": false,
+      "default": {
+        "error": "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "seconds": 0.139611899969168,
+        "findings": [],
+        "workers": []
+      }
+    },
+    "F12M": {
+      "calls": 3,
+      "seconds": 0.59284,
+      "findings": [
+        {
+          "case": "F12M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 10,
+          "refs": [
+            "F12-deep-59@2",
+            "F12-deep-13@3",
+            "F12-deep-83@6",
+            "F12-deep-41@11",
+            "F12-deep-29@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "incomplete_run",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 7748,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\",
+        "paper-audit: select one numeric row with --row; expected: label & $mean \\pm SD$ \\\\"
+      ],
+      "silent_partial": true,
+      "default": {
+        "seconds": 0.29776220000348985,
+        "findings": [
+          {
+            "case": "F12M",
+            "status": "insufficient",
+            "mean": null,
+            "sample_sd": null,
+            "table_line": 10,
+            "refs": [
+              "F12-deep-59@2",
+              "F12-deep-13@3",
+              "F12-deep-83@6",
+              "F12-deep-41@11",
+              "F12-deep-29@15"
+            ],
+            "missing_seeds": [
+              83
+            ],
+            "candidates": [],
+            "reasons": [
+              "incomplete_run",
+              "missing_seed"
+            ],
+            "best_run_ids": []
+          }
+        ],
+        "workers": [
+          {
+            "pid": 57360,
+            "exit_code": 0,
+            "timed_out": false,
+            "active_before_cleanup": 0,
+            "active_after_cleanup": 0
+          }
+        ]
+      }
+    }
+  }
+}

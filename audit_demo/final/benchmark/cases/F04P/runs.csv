@@ -1,0 +1,16 @@
+run_id,config,seed,status,n_test,correct,accuracy_pct
+F04-deep-29,deep,29,completed,450,412,91.5555555556
+F04-deep-41,deep,41,completed,450,416,92.4444444444
+F04-deep-13,deep,13,completed,450,417,92.6666666667
+F04-extra-29,extra,29,completed,450,418,92.8888888889
+F04-deep-83,deep,83,completed,450,413,91.7777777778
+F04-extra-83,extra,83,completed,450,410,91.1111111111
+F04-extra-41,extra,41,completed,450,411,91.3333333333
+F04-short-83,short,83,completed,450,324,72.0000000000
+F04-deep-59,deep,59,completed,450,418,92.8888888889
+F04-short-29,short,29,completed,450,330,73.3333333333
+F04-short-13,short,13,completed,450,323,71.7777777778
+F04-short-41,short,41,completed,450,336,74.6666666667
+F04-extra-59,extra,59,completed,450,415,92.2222222222
+F04-short-59,short,59,completed,450,328,72.8888888889
+F04-extra-13,extra,13,completed,450,423,94.0000000000

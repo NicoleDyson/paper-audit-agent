@@ -1,0 +1,23 @@
+{
+  "table_id": "tab:ablation",
+  "metric": "accuracy_percent",
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "variants": {
+    "SGD/raw": [
+      "raw"
+    ],
+    "SGD/standardized": [
+      "scaled"
+    ],
+    "SGD": [
+      "raw",
+      "scaled"
+    ]
+  }
+}

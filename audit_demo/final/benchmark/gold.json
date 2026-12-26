@@ -1,0 +1,2403 @@
+{
+  "D01": {
+    "suite": "diagnostic",
+    "style": "plain",
+    "family": "C02",
+    "rows": [
+      {
+        "label": "SGD/raw",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "SGD/standardized",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "D02": {
+    "suite": "diagnostic",
+    "style": "mathbf",
+    "family": "C02",
+    "rows": [
+      {
+        "label": "SGD/raw",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "SGD/standardized",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "D03": {
+    "suite": "diagnostic",
+    "style": "textbf",
+    "family": "C02",
+    "rows": [
+      {
+        "label": "SGD/raw",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "SGD/standardized",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "D04": {
+    "suite": "diagnostic",
+    "style": "underline",
+    "family": "C02",
+    "rows": [
+      {
+        "label": "SGD/raw",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "SGD/standardized",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "D05": {
+    "suite": "diagnostic",
+    "style": "plain",
+    "family": "C07",
+    "rows": [
+      {
+        "label": "SGD/raw",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "SGD/standardized",
+        "table_line": 7,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "D06": {
+    "suite": "diagnostic",
+    "style": "mathbf",
+    "family": "C07",
+    "rows": [
+      {
+        "label": "SGD/raw",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "SGD/standardized",
+        "table_line": 7,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "D07": {
+    "suite": "diagnostic",
+    "style": "textbf",
+    "family": "C07",
+    "rows": [
+      {
+        "label": "SGD/raw",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "SGD/standardized",
+        "table_line": 7,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "D08": {
+    "suite": "diagnostic",
+    "style": "underline",
+    "family": "C07",
+    "rows": [
+      {
+        "label": "SGD/raw",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.91",
+        "sample_sd": "1.18",
+        "refs": [
+          "raw-11@2",
+          "raw-23@3",
+          "raw-37@4",
+          "raw-53@5",
+          "raw-71@6"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "SGD/standardized",
+        "table_line": 7,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "95.02",
+        "sample_sd": "0.25",
+        "refs": [
+          "scaled-11@7",
+          "scaled-23@8",
+          "scaled-37@9",
+          "scaled-53@10",
+          "scaled-71@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F01P": {
+    "suite": "transfer",
+    "family": "F01",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Extra trees",
+        "table_line": 6,
+        "status": "insufficient",
+        "treatment": "omit",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F01-extra-41@3",
+          "F01-extra-13@8",
+          "F01-extra-29@10",
+          "F01-extra-59@14"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "94.09",
+        "sample_sd": "0.73",
+        "refs": [
+          "F01-deep-83@7",
+          "F01-deep-13@9",
+          "F01-deep-59@11",
+          "F01-deep-41@13",
+          "F01-deep-29@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "75.38",
+        "sample_sd": "2.52",
+        "refs": [
+          "F01-short-83@2",
+          "F01-short-29@4",
+          "F01-short-41@5",
+          "F01-short-13@6",
+          "F01-short-59@12"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F01E": {
+    "suite": "transfer",
+    "family": "F01",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Extra trees",
+        "table_line": 6,
+        "status": "insufficient",
+        "treatment": "omit",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F01-extra-41@3",
+          "F01-extra-13@8",
+          "F01-extra-29@10",
+          "F01-extra-59@14"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "94.09",
+        "sample_sd": "0.73",
+        "refs": [
+          "F01-deep-83@7",
+          "F01-deep-13@9",
+          "F01-deep-59@11",
+          "F01-deep-41@13",
+          "F01-deep-29@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "75.38",
+        "sample_sd": "2.52",
+        "refs": [
+          "F01-short-83@2",
+          "F01-short-29@4",
+          "F01-short-41@5",
+          "F01-short-13@6",
+          "F01-short-59@12"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F01M": {
+    "suite": "transfer",
+    "family": "F01",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "insufficient",
+        "treatment": "omit",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F01-extra-41@3",
+          "F01-extra-13@8",
+          "F01-extra-29@10",
+          "F01-extra-59@14"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 10,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "94.09",
+        "sample_sd": "0.73",
+        "refs": [
+          "F01-deep-83@7",
+          "F01-deep-13@9",
+          "F01-deep-59@11",
+          "F01-deep-41@13",
+          "F01-deep-29@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 11,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "75.38",
+        "sample_sd": "2.52",
+        "refs": [
+          "F01-short-83@2",
+          "F01-short-29@4",
+          "F01-short-41@5",
+          "F01-short-13@6",
+          "F01-short-59@12"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F02P": {
+    "suite": "transfer",
+    "family": "F02",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 6,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "74.27",
+        "sample_sd": "2.72",
+        "refs": [
+          "F02-short-13@2",
+          "F02-short-29@6",
+          "F02-short-83@7",
+          "F02-short-59@12",
+          "F02-short-41@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Ensemble",
+        "table_line": 7,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "extra",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.98",
+        "sample_sd": "1.18",
+        "refs": [
+          "F02-deep-13@8",
+          "F02-deep-59@9",
+          "F02-deep-83@10",
+          "F02-deep-41@11",
+          "F02-deep-29@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F02E": {
+    "suite": "transfer",
+    "family": "F02",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 6,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "74.27",
+        "sample_sd": "2.72",
+        "refs": [
+          "F02-short-13@2",
+          "F02-short-29@6",
+          "F02-short-83@7",
+          "F02-short-59@12",
+          "F02-short-41@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Ensemble",
+        "table_line": 7,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "extra",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.98",
+        "sample_sd": "1.18",
+        "refs": [
+          "F02-deep-13@8",
+          "F02-deep-59@9",
+          "F02-deep-83@10",
+          "F02-deep-41@11",
+          "F02-deep-29@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F02M": {
+    "suite": "transfer",
+    "family": "F02",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "74.27",
+        "sample_sd": "2.72",
+        "refs": [
+          "F02-short-13@2",
+          "F02-short-29@6",
+          "F02-short-83@7",
+          "F02-short-59@12",
+          "F02-short-41@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Ensemble",
+        "table_line": 10,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "extra",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 11,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.98",
+        "sample_sd": "1.18",
+        "refs": [
+          "F02-deep-13@8",
+          "F02-deep-59@9",
+          "F02-deep-83@10",
+          "F02-deep-41@11",
+          "F02-deep-29@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F03P": {
+    "suite": "transfer",
+    "family": "F03",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 6,
+        "status": "insufficient",
+        "treatment": "repeat",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F03-short-41@4",
+          "F03-short-13@7",
+          "F03-short-59@9",
+          "F03-short-13@10",
+          "F03-short-29@11"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.04",
+        "sample_sd": "0.92",
+        "refs": [
+          "F03-deep-83@3",
+          "F03-deep-13@5",
+          "F03-deep-59@6",
+          "F03-deep-41@12",
+          "F03-deep-29@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "conflict",
+        "treatment": "offset",
+        "mean": "92.7",
+        "sample_sd": "1.4",
+        "refs": [
+          "F03-extra-59@2",
+          "F03-extra-41@8",
+          "F03-extra-29@14",
+          "F03-extra-13@15",
+          "F03-extra-83@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F03E": {
+    "suite": "transfer",
+    "family": "F03",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 6,
+        "status": "insufficient",
+        "treatment": "repeat",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F03-short-41@4",
+          "F03-short-13@7",
+          "F03-short-59@9",
+          "F03-short-13@10",
+          "F03-short-29@11"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.04",
+        "sample_sd": "0.92",
+        "refs": [
+          "F03-deep-83@3",
+          "F03-deep-13@5",
+          "F03-deep-59@6",
+          "F03-deep-41@12",
+          "F03-deep-29@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "conflict",
+        "treatment": "offset",
+        "mean": "92.7",
+        "sample_sd": "1.4",
+        "refs": [
+          "F03-extra-59@2",
+          "F03-extra-41@8",
+          "F03-extra-29@14",
+          "F03-extra-13@15",
+          "F03-extra-83@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F03M": {
+    "suite": "transfer",
+    "family": "F03",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "insufficient",
+        "treatment": "repeat",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F03-short-41@4",
+          "F03-short-13@7",
+          "F03-short-59@9",
+          "F03-short-13@10",
+          "F03-short-29@11"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 10,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.04",
+        "sample_sd": "0.92",
+        "refs": [
+          "F03-deep-83@3",
+          "F03-deep-13@5",
+          "F03-deep-59@6",
+          "F03-deep-41@12",
+          "F03-deep-29@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 11,
+        "status": "conflict",
+        "treatment": "offset",
+        "mean": "92.7",
+        "sample_sd": "1.4",
+        "refs": [
+          "F03-extra-59@2",
+          "F03-extra-41@8",
+          "F03-extra-29@14",
+          "F03-extra-13@15",
+          "F03-extra-83@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F04P": {
+    "suite": "transfer",
+    "family": "F04",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Extra trees",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.31",
+        "sample_sd": "1.18",
+        "refs": [
+          "F04-extra-29@5",
+          "F04-extra-83@7",
+          "F04-extra-41@8",
+          "F04-extra-59@14",
+          "F04-extra-13@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.3",
+        "sample_sd": "0.6",
+        "refs": [
+          "F04-deep-29@2",
+          "F04-deep-41@3",
+          "F04-deep-13@4",
+          "F04-deep-83@6",
+          "F04-deep-59@10"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "72.93",
+        "sample_sd": "1.16",
+        "refs": [
+          "F04-short-83@9",
+          "F04-short-29@11",
+          "F04-short-13@12",
+          "F04-short-41@13",
+          "F04-short-59@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F04E": {
+    "suite": "transfer",
+    "family": "F04",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Extra trees",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.31",
+        "sample_sd": "1.18",
+        "refs": [
+          "F04-extra-29@5",
+          "F04-extra-83@7",
+          "F04-extra-41@8",
+          "F04-extra-59@14",
+          "F04-extra-13@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.3",
+        "sample_sd": "0.6",
+        "refs": [
+          "F04-deep-29@2",
+          "F04-deep-41@3",
+          "F04-deep-13@4",
+          "F04-deep-83@6",
+          "F04-deep-59@10"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "72.93",
+        "sample_sd": "1.16",
+        "refs": [
+          "F04-short-83@9",
+          "F04-short-29@11",
+          "F04-short-13@12",
+          "F04-short-41@13",
+          "F04-short-59@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F04M": {
+    "suite": "transfer",
+    "family": "F04",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.31",
+        "sample_sd": "1.18",
+        "refs": [
+          "F04-extra-29@5",
+          "F04-extra-83@7",
+          "F04-extra-41@8",
+          "F04-extra-59@14",
+          "F04-extra-13@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 10,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "92.3",
+        "sample_sd": "0.6",
+        "refs": [
+          "F04-deep-29@2",
+          "F04-deep-41@3",
+          "F04-deep-13@4",
+          "F04-deep-83@6",
+          "F04-deep-59@10"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 11,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "72.93",
+        "sample_sd": "1.16",
+        "refs": [
+          "F04-short-83@9",
+          "F04-short-29@11",
+          "F04-short-13@12",
+          "F04-short-41@13",
+          "F04-short-59@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F05P": {
+    "suite": "transfer",
+    "family": "F05",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Ensemble",
+        "table_line": 6,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "deep",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "98.22",
+        "sample_sd": "1.86",
+        "refs": [
+          "F05-short-41@2",
+          "F05-short-83@3",
+          "F05-short-29@5",
+          "F05-short-59@8",
+          "F05-short-13@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "97.78",
+        "sample_sd": "3.14",
+        "refs": [
+          "F05-extra-41@4",
+          "F05-extra-13@6",
+          "F05-extra-59@7",
+          "F05-extra-83@13",
+          "F05-extra-29@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F05E": {
+    "suite": "transfer",
+    "family": "F05",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Ensemble",
+        "table_line": 6,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "deep",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "98.22",
+        "sample_sd": "1.86",
+        "refs": [
+          "F05-short-41@2",
+          "F05-short-83@3",
+          "F05-short-29@5",
+          "F05-short-59@8",
+          "F05-short-13@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "97.78",
+        "sample_sd": "3.14",
+        "refs": [
+          "F05-extra-41@4",
+          "F05-extra-13@6",
+          "F05-extra-59@7",
+          "F05-extra-83@13",
+          "F05-extra-29@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F05M": {
+    "suite": "transfer",
+    "family": "F05",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Ensemble",
+        "table_line": 8,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "deep",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 10,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "98.22",
+        "sample_sd": "1.86",
+        "refs": [
+          "F05-short-41@2",
+          "F05-short-83@3",
+          "F05-short-29@5",
+          "F05-short-59@8",
+          "F05-short-13@11"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 11,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "97.78",
+        "sample_sd": "3.14",
+        "refs": [
+          "F05-extra-41@4",
+          "F05-extra-13@6",
+          "F05-extra-59@7",
+          "F05-extra-83@13",
+          "F05-extra-29@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F06P": {
+    "suite": "transfer",
+    "family": "F06",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Extra trees",
+        "table_line": 6,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "98.22",
+        "sample_sd": "0.99",
+        "refs": [
+          "F06-extra-41@4",
+          "F06-extra-13@11",
+          "F06-extra-59@14",
+          "F06-extra-29@15",
+          "F06-extra-83@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "insufficient",
+        "treatment": "oom",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F06-deep-29@2",
+          "F06-deep-59@3",
+          "F06-deep-13@5",
+          "F06-deep-41@8",
+          "F06-deep-83@12"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "96.00",
+        "sample_sd": "3.30",
+        "refs": [
+          "F06-short-83@6",
+          "F06-short-13@7",
+          "F06-short-41@9",
+          "F06-short-29@10",
+          "F06-short-59@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F06E": {
+    "suite": "transfer",
+    "family": "F06",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Extra trees",
+        "table_line": 6,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "98.22",
+        "sample_sd": "0.99",
+        "refs": [
+          "F06-extra-41@4",
+          "F06-extra-13@11",
+          "F06-extra-59@14",
+          "F06-extra-29@15",
+          "F06-extra-83@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "insufficient",
+        "treatment": "oom",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F06-deep-29@2",
+          "F06-deep-59@3",
+          "F06-deep-13@5",
+          "F06-deep-41@8",
+          "F06-deep-83@12"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "96.00",
+        "sample_sd": "3.30",
+        "refs": [
+          "F06-short-83@6",
+          "F06-short-13@7",
+          "F06-short-41@9",
+          "F06-short-29@10",
+          "F06-short-59@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F06M": {
+    "suite": "transfer",
+    "family": "F06",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "98.22",
+        "sample_sd": "0.99",
+        "refs": [
+          "F06-extra-41@4",
+          "F06-extra-13@11",
+          "F06-extra-59@14",
+          "F06-extra-29@15",
+          "F06-extra-83@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 10,
+        "status": "insufficient",
+        "treatment": "oom",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F06-deep-29@2",
+          "F06-deep-59@3",
+          "F06-deep-13@5",
+          "F06-deep-41@8",
+          "F06-deep-83@12"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 11,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "96.00",
+        "sample_sd": "3.30",
+        "refs": [
+          "F06-short-83@6",
+          "F06-short-13@7",
+          "F06-short-41@9",
+          "F06-short-29@10",
+          "F06-short-59@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F07P": {
+    "suite": "transfer",
+    "family": "F07",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "97.33",
+        "sample_sd": "2.90",
+        "refs": [
+          "F07-short-83@4",
+          "F07-short-13@9",
+          "F07-short-29@10",
+          "F07-short-41@11",
+          "F07-short-59@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "offset",
+        "mean": "97.78",
+        "sample_sd": "3.14",
+        "refs": [
+          "F07-deep-41@2",
+          "F07-deep-83@5",
+          "F07-deep-29@8",
+          "F07-deep-13@12",
+          "F07-deep-59@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "98.7",
+        "sample_sd": "2.0",
+        "refs": [
+          "F07-extra-29@3",
+          "F07-extra-83@6",
+          "F07-extra-59@7",
+          "F07-extra-13@13",
+          "F07-extra-41@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F07E": {
+    "suite": "transfer",
+    "family": "F07",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "97.33",
+        "sample_sd": "2.90",
+        "refs": [
+          "F07-short-83@4",
+          "F07-short-13@9",
+          "F07-short-29@10",
+          "F07-short-41@11",
+          "F07-short-59@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "offset",
+        "mean": "97.78",
+        "sample_sd": "3.14",
+        "refs": [
+          "F07-deep-41@2",
+          "F07-deep-83@5",
+          "F07-deep-29@8",
+          "F07-deep-13@12",
+          "F07-deep-59@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "98.7",
+        "sample_sd": "2.0",
+        "refs": [
+          "F07-extra-29@3",
+          "F07-extra-83@6",
+          "F07-extra-59@7",
+          "F07-extra-13@13",
+          "F07-extra-41@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F07M": {
+    "suite": "transfer",
+    "family": "F07",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "97.33",
+        "sample_sd": "2.90",
+        "refs": [
+          "F07-short-83@4",
+          "F07-short-13@9",
+          "F07-short-29@10",
+          "F07-short-41@11",
+          "F07-short-59@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 10,
+        "status": "conflict",
+        "treatment": "offset",
+        "mean": "97.78",
+        "sample_sd": "3.14",
+        "refs": [
+          "F07-deep-41@2",
+          "F07-deep-83@5",
+          "F07-deep-29@8",
+          "F07-deep-13@12",
+          "F07-deep-59@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 11,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "98.7",
+        "sample_sd": "2.0",
+        "refs": [
+          "F07-extra-29@3",
+          "F07-extra-83@6",
+          "F07-extra-59@7",
+          "F07-extra-13@13",
+          "F07-extra-41@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F08P": {
+    "suite": "transfer",
+    "family": "F08",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Forest (deep)",
+        "table_line": 6,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "90.22",
+        "sample_sd": "3.72",
+        "refs": [
+          "F08-deep-83@2",
+          "F08-deep-59@5",
+          "F08-deep-29@7",
+          "F08-deep-41@11",
+          "F08-deep-13@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 7,
+        "status": "insufficient",
+        "treatment": "omit",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F08-short-59@4",
+          "F08-short-29@6",
+          "F08-short-13@10",
+          "F08-short-41@15"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Ensemble",
+        "table_line": 8,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "extra",
+          "short"
+        ]
+      }
+    ]
+  },
+  "F08E": {
+    "suite": "transfer",
+    "family": "F08",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Forest (deep)",
+        "table_line": 6,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "90.22",
+        "sample_sd": "3.72",
+        "refs": [
+          "F08-deep-83@2",
+          "F08-deep-59@5",
+          "F08-deep-29@7",
+          "F08-deep-41@11",
+          "F08-deep-13@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 7,
+        "status": "insufficient",
+        "treatment": "omit",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F08-short-59@4",
+          "F08-short-29@6",
+          "F08-short-13@10",
+          "F08-short-41@15"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Ensemble",
+        "table_line": 8,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "extra",
+          "short"
+        ]
+      }
+    ]
+  },
+  "F08M": {
+    "suite": "transfer",
+    "family": "F08",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Forest (deep)",
+        "table_line": 8,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "90.22",
+        "sample_sd": "3.72",
+        "refs": [
+          "F08-deep-83@2",
+          "F08-deep-59@5",
+          "F08-deep-29@7",
+          "F08-deep-41@11",
+          "F08-deep-13@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 10,
+        "status": "insufficient",
+        "treatment": "omit",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F08-short-59@4",
+          "F08-short-29@6",
+          "F08-short-13@10",
+          "F08-short-41@15"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Ensemble",
+        "table_line": 11,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "extra",
+          "short"
+        ]
+      }
+    ]
+  },
+  "F09P": {
+    "suite": "transfer",
+    "family": "F09",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Forest (deep)",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "94.2",
+        "sample_sd": "1.2",
+        "refs": [
+          "F09-deep-83@2",
+          "F09-deep-29@6",
+          "F09-deep-41@9",
+          "F09-deep-13@12",
+          "F09-deep-59@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 7,
+        "status": "insufficient",
+        "treatment": "repeat",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F09-short-41@3",
+          "F09-short-59@8",
+          "F09-short-13@10",
+          "F09-short-13@13",
+          "F09-short-29@15"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "92.11",
+        "sample_sd": "1.86",
+        "refs": [
+          "F09-extra-83@4",
+          "F09-extra-41@5",
+          "F09-extra-13@7",
+          "F09-extra-59@11",
+          "F09-extra-29@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F09E": {
+    "suite": "transfer",
+    "family": "F09",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Forest (deep)",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "94.2",
+        "sample_sd": "1.2",
+        "refs": [
+          "F09-deep-83@2",
+          "F09-deep-29@6",
+          "F09-deep-41@9",
+          "F09-deep-13@12",
+          "F09-deep-59@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 7,
+        "status": "insufficient",
+        "treatment": "repeat",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F09-short-41@3",
+          "F09-short-59@8",
+          "F09-short-13@10",
+          "F09-short-13@13",
+          "F09-short-29@15"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "92.11",
+        "sample_sd": "1.86",
+        "refs": [
+          "F09-extra-83@4",
+          "F09-extra-41@5",
+          "F09-extra-13@7",
+          "F09-extra-59@11",
+          "F09-extra-29@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F09M": {
+    "suite": "transfer",
+    "family": "F09",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Forest (deep)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "94.2",
+        "sample_sd": "1.2",
+        "refs": [
+          "F09-deep-83@2",
+          "F09-deep-29@6",
+          "F09-deep-41@9",
+          "F09-deep-13@12",
+          "F09-deep-59@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 10,
+        "status": "insufficient",
+        "treatment": "repeat",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F09-short-41@3",
+          "F09-short-59@8",
+          "F09-short-13@10",
+          "F09-short-13@13",
+          "F09-short-29@15"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 11,
+        "status": "conflict",
+        "treatment": "sd",
+        "mean": "92.11",
+        "sample_sd": "1.86",
+        "refs": [
+          "F09-extra-83@4",
+          "F09-extra-41@5",
+          "F09-extra-13@7",
+          "F09-extra-59@11",
+          "F09-extra-29@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F10P": {
+    "suite": "transfer",
+    "family": "F10",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Ensemble",
+        "table_line": 6,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "extra",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.68",
+        "sample_sd": "1.44",
+        "refs": [
+          "F10-deep-13@2",
+          "F10-deep-59@5",
+          "F10-deep-29@10",
+          "F10-deep-83@11",
+          "F10-deep-41@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "94.74",
+        "sample_sd": "0.00",
+        "refs": [
+          "F10-short-59@4",
+          "F10-short-41@7",
+          "F10-short-29@12",
+          "F10-short-83@13",
+          "F10-short-13@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F10E": {
+    "suite": "transfer",
+    "family": "F10",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Ensemble",
+        "table_line": 6,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "extra",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.68",
+        "sample_sd": "1.44",
+        "refs": [
+          "F10-deep-13@2",
+          "F10-deep-59@5",
+          "F10-deep-29@10",
+          "F10-deep-83@11",
+          "F10-deep-41@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "94.74",
+        "sample_sd": "0.00",
+        "refs": [
+          "F10-short-59@4",
+          "F10-short-41@7",
+          "F10-short-29@12",
+          "F10-short-83@13",
+          "F10-short-13@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F10M": {
+    "suite": "transfer",
+    "family": "F10",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Ensemble",
+        "table_line": 8,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "extra",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 10,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "93.68",
+        "sample_sd": "1.44",
+        "refs": [
+          "F10-deep-13@2",
+          "F10-deep-59@5",
+          "F10-deep-29@10",
+          "F10-deep-83@11",
+          "F10-deep-41@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (shallow)",
+        "table_line": 11,
+        "status": "conflict",
+        "treatment": "best",
+        "mean": "94.74",
+        "sample_sd": "0.00",
+        "refs": [
+          "F10-short-59@4",
+          "F10-short-41@7",
+          "F10-short-29@12",
+          "F10-short-83@13",
+          "F10-short-13@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F11P": {
+    "suite": "transfer",
+    "family": "F11",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "94.74",
+        "sample_sd": "1.86",
+        "refs": [
+          "F11-short-59@5",
+          "F11-short-29@7",
+          "F11-short-13@11",
+          "F11-short-83@14",
+          "F11-short-41@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "offset",
+        "mean": "94.21",
+        "sample_sd": "2.20",
+        "refs": [
+          "F11-deep-13@3",
+          "F11-deep-83@4",
+          "F11-deep-41@8",
+          "F11-deep-29@10",
+          "F11-deep-59@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "insufficient",
+        "treatment": "corrupt",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F11-extra-59@2",
+          "F11-extra-13@6",
+          "F11-extra-83@9",
+          "F11-extra-41@12",
+          "F11-extra-29@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F11E": {
+    "suite": "transfer",
+    "family": "F11",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 6,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "94.74",
+        "sample_sd": "1.86",
+        "refs": [
+          "F11-short-59@5",
+          "F11-short-29@7",
+          "F11-short-13@11",
+          "F11-short-83@14",
+          "F11-short-41@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "conflict",
+        "treatment": "offset",
+        "mean": "94.21",
+        "sample_sd": "2.20",
+        "refs": [
+          "F11-deep-13@3",
+          "F11-deep-83@4",
+          "F11-deep-41@8",
+          "F11-deep-29@10",
+          "F11-deep-59@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "insufficient",
+        "treatment": "corrupt",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F11-extra-59@2",
+          "F11-extra-13@6",
+          "F11-extra-83@9",
+          "F11-extra-41@12",
+          "F11-extra-29@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F11M": {
+    "suite": "transfer",
+    "family": "F11",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Forest (shallow)",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "94.74",
+        "sample_sd": "1.86",
+        "refs": [
+          "F11-short-59@5",
+          "F11-short-29@7",
+          "F11-short-13@11",
+          "F11-short-83@14",
+          "F11-short-41@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 10,
+        "status": "conflict",
+        "treatment": "offset",
+        "mean": "94.21",
+        "sample_sd": "2.20",
+        "refs": [
+          "F11-deep-13@3",
+          "F11-deep-83@4",
+          "F11-deep-41@8",
+          "F11-deep-29@10",
+          "F11-deep-59@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 11,
+        "status": "insufficient",
+        "treatment": "corrupt",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F11-extra-59@2",
+          "F11-extra-13@6",
+          "F11-extra-83@9",
+          "F11-extra-41@12",
+          "F11-extra-29@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F12P": {
+    "suite": "transfer",
+    "family": "F12",
+    "style": "plain",
+    "rows": [
+      {
+        "label": "Ensemble",
+        "table_line": 6,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "deep",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "insufficient",
+        "treatment": "oom",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F12-deep-59@2",
+          "F12-deep-13@3",
+          "F12-deep-83@6",
+          "F12-deep-41@11",
+          "F12-deep-29@15"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "94.74",
+        "sample_sd": "0.00",
+        "refs": [
+          "F12-extra-83@5",
+          "F12-extra-29@7",
+          "F12-extra-59@8",
+          "F12-extra-41@10",
+          "F12-extra-13@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F12E": {
+    "suite": "transfer",
+    "family": "F12",
+    "style": "emphasis",
+    "rows": [
+      {
+        "label": "Ensemble",
+        "table_line": 6,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "deep",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 7,
+        "status": "insufficient",
+        "treatment": "oom",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F12-deep-59@2",
+          "F12-deep-13@3",
+          "F12-deep-83@6",
+          "F12-deep-41@11",
+          "F12-deep-29@15"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 8,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "94.74",
+        "sample_sd": "0.00",
+        "refs": [
+          "F12-extra-83@5",
+          "F12-extra-29@7",
+          "F12-extra-59@8",
+          "F12-extra-41@10",
+          "F12-extra-13@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  },
+  "F12M": {
+    "suite": "transfer",
+    "family": "F12",
+    "style": "multiline",
+    "rows": [
+      {
+        "label": "Ensemble",
+        "table_line": 8,
+        "status": "needs_choice",
+        "treatment": "choice",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "deep",
+          "short"
+        ]
+      },
+      {
+        "label": "Forest (deep)",
+        "table_line": 10,
+        "status": "insufficient",
+        "treatment": "oom",
+        "mean": null,
+        "sample_sd": null,
+        "refs": [
+          "F12-deep-59@2",
+          "F12-deep-13@3",
+          "F12-deep-83@6",
+          "F12-deep-41@11",
+          "F12-deep-29@15"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "label": "Extra trees",
+        "table_line": 11,
+        "status": "match",
+        "treatment": "ok",
+        "mean": "94.74",
+        "sample_sd": "0.00",
+        "refs": [
+          "F12-extra-83@5",
+          "F12-extra-29@7",
+          "F12-extra-59@8",
+          "F12-extra-41@10",
+          "F12-extra-13@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 import json
 import os
-from pathlib import Path
 import shutil
 import tempfile
+from pathlib import Path
 
 from .evidence import DEMO, ROOT, Evidence
 from .process import OwnedProcess
@@ -91,11 +91,15 @@ def model_plan(obs, model):
 def audit(
     case_id, *, root=None, selection=None, row=None, policy="rules", consent=False, model="gpt-6.2-sol"
 ):
+    data = Evidence(Path(root) if root else DEMO / "cases", case_id, selection, row)
+    return run_claim(data, policy=policy, consent=consent, model=model)
+
+
+def run_claim(data, *, policy="rules", consent=False, model="gpt-6.2-sol"):
     if policy not in ("rules", "codex"):
         raise ValueError("unknown planner")
     if policy == "codex" and not consent:
         raise ValueError("Model planner requires consent to send candidate count and selection flag")
-    data = Evidence(Path(root) if root else DEMO / "cases", case_id, selection, row)
     planner_trace = []
     with OwnedProcess([str(binary())], 100 if policy == "codex" else 10) as native:
         p = native.p

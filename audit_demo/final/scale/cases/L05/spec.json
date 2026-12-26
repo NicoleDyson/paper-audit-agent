@@ -1,0 +1,19 @@
+{
+  "table_id": "tab:trees",
+  "metric": "accuracy_percent",
+  "seeds": [
+    5225,
+    4435,
+    8226,
+    6637,
+    6691
+  ],
+  "variants": {
+    "Forest A": [
+      "leaf"
+    ],
+    "Forest B": [
+      "branch"
+    ]
+  }
+}

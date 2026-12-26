@@ -1,0 +1,166 @@
+{
+  "protocol": "Local preview only on the same 12 public inputs. Checks literal identifiers and raw field names, not resistance to re-identification. No host or model called.",
+  "retained": "Claim and computed numbers, table and ledger lines, missing seeds, reason codes, pseudonymous choices and run IDs.",
+  "tables": 12,
+  "rows": 36,
+  "run_references": 153,
+  "passed": true,
+  "cases": {
+    "F01M": {
+      "rows": 3,
+      "run_references": 14,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F02P": {
+      "rows": 3,
+      "run_references": 10,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F03E": {
+      "rows": 3,
+      "run_references": 15,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F04P": {
+      "rows": 3,
+      "run_references": 15,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F05E": {
+      "rows": 3,
+      "run_references": 10,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F06M": {
+      "rows": 3,
+      "run_references": 15,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F07E": {
+      "rows": 3,
+      "run_references": 15,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F08P": {
+      "rows": 3,
+      "run_references": 9,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F09M": {
+      "rows": 3,
+      "run_references": 15,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F10P": {
+      "rows": 3,
+      "run_references": 10,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F11M": {
+      "rows": 3,
+      "run_references": 15,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    },
+    "F12E": {
+      "rows": 3,
+      "run_references": 10,
+      "known_identifiers_or_fields_found": {
+        "source_name_or_path": 0,
+        "method": 0,
+        "configuration": 0,
+        "run_id": 0,
+        "raw_or_authorization_fields": 0
+      },
+      "preserved_status_numbers_alias_counts_and_lines": true,
+      "passed": true
+    }
+  }
+}

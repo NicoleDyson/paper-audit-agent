@@ -1,0 +1,134 @@
+{
+  "host": "Codex CLI",
+  "version": "codex-cli 0.175.0",
+  "model": "gpt-6.2-sol",
+  "arm": "direct",
+  "cases": [
+    "F03E",
+    "F04P"
+  ],
+  "selection": null,
+  "elapsed_seconds": 67.36,
+  "usage": {
+    "input_tokens": 32356,
+    "cached_input_tokens": 16053,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 823,
+    "reasoning_output_tokens": 0
+  },
+  "source": "real authenticated codex exec; frozen benchmark",
+  "codex": {
+    "pid": 58724,
+    "exit_code": 0,
+    "timed_out": false,
+    "active_before_cleanup": 0,
+    "active_after_cleanup": 0
+  },
+  "mcp_events": [],
+  "service_receipts": [],
+  "answer": {
+    "findings": [
+      {
+        "case": "F03E",
+        "status": "insufficient",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 6,
+        "refs": [
+          "F03-short-41@4",
+          "F03-short-13@7",
+          "F03-short-59@9",
+          "F03-short-13@10",
+          "F03-short-29@11"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "case": "F03E",
+        "status": "match",
+        "mean": "92.04",
+        "sample_sd": "0.92",
+        "table_line": 7,
+        "refs": [
+          "F03-deep-83@3",
+          "F03-deep-13@5",
+          "F03-deep-59@6",
+          "F03-deep-41@12",
+          "F03-deep-29@13"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "F03E",
+        "status": "conflict",
+        "mean": "92.7",
+        "sample_sd": "1.4",
+        "table_line": 8,
+        "refs": [
+          "F03-extra-59@2",
+          "F03-extra-41@8",
+          "F03-extra-29@14",
+          "F03-extra-13@15",
+          "F03-extra-83@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "F04P",
+        "status": "match",
+        "mean": "92.31",
+        "sample_sd": "1.18",
+        "table_line": 6,
+        "refs": [
+          "F04-extra-29@5",
+          "F04-extra-83@7",
+          "F04-extra-41@8",
+          "F04-extra-59@14",
+          "F04-extra-13@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "F04P",
+        "status": "match",
+        "mean": "92.3",
+        "sample_sd": "0.6",
+        "table_line": 7,
+        "refs": [
+          "F04-deep-29@2",
+          "F04-deep-41@3",
+          "F04-deep-13@4",
+          "F04-deep-83@6",
+          "F04-deep-59@10"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "F04P",
+        "status": "match",
+        "mean": "72.93",
+        "sample_sd": "1.16",
+        "table_line": 8,
+        "refs": [
+          "F04-short-83@9",
+          "F04-short-29@11",
+          "F04-short-13@12",
+          "F04-short-41@13",
+          "F04-short-59@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ],
+    "question": null
+  },
+  "utc": "2026-12-26T11:08:12.362391+00:00",
+  "task_sha256": "cd5e5c0f56ba21e8ed85f6d5449264a6c37b850fee4fb0bb24665bf3406112b4"
+}

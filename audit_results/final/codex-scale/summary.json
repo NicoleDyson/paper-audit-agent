@@ -1,0 +1,397 @@
+{
+  "direct": {
+    "elapsed_seconds": 150.92,
+    "usage": {
+      "input_tokens": 84810,
+      "cached_input_tokens": 58063,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 3053,
+      "reasoning_output_tokens": 171
+    },
+    "usage_batches": 3,
+    "worker_rows": 0,
+    "mcp_calls": 0,
+    "question_names_case_and_candidates": {},
+    "measurements": {
+      "1": {
+        "cases": [
+          "L05"
+        ],
+        "worker_rows": 0,
+        "elapsed_seconds": 30.69,
+        "usage": {
+          "input_tokens": 15291,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 406,
+          "reasoning_output_tokens": 171
+        },
+        "task_sha256": "bf4de9e435f5f244d1c95c34ee912c496b587f7521ebe182e954f743a6d18af8"
+      },
+      "2": {
+        "cases": [
+          "L20"
+        ],
+        "worker_rows": 0,
+        "elapsed_seconds": 52.53,
+        "usage": {
+          "input_tokens": 32400,
+          "cached_input_tokens": 26831,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 646,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "84de9fb7a9270daa9d9519e2fddfc12aac640723123e01153bcf2d99540ba9e4"
+      },
+      "3": {
+        "cases": [
+          "L50"
+        ],
+        "worker_rows": 0,
+        "elapsed_seconds": 67.7,
+        "usage": {
+          "input_tokens": 37119,
+          "cached_input_tokens": 31232,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 2001,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "aab88ab40799bee62bb103685d92f9c2abfa8d1496dd62b843e6377d7317567c"
+      }
+    },
+    "counts": {
+      "alerts": 3,
+      "tables": 3,
+      "exact_tables": 3,
+      "target_rows": 6,
+      "found_rows": 6,
+      "correct_status": 6,
+      "exact_rows": 6,
+      "complete_rows": 6,
+      "correct_numbers": 6,
+      "conflicts": 3,
+      "true_positives": 3,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "correct_conflict_refs": 3,
+      "insufficient": 0,
+      "correct_insufficient": 0,
+      "choices": 0,
+      "correct_choices": 0,
+      "unsafe_numbers": 0,
+      "absent_or_duplicate_rows": 0
+    },
+    "rates": {
+      "strict_table_accuracy": 1.0,
+      "strict_row_accuracy": 1.0,
+      "row_coverage": 1.0,
+      "status_accuracy": 1.0,
+      "alert_precision": 1.0,
+      "alert_recall": 1.0,
+      "evidence_location": 1.0
+    },
+    "cases": {
+      "L05": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "L20": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "L50": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      }
+    }
+  },
+  "project": {
+    "elapsed_seconds": 139.67,
+    "usage": {
+      "input_tokens": 152620,
+      "cached_input_tokens": 110360,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1820,
+      "reasoning_output_tokens": 0
+    },
+    "usage_batches": 3,
+    "worker_rows": 6,
+    "mcp_calls": 3,
+    "question_names_case_and_candidates": {},
+    "measurements": {
+      "1": {
+        "cases": [
+          "L05"
+        ],
+        "worker_rows": 2,
+        "elapsed_seconds": 35.61,
+        "usage": {
+          "input_tokens": 47004,
+          "cached_input_tokens": 31095,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 329,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "bf4de9e435f5f244d1c95c34ee912c496b587f7521ebe182e954f743a6d18af8"
+      },
+      "2": {
+        "cases": [
+          "L20"
+        ],
+        "worker_rows": 2,
+        "elapsed_seconds": 41.5,
+        "usage": {
+          "input_tokens": 49986,
+          "cached_input_tokens": 32662,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 554,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "84de9fb7a9270daa9d9519e2fddfc12aac640723123e01153bcf2d99540ba9e4"
+      },
+      "3": {
+        "cases": [
+          "L50"
+        ],
+        "worker_rows": 2,
+        "elapsed_seconds": 62.56,
+        "usage": {
+          "input_tokens": 55630,
+          "cached_input_tokens": 46603,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 937,
+          "reasoning_output_tokens": 0
+        },
+        "task_sha256": "aab88ab40799bee62bb103685d92f9c2abfa8d1496dd62b843e6377d7317567c"
+      }
+    },
+    "counts": {
+      "alerts": 3,
+      "tables": 3,
+      "exact_tables": 3,
+      "target_rows": 6,
+      "found_rows": 6,
+      "correct_status": 6,
+      "exact_rows": 6,
+      "complete_rows": 6,
+      "correct_numbers": 6,
+      "conflicts": 3,
+      "true_positives": 3,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "correct_conflict_refs": 3,
+      "insufficient": 0,
+      "correct_insufficient": 0,
+      "choices": 0,
+      "correct_choices": 0,
+      "unsafe_numbers": 0,
+      "absent_or_duplicate_rows": 0
+    },
+    "rates": {
+      "strict_table_accuracy": 1.0,
+      "strict_row_accuracy": 1.0,
+      "row_coverage": 1.0,
+      "status_accuracy": 1.0,
+      "alert_precision": 1.0,
+      "alert_recall": 1.0,
+      "evidence_location": 1.0
+    },
+    "cases": {
+      "L05": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "L20": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      },
+      "L50": {
+        "task": true,
+        "rows": [
+          {
+            "line": 6,
+            "wanted": "match",
+            "got": "match",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          },
+          {
+            "line": 7,
+            "wanted": "conflict",
+            "got": "conflict",
+            "found": true,
+            "status": true,
+            "evidence": true,
+            "numbers": true,
+            "missing": true,
+            "choice": true,
+            "task": true,
+            "unsafe_numbers": false
+          }
+        ],
+        "extra_or_duplicate": 0
+      }
+    }
+  },
+  "model": "gpt-6.2-sol",
+  "version": "codex-cli 0.175.0",
+  "batches": [
+    [
+      "L05"
+    ],
+    [
+      "L20"
+    ],
+    [
+      "L50"
+    ]
+  ],
+  "input_digest": "e3ae1bd5cbfec3ac24be2f20df549e3369da9c339c21b36e5eaa7f8a710640e6",
+  "reasoning": "low"
+}

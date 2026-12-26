@@ -1,0 +1,6075 @@
+{
+  "arm": "final",
+  "utc": "2026-12-26T11:39:26.381782+00:00",
+  "source_sha256_lf": "69993378d14aaf814990f43e96cf7b4ff44206b47c3bde5293798cc1e725c9c9",
+  "midterm_commit": null,
+  "frozen_data": "aab9b7c5509030a4654e5be322f236ac1a40cce9fa10a4a63fa3f135663a944a",
+  "python": "3.10.11",
+  "protocol": "one default CLI call per table",
+  "timing": "wall time including CLI startup and worker teardown; one pass, not a speed claim",
+  "scores": {
+    "diagnostic": {
+      "counts": {
+        "alerts": 4,
+        "tables": 8,
+        "exact_tables": 8,
+        "target_rows": 16,
+        "found_rows": 16,
+        "correct_status": 16,
+        "exact_rows": 16,
+        "complete_rows": 16,
+        "correct_numbers": 16,
+        "conflicts": 4,
+        "true_positives": 4,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "correct_conflict_refs": 4,
+        "insufficient": 0,
+        "correct_insufficient": 0,
+        "choices": 0,
+        "correct_choices": 0,
+        "unsafe_numbers": 0,
+        "absent_or_duplicate_rows": 0
+      },
+      "rates": {
+        "strict_table_accuracy": 1.0,
+        "strict_row_accuracy": 1.0,
+        "row_coverage": 1.0,
+        "status_accuracy": 1.0,
+        "alert_precision": 1.0,
+        "alert_recall": 1.0,
+        "evidence_location": 1.0
+      },
+      "cases": {
+        "D01": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D02": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D03": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D04": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D05": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D06": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D07": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "D08": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        }
+      },
+      "styles": {
+        "mathbf": {
+          "alerts": 1,
+          "tables": 2,
+          "exact_tables": 2,
+          "target_rows": 4,
+          "found_rows": 4,
+          "correct_status": 4,
+          "exact_rows": 4,
+          "complete_rows": 4,
+          "correct_numbers": 4,
+          "conflicts": 1,
+          "true_positives": 1,
+          "false_negatives": 0,
+          "false_positives": 0,
+          "correct_conflict_refs": 1,
+          "insufficient": 0,
+          "correct_insufficient": 0,
+          "choices": 0,
+          "correct_choices": 0,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 0
+        },
+        "plain": {
+          "alerts": 1,
+          "tables": 2,
+          "exact_tables": 2,
+          "target_rows": 4,
+          "found_rows": 4,
+          "correct_status": 4,
+          "exact_rows": 4,
+          "complete_rows": 4,
+          "correct_numbers": 4,
+          "conflicts": 1,
+          "true_positives": 1,
+          "false_negatives": 0,
+          "false_positives": 0,
+          "correct_conflict_refs": 1,
+          "insufficient": 0,
+          "correct_insufficient": 0,
+          "choices": 0,
+          "correct_choices": 0,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 0
+        },
+        "textbf": {
+          "alerts": 1,
+          "tables": 2,
+          "exact_tables": 2,
+          "target_rows": 4,
+          "found_rows": 4,
+          "correct_status": 4,
+          "exact_rows": 4,
+          "complete_rows": 4,
+          "correct_numbers": 4,
+          "conflicts": 1,
+          "true_positives": 1,
+          "false_negatives": 0,
+          "false_positives": 0,
+          "correct_conflict_refs": 1,
+          "insufficient": 0,
+          "correct_insufficient": 0,
+          "choices": 0,
+          "correct_choices": 0,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 0
+        },
+        "underline": {
+          "alerts": 1,
+          "tables": 2,
+          "exact_tables": 2,
+          "target_rows": 4,
+          "found_rows": 4,
+          "correct_status": 4,
+          "exact_rows": 4,
+          "complete_rows": 4,
+          "correct_numbers": 4,
+          "conflicts": 1,
+          "true_positives": 1,
+          "false_negatives": 0,
+          "false_positives": 0,
+          "correct_conflict_refs": 1,
+          "insufficient": 0,
+          "correct_insufficient": 0,
+          "choices": 0,
+          "correct_choices": 0,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 0
+        }
+      },
+      "cli": {
+        "calls": 8,
+        "seconds": 3.6179,
+        "median_table_seconds": 0.4487,
+        "default_silent_partial_tables": 0
+      }
+    },
+    "transfer": {
+      "counts": {
+        "alerts": 30,
+        "tables": 36,
+        "exact_tables": 36,
+        "target_rows": 108,
+        "found_rows": 108,
+        "correct_status": 108,
+        "exact_rows": 108,
+        "complete_rows": 72,
+        "correct_numbers": 72,
+        "conflicts": 30,
+        "true_positives": 30,
+        "false_negatives": 0,
+        "false_positives": 0,
+        "correct_conflict_refs": 30,
+        "insufficient": 21,
+        "correct_insufficient": 21,
+        "choices": 15,
+        "correct_choices": 15,
+        "unsafe_numbers": 0,
+        "absent_or_duplicate_rows": 0
+      },
+      "rates": {
+        "strict_table_accuracy": 1.0,
+        "strict_row_accuracy": 1.0,
+        "row_coverage": 1.0,
+        "status_accuracy": 1.0,
+        "alert_precision": 1.0,
+        "alert_recall": 1.0,
+        "evidence_location": 1.0
+      },
+      "cases": {
+        "F01P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F01E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F01M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F02P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F02E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F02M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F03P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F03E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F03M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F04P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F04E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F04M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F05P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F05E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F05M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F06P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F06E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F06M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F07P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F07E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F07M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F08P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F08E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F08M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F09P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F09E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F09M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F10P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F10E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F10M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F11P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F11E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F11M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "conflict",
+              "got": "conflict",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F12P": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F12E": {
+          "task": true,
+          "rows": [
+            {
+              "line": 6,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 7,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 8,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        },
+        "F12M": {
+          "task": true,
+          "rows": [
+            {
+              "line": 8,
+              "wanted": "needs_choice",
+              "got": "needs_choice",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 10,
+              "wanted": "insufficient",
+              "got": "insufficient",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            },
+            {
+              "line": 11,
+              "wanted": "match",
+              "got": "match",
+              "found": true,
+              "status": true,
+              "evidence": true,
+              "numbers": true,
+              "missing": true,
+              "choice": true,
+              "task": true,
+              "unsafe_numbers": false
+            }
+          ],
+          "extra_or_duplicate": 0
+        }
+      },
+      "styles": {
+        "emphasis": {
+          "alerts": 10,
+          "tables": 12,
+          "exact_tables": 12,
+          "target_rows": 36,
+          "found_rows": 36,
+          "correct_status": 36,
+          "exact_rows": 36,
+          "complete_rows": 24,
+          "correct_numbers": 24,
+          "conflicts": 10,
+          "true_positives": 10,
+          "false_negatives": 0,
+          "false_positives": 0,
+          "correct_conflict_refs": 10,
+          "insufficient": 7,
+          "correct_insufficient": 7,
+          "choices": 5,
+          "correct_choices": 5,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 0
+        },
+        "multiline": {
+          "alerts": 10,
+          "tables": 12,
+          "exact_tables": 12,
+          "target_rows": 36,
+          "found_rows": 36,
+          "correct_status": 36,
+          "exact_rows": 36,
+          "complete_rows": 24,
+          "correct_numbers": 24,
+          "conflicts": 10,
+          "true_positives": 10,
+          "false_negatives": 0,
+          "false_positives": 0,
+          "correct_conflict_refs": 10,
+          "insufficient": 7,
+          "correct_insufficient": 7,
+          "choices": 5,
+          "correct_choices": 5,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 0
+        },
+        "plain": {
+          "alerts": 10,
+          "tables": 12,
+          "exact_tables": 12,
+          "target_rows": 36,
+          "found_rows": 36,
+          "correct_status": 36,
+          "exact_rows": 36,
+          "complete_rows": 24,
+          "correct_numbers": 24,
+          "conflicts": 10,
+          "true_positives": 10,
+          "false_negatives": 0,
+          "false_positives": 0,
+          "correct_conflict_refs": 10,
+          "insufficient": 7,
+          "correct_insufficient": 7,
+          "choices": 5,
+          "correct_choices": 5,
+          "unsafe_numbers": 0,
+          "absent_or_duplicate_rows": 0
+        }
+      },
+      "cli": {
+        "calls": 36,
+        "seconds": 21.7016,
+        "median_table_seconds": 0.6012,
+        "default_silent_partial_tables": 0
+      }
+    }
+  },
+  "runs": {
+    "D01": {
+      "calls": 1,
+      "seconds": 0.43013,
+      "findings": [
+        {
+          "case": "D01",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        },
+        {
+          "case": "D01",
+          "status": "conflict",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "table_line": 7,
+          "refs": [
+            "scaled-11@7",
+            "scaled-23@8",
+            "scaled-37@9",
+            "scaled-53@10",
+            "scaled-71@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "scaled-23"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 47760,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 17404,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "D02": {
+      "calls": 1,
+      "seconds": 0.44136,
+      "findings": [
+        {
+          "case": "D02",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        },
+        {
+          "case": "D02",
+          "status": "conflict",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "table_line": 7,
+          "refs": [
+            "scaled-11@7",
+            "scaled-23@8",
+            "scaled-37@9",
+            "scaled-53@10",
+            "scaled-71@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "scaled-23"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 12048,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 28536,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "D03": {
+      "calls": 1,
+      "seconds": 0.47961,
+      "findings": [
+        {
+          "case": "D03",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        },
+        {
+          "case": "D03",
+          "status": "conflict",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "table_line": 7,
+          "refs": [
+            "scaled-11@7",
+            "scaled-23@8",
+            "scaled-37@9",
+            "scaled-53@10",
+            "scaled-71@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "scaled-23"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 58108,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 47744,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "D04": {
+      "calls": 1,
+      "seconds": 0.4405,
+      "findings": [
+        {
+          "case": "D04",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        },
+        {
+          "case": "D04",
+          "status": "conflict",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "table_line": 7,
+          "refs": [
+            "scaled-11@7",
+            "scaled-23@8",
+            "scaled-37@9",
+            "scaled-53@10",
+            "scaled-71@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "scaled-23"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 53984,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 36332,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "D05": {
+      "calls": 1,
+      "seconds": 0.4717,
+      "findings": [
+        {
+          "case": "D05",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        },
+        {
+          "case": "D05",
+          "status": "match",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "table_line": 7,
+          "refs": [
+            "scaled-11@7",
+            "scaled-23@8",
+            "scaled-37@9",
+            "scaled-53@10",
+            "scaled-71@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "scaled-23"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 24892,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 51804,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "D06": {
+      "calls": 1,
+      "seconds": 0.45331,
+      "findings": [
+        {
+          "case": "D06",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        },
+        {
+          "case": "D06",
+          "status": "match",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "table_line": 7,
+          "refs": [
+            "scaled-11@7",
+            "scaled-23@8",
+            "scaled-37@9",
+            "scaled-53@10",
+            "scaled-71@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "scaled-23"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 48008,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 59412,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "D07": {
+      "calls": 1,
+      "seconds": 0.45713,
+      "findings": [
+        {
+          "case": "D07",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        },
+        {
+          "case": "D07",
+          "status": "match",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "table_line": 7,
+          "refs": [
+            "scaled-11@7",
+            "scaled-23@8",
+            "scaled-37@9",
+            "scaled-53@10",
+            "scaled-71@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "scaled-23"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 43632,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 59164,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "D08": {
+      "calls": 1,
+      "seconds": 0.44419,
+      "findings": [
+        {
+          "case": "D08",
+          "status": "match",
+          "mean": "93.91",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "raw-11@2",
+            "raw-23@3",
+            "raw-37@4",
+            "raw-53@5",
+            "raw-71@6"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "raw-53"
+          ]
+        },
+        {
+          "case": "D08",
+          "status": "match",
+          "mean": "95.02",
+          "sample_sd": "0.25",
+          "table_line": 7,
+          "refs": [
+            "scaled-11@7",
+            "scaled-23@8",
+            "scaled-37@9",
+            "scaled-53@10",
+            "scaled-71@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "scaled-23"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 56148,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 7724,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F01P": {
+      "calls": 1,
+      "seconds": 0.60844,
+      "findings": [
+        {
+          "case": "F01P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [
+            "F01-extra-41@3",
+            "F01-extra-13@8",
+            "F01-extra-29@10",
+            "F01-extra-59@14"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F01P",
+          "status": "conflict",
+          "mean": "94.09",
+          "sample_sd": "0.73",
+          "table_line": 7,
+          "refs": [
+            "F01-deep-83@7",
+            "F01-deep-13@9",
+            "F01-deep-59@11",
+            "F01-deep-41@13",
+            "F01-deep-29@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "F01-deep-83",
+            "F01-deep-41"
+          ]
+        },
+        {
+          "case": "F01P",
+          "status": "match",
+          "mean": "75.38",
+          "sample_sd": "2.52",
+          "table_line": 8,
+          "refs": [
+            "F01-short-83@2",
+            "F01-short-29@4",
+            "F01-short-41@5",
+            "F01-short-13@6",
+            "F01-short-59@12"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F01-short-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 46904,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 52468,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 13240,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F01E": {
+      "calls": 1,
+      "seconds": 0.60084,
+      "findings": [
+        {
+          "case": "F01E",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [
+            "F01-extra-41@3",
+            "F01-extra-13@8",
+            "F01-extra-29@10",
+            "F01-extra-59@14"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F01E",
+          "status": "conflict",
+          "mean": "94.09",
+          "sample_sd": "0.73",
+          "table_line": 7,
+          "refs": [
+            "F01-deep-83@7",
+            "F01-deep-13@9",
+            "F01-deep-59@11",
+            "F01-deep-41@13",
+            "F01-deep-29@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "F01-deep-83",
+            "F01-deep-41"
+          ]
+        },
+        {
+          "case": "F01E",
+          "status": "match",
+          "mean": "75.38",
+          "sample_sd": "2.52",
+          "table_line": 8,
+          "refs": [
+            "F01-short-83@2",
+            "F01-short-29@4",
+            "F01-short-41@5",
+            "F01-short-13@6",
+            "F01-short-59@12"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F01-short-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 38216,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 53784,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 48100,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F01M": {
+      "calls": 1,
+      "seconds": 0.59609,
+      "findings": [
+        {
+          "case": "F01M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [
+            "F01-extra-41@3",
+            "F01-extra-13@8",
+            "F01-extra-29@10",
+            "F01-extra-59@14"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F01M",
+          "status": "conflict",
+          "mean": "94.09",
+          "sample_sd": "0.73",
+          "table_line": 10,
+          "refs": [
+            "F01-deep-83@7",
+            "F01-deep-13@9",
+            "F01-deep-59@11",
+            "F01-deep-41@13",
+            "F01-deep-29@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "F01-deep-83",
+            "F01-deep-41"
+          ]
+        },
+        {
+          "case": "F01M",
+          "status": "match",
+          "mean": "75.38",
+          "sample_sd": "2.52",
+          "table_line": 11,
+          "refs": [
+            "F01-short-83@2",
+            "F01-short-29@4",
+            "F01-short-41@5",
+            "F01-short-13@6",
+            "F01-short-59@12"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F01-short-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 20252,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 27828,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 31980,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F02P": {
+      "calls": 1,
+      "seconds": 0.58251,
+      "findings": [
+        {
+          "case": "F02P",
+          "status": "conflict",
+          "mean": "74.27",
+          "sample_sd": "2.72",
+          "table_line": 6,
+          "refs": [
+            "F02-short-13@2",
+            "F02-short-29@6",
+            "F02-short-83@7",
+            "F02-short-59@12",
+            "F02-short-41@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F02-short-41"
+          ]
+        },
+        {
+          "case": "F02P",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F02P",
+          "status": "match",
+          "mean": "92.98",
+          "sample_sd": "1.18",
+          "table_line": 8,
+          "refs": [
+            "F02-deep-13@8",
+            "F02-deep-59@9",
+            "F02-deep-83@10",
+            "F02-deep-41@11",
+            "F02-deep-29@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F02-deep-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 4544,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 50572,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 44936,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F02E": {
+      "calls": 1,
+      "seconds": 0.6032,
+      "findings": [
+        {
+          "case": "F02E",
+          "status": "conflict",
+          "mean": "74.27",
+          "sample_sd": "2.72",
+          "table_line": 6,
+          "refs": [
+            "F02-short-13@2",
+            "F02-short-29@6",
+            "F02-short-83@7",
+            "F02-short-59@12",
+            "F02-short-41@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F02-short-41"
+          ]
+        },
+        {
+          "case": "F02E",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F02E",
+          "status": "match",
+          "mean": "92.98",
+          "sample_sd": "1.18",
+          "table_line": 8,
+          "refs": [
+            "F02-deep-13@8",
+            "F02-deep-59@9",
+            "F02-deep-83@10",
+            "F02-deep-41@11",
+            "F02-deep-29@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F02-deep-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 59140,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 9768,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 56480,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F02M": {
+      "calls": 1,
+      "seconds": 0.60541,
+      "findings": [
+        {
+          "case": "F02M",
+          "status": "conflict",
+          "mean": "74.27",
+          "sample_sd": "2.72",
+          "table_line": 8,
+          "refs": [
+            "F02-short-13@2",
+            "F02-short-29@6",
+            "F02-short-83@7",
+            "F02-short-59@12",
+            "F02-short-41@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F02-short-41"
+          ]
+        },
+        {
+          "case": "F02M",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 10,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F02M",
+          "status": "match",
+          "mean": "92.98",
+          "sample_sd": "1.18",
+          "table_line": 11,
+          "refs": [
+            "F02-deep-13@8",
+            "F02-deep-59@9",
+            "F02-deep-83@10",
+            "F02-deep-41@11",
+            "F02-deep-29@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F02-deep-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 54636,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 41920,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 55636,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F03P": {
+      "calls": 1,
+      "seconds": 0.56745,
+      "findings": [
+        {
+          "case": "F03P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [
+            "F03-short-41@4",
+            "F03-short-13@7",
+            "F03-short-59@9",
+            "F03-short-13@10",
+            "F03-short-29@11"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "duplicate_run_id",
+            "duplicate_seed",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F03P",
+          "status": "match",
+          "mean": "92.04",
+          "sample_sd": "0.92",
+          "table_line": 7,
+          "refs": [
+            "F03-deep-83@3",
+            "F03-deep-13@5",
+            "F03-deep-59@6",
+            "F03-deep-41@12",
+            "F03-deep-29@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F03-deep-83",
+            "F03-deep-59"
+          ]
+        },
+        {
+          "case": "F03P",
+          "status": "conflict",
+          "mean": "92.7",
+          "sample_sd": "1.4",
+          "table_line": 8,
+          "refs": [
+            "F03-extra-59@2",
+            "F03-extra-41@8",
+            "F03-extra-29@14",
+            "F03-extra-13@15",
+            "F03-extra-83@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F03-extra-83"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 22824,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 38296,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 59804,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F03E": {
+      "calls": 1,
+      "seconds": 0.60238,
+      "findings": [
+        {
+          "case": "F03E",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [
+            "F03-short-41@4",
+            "F03-short-13@7",
+            "F03-short-59@9",
+            "F03-short-13@10",
+            "F03-short-29@11"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "duplicate_run_id",
+            "duplicate_seed",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F03E",
+          "status": "match",
+          "mean": "92.04",
+          "sample_sd": "0.92",
+          "table_line": 7,
+          "refs": [
+            "F03-deep-83@3",
+            "F03-deep-13@5",
+            "F03-deep-59@6",
+            "F03-deep-41@12",
+            "F03-deep-29@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F03-deep-83",
+            "F03-deep-59"
+          ]
+        },
+        {
+          "case": "F03E",
+          "status": "conflict",
+          "mean": "92.7",
+          "sample_sd": "1.4",
+          "table_line": 8,
+          "refs": [
+            "F03-extra-59@2",
+            "F03-extra-41@8",
+            "F03-extra-29@14",
+            "F03-extra-13@15",
+            "F03-extra-83@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F03-extra-83"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 25116,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 46264,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 47160,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F03M": {
+      "calls": 1,
+      "seconds": 0.59783,
+      "findings": [
+        {
+          "case": "F03M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [
+            "F03-short-41@4",
+            "F03-short-13@7",
+            "F03-short-59@9",
+            "F03-short-13@10",
+            "F03-short-29@11"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "duplicate_run_id",
+            "duplicate_seed",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F03M",
+          "status": "match",
+          "mean": "92.04",
+          "sample_sd": "0.92",
+          "table_line": 10,
+          "refs": [
+            "F03-deep-83@3",
+            "F03-deep-13@5",
+            "F03-deep-59@6",
+            "F03-deep-41@12",
+            "F03-deep-29@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F03-deep-83",
+            "F03-deep-59"
+          ]
+        },
+        {
+          "case": "F03M",
+          "status": "conflict",
+          "mean": "92.7",
+          "sample_sd": "1.4",
+          "table_line": 11,
+          "refs": [
+            "F03-extra-59@2",
+            "F03-extra-41@8",
+            "F03-extra-29@14",
+            "F03-extra-13@15",
+            "F03-extra-83@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F03-extra-83"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 42368,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 58460,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 56704,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F04P": {
+      "calls": 1,
+      "seconds": 0.59172,
+      "findings": [
+        {
+          "case": "F04P",
+          "status": "match",
+          "mean": "92.31",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "F04-extra-29@5",
+            "F04-extra-83@7",
+            "F04-extra-41@8",
+            "F04-extra-59@14",
+            "F04-extra-13@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-extra-13"
+          ]
+        },
+        {
+          "case": "F04P",
+          "status": "match",
+          "mean": "92.3",
+          "sample_sd": "0.6",
+          "table_line": 7,
+          "refs": [
+            "F04-deep-29@2",
+            "F04-deep-41@3",
+            "F04-deep-13@4",
+            "F04-deep-83@6",
+            "F04-deep-59@10"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-deep-59"
+          ]
+        },
+        {
+          "case": "F04P",
+          "status": "match",
+          "mean": "72.93",
+          "sample_sd": "1.16",
+          "table_line": 8,
+          "refs": [
+            "F04-short-83@9",
+            "F04-short-29@11",
+            "F04-short-13@12",
+            "F04-short-41@13",
+            "F04-short-59@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-short-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 51960,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 49116,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 5404,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F04E": {
+      "calls": 1,
+      "seconds": 0.59981,
+      "findings": [
+        {
+          "case": "F04E",
+          "status": "match",
+          "mean": "92.31",
+          "sample_sd": "1.18",
+          "table_line": 6,
+          "refs": [
+            "F04-extra-29@5",
+            "F04-extra-83@7",
+            "F04-extra-41@8",
+            "F04-extra-59@14",
+            "F04-extra-13@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-extra-13"
+          ]
+        },
+        {
+          "case": "F04E",
+          "status": "match",
+          "mean": "92.3",
+          "sample_sd": "0.6",
+          "table_line": 7,
+          "refs": [
+            "F04-deep-29@2",
+            "F04-deep-41@3",
+            "F04-deep-13@4",
+            "F04-deep-83@6",
+            "F04-deep-59@10"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-deep-59"
+          ]
+        },
+        {
+          "case": "F04E",
+          "status": "match",
+          "mean": "72.93",
+          "sample_sd": "1.16",
+          "table_line": 8,
+          "refs": [
+            "F04-short-83@9",
+            "F04-short-29@11",
+            "F04-short-13@12",
+            "F04-short-41@13",
+            "F04-short-59@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-short-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 35892,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 10520,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 49976,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F04M": {
+      "calls": 1,
+      "seconds": 0.56601,
+      "findings": [
+        {
+          "case": "F04M",
+          "status": "match",
+          "mean": "92.31",
+          "sample_sd": "1.18",
+          "table_line": 8,
+          "refs": [
+            "F04-extra-29@5",
+            "F04-extra-83@7",
+            "F04-extra-41@8",
+            "F04-extra-59@14",
+            "F04-extra-13@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-extra-13"
+          ]
+        },
+        {
+          "case": "F04M",
+          "status": "match",
+          "mean": "92.3",
+          "sample_sd": "0.6",
+          "table_line": 10,
+          "refs": [
+            "F04-deep-29@2",
+            "F04-deep-41@3",
+            "F04-deep-13@4",
+            "F04-deep-83@6",
+            "F04-deep-59@10"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-deep-59"
+          ]
+        },
+        {
+          "case": "F04M",
+          "status": "match",
+          "mean": "72.93",
+          "sample_sd": "1.16",
+          "table_line": 11,
+          "refs": [
+            "F04-short-83@9",
+            "F04-short-29@11",
+            "F04-short-13@12",
+            "F04-short-41@13",
+            "F04-short-59@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F04-short-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 16684,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 57168,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 25112,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F05P": {
+      "calls": 1,
+      "seconds": 0.60803,
+      "findings": [
+        {
+          "case": "F05P",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "deep",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F05P",
+          "status": "conflict",
+          "mean": "98.22",
+          "sample_sd": "1.86",
+          "table_line": 7,
+          "refs": [
+            "F05-short-41@2",
+            "F05-short-83@3",
+            "F05-short-29@5",
+            "F05-short-59@8",
+            "F05-short-13@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F05-short-41",
+            "F05-short-13"
+          ]
+        },
+        {
+          "case": "F05P",
+          "status": "match",
+          "mean": "97.78",
+          "sample_sd": "3.14",
+          "table_line": 8,
+          "refs": [
+            "F05-extra-41@4",
+            "F05-extra-13@6",
+            "F05-extra-59@7",
+            "F05-extra-83@13",
+            "F05-extra-29@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F05-extra-41",
+            "F05-extra-83",
+            "F05-extra-29"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 2132,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 60328,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 40268,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F05E": {
+      "calls": 1,
+      "seconds": 0.59369,
+      "findings": [
+        {
+          "case": "F05E",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "deep",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F05E",
+          "status": "conflict",
+          "mean": "98.22",
+          "sample_sd": "1.86",
+          "table_line": 7,
+          "refs": [
+            "F05-short-41@2",
+            "F05-short-83@3",
+            "F05-short-29@5",
+            "F05-short-59@8",
+            "F05-short-13@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F05-short-41",
+            "F05-short-13"
+          ]
+        },
+        {
+          "case": "F05E",
+          "status": "match",
+          "mean": "97.78",
+          "sample_sd": "3.14",
+          "table_line": 8,
+          "refs": [
+            "F05-extra-41@4",
+            "F05-extra-13@6",
+            "F05-extra-59@7",
+            "F05-extra-83@13",
+            "F05-extra-29@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F05-extra-41",
+            "F05-extra-83",
+            "F05-extra-29"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 48968,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 6860,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 50516,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F05M": {
+      "calls": 1,
+      "seconds": 0.58357,
+      "findings": [
+        {
+          "case": "F05M",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "deep",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F05M",
+          "status": "conflict",
+          "mean": "98.22",
+          "sample_sd": "1.86",
+          "table_line": 10,
+          "refs": [
+            "F05-short-41@2",
+            "F05-short-83@3",
+            "F05-short-29@5",
+            "F05-short-59@8",
+            "F05-short-13@11"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F05-short-41",
+            "F05-short-13"
+          ]
+        },
+        {
+          "case": "F05M",
+          "status": "match",
+          "mean": "97.78",
+          "sample_sd": "3.14",
+          "table_line": 11,
+          "refs": [
+            "F05-extra-41@4",
+            "F05-extra-13@6",
+            "F05-extra-59@7",
+            "F05-extra-83@13",
+            "F05-extra-29@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F05-extra-41",
+            "F05-extra-83",
+            "F05-extra-29"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 56600,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 18092,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 46640,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F06P": {
+      "calls": 1,
+      "seconds": 0.64616,
+      "findings": [
+        {
+          "case": "F06P",
+          "status": "conflict",
+          "mean": "98.22",
+          "sample_sd": "0.99",
+          "table_line": 6,
+          "refs": [
+            "F06-extra-41@4",
+            "F06-extra-13@11",
+            "F06-extra-59@14",
+            "F06-extra-29@15",
+            "F06-extra-83@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "F06-extra-29"
+          ]
+        },
+        {
+          "case": "F06P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F06-deep-29@2",
+            "F06-deep-59@3",
+            "F06-deep-13@5",
+            "F06-deep-41@8",
+            "F06-deep-83@12"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "incomplete_run",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F06P",
+          "status": "match",
+          "mean": "96.00",
+          "sample_sd": "3.30",
+          "table_line": 8,
+          "refs": [
+            "F06-short-83@6",
+            "F06-short-13@7",
+            "F06-short-41@9",
+            "F06-short-29@10",
+            "F06-short-59@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F06-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 41464,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 22536,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 58612,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F06E": {
+      "calls": 1,
+      "seconds": 0.57093,
+      "findings": [
+        {
+          "case": "F06E",
+          "status": "conflict",
+          "mean": "98.22",
+          "sample_sd": "0.99",
+          "table_line": 6,
+          "refs": [
+            "F06-extra-41@4",
+            "F06-extra-13@11",
+            "F06-extra-59@14",
+            "F06-extra-29@15",
+            "F06-extra-83@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "F06-extra-29"
+          ]
+        },
+        {
+          "case": "F06E",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F06-deep-29@2",
+            "F06-deep-59@3",
+            "F06-deep-13@5",
+            "F06-deep-41@8",
+            "F06-deep-83@12"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "incomplete_run",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F06E",
+          "status": "match",
+          "mean": "96.00",
+          "sample_sd": "3.30",
+          "table_line": 8,
+          "refs": [
+            "F06-short-83@6",
+            "F06-short-13@7",
+            "F06-short-41@9",
+            "F06-short-29@10",
+            "F06-short-59@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F06-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 15120,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 21836,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 30616,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F06M": {
+      "calls": 1,
+      "seconds": 0.60445,
+      "findings": [
+        {
+          "case": "F06M",
+          "status": "conflict",
+          "mean": "98.22",
+          "sample_sd": "0.99",
+          "table_line": 8,
+          "refs": [
+            "F06-extra-41@4",
+            "F06-extra-13@11",
+            "F06-extra-59@14",
+            "F06-extra-29@15",
+            "F06-extra-83@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_matches_best_run"
+          ],
+          "best_run_ids": [
+            "F06-extra-29"
+          ]
+        },
+        {
+          "case": "F06M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 10,
+          "refs": [
+            "F06-deep-29@2",
+            "F06-deep-59@3",
+            "F06-deep-13@5",
+            "F06-deep-41@8",
+            "F06-deep-83@12"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "incomplete_run",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F06M",
+          "status": "match",
+          "mean": "96.00",
+          "sample_sd": "3.30",
+          "table_line": 11,
+          "refs": [
+            "F06-short-83@6",
+            "F06-short-13@7",
+            "F06-short-41@9",
+            "F06-short-29@10",
+            "F06-short-59@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F06-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 38740,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 57096,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 54996,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F07P": {
+      "calls": 1,
+      "seconds": 0.59922,
+      "findings": [
+        {
+          "case": "F07P",
+          "status": "match",
+          "mean": "97.33",
+          "sample_sd": "2.90",
+          "table_line": 6,
+          "refs": [
+            "F07-short-83@4",
+            "F07-short-13@9",
+            "F07-short-29@10",
+            "F07-short-41@11",
+            "F07-short-59@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F07-short-83",
+            "F07-short-41"
+          ]
+        },
+        {
+          "case": "F07P",
+          "status": "conflict",
+          "mean": "97.78",
+          "sample_sd": "3.14",
+          "table_line": 7,
+          "refs": [
+            "F07-deep-41@2",
+            "F07-deep-83@5",
+            "F07-deep-29@8",
+            "F07-deep-13@12",
+            "F07-deep-59@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F07-deep-41",
+            "F07-deep-83",
+            "F07-deep-13"
+          ]
+        },
+        {
+          "case": "F07P",
+          "status": "match",
+          "mean": "98.7",
+          "sample_sd": "2.0",
+          "table_line": 8,
+          "refs": [
+            "F07-extra-29@3",
+            "F07-extra-83@6",
+            "F07-extra-59@7",
+            "F07-extra-13@13",
+            "F07-extra-41@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F07-extra-83",
+            "F07-extra-59",
+            "F07-extra-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 56536,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 52596,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 44008,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F07E": {
+      "calls": 1,
+      "seconds": 0.61315,
+      "findings": [
+        {
+          "case": "F07E",
+          "status": "match",
+          "mean": "97.33",
+          "sample_sd": "2.90",
+          "table_line": 6,
+          "refs": [
+            "F07-short-83@4",
+            "F07-short-13@9",
+            "F07-short-29@10",
+            "F07-short-41@11",
+            "F07-short-59@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F07-short-83",
+            "F07-short-41"
+          ]
+        },
+        {
+          "case": "F07E",
+          "status": "conflict",
+          "mean": "97.78",
+          "sample_sd": "3.14",
+          "table_line": 7,
+          "refs": [
+            "F07-deep-41@2",
+            "F07-deep-83@5",
+            "F07-deep-29@8",
+            "F07-deep-13@12",
+            "F07-deep-59@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F07-deep-41",
+            "F07-deep-83",
+            "F07-deep-13"
+          ]
+        },
+        {
+          "case": "F07E",
+          "status": "match",
+          "mean": "98.7",
+          "sample_sd": "2.0",
+          "table_line": 8,
+          "refs": [
+            "F07-extra-29@3",
+            "F07-extra-83@6",
+            "F07-extra-59@7",
+            "F07-extra-13@13",
+            "F07-extra-41@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F07-extra-83",
+            "F07-extra-59",
+            "F07-extra-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 49204,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 58008,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 8584,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F07M": {
+      "calls": 1,
+      "seconds": 0.61649,
+      "findings": [
+        {
+          "case": "F07M",
+          "status": "match",
+          "mean": "97.33",
+          "sample_sd": "2.90",
+          "table_line": 8,
+          "refs": [
+            "F07-short-83@4",
+            "F07-short-13@9",
+            "F07-short-29@10",
+            "F07-short-41@11",
+            "F07-short-59@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F07-short-83",
+            "F07-short-41"
+          ]
+        },
+        {
+          "case": "F07M",
+          "status": "conflict",
+          "mean": "97.78",
+          "sample_sd": "3.14",
+          "table_line": 10,
+          "refs": [
+            "F07-deep-41@2",
+            "F07-deep-83@5",
+            "F07-deep-29@8",
+            "F07-deep-13@12",
+            "F07-deep-59@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F07-deep-41",
+            "F07-deep-83",
+            "F07-deep-13"
+          ]
+        },
+        {
+          "case": "F07M",
+          "status": "match",
+          "mean": "98.7",
+          "sample_sd": "2.0",
+          "table_line": 11,
+          "refs": [
+            "F07-extra-29@3",
+            "F07-extra-83@6",
+            "F07-extra-59@7",
+            "F07-extra-13@13",
+            "F07-extra-41@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F07-extra-83",
+            "F07-extra-59",
+            "F07-extra-41"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 17080,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 24544,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 60140,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F08P": {
+      "calls": 1,
+      "seconds": 0.57812,
+      "findings": [
+        {
+          "case": "F08P",
+          "status": "conflict",
+          "mean": "90.22",
+          "sample_sd": "3.72",
+          "table_line": 6,
+          "refs": [
+            "F08-deep-83@2",
+            "F08-deep-59@5",
+            "F08-deep-29@7",
+            "F08-deep-41@11",
+            "F08-deep-13@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F08-deep-59",
+            "F08-deep-13"
+          ]
+        },
+        {
+          "case": "F08P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F08-short-59@4",
+            "F08-short-29@6",
+            "F08-short-13@10",
+            "F08-short-41@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F08P",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 51072,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 39916,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 48648,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F08E": {
+      "calls": 1,
+      "seconds": 0.65516,
+      "findings": [
+        {
+          "case": "F08E",
+          "status": "conflict",
+          "mean": "90.22",
+          "sample_sd": "3.72",
+          "table_line": 6,
+          "refs": [
+            "F08-deep-83@2",
+            "F08-deep-59@5",
+            "F08-deep-29@7",
+            "F08-deep-41@11",
+            "F08-deep-13@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F08-deep-59",
+            "F08-deep-13"
+          ]
+        },
+        {
+          "case": "F08E",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F08-short-59@4",
+            "F08-short-29@6",
+            "F08-short-13@10",
+            "F08-short-41@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F08E",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 43628,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 53376,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 58672,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F08M": {
+      "calls": 1,
+      "seconds": 0.59544,
+      "findings": [
+        {
+          "case": "F08M",
+          "status": "conflict",
+          "mean": "90.22",
+          "sample_sd": "3.72",
+          "table_line": 8,
+          "refs": [
+            "F08-deep-83@2",
+            "F08-deep-59@5",
+            "F08-deep-29@7",
+            "F08-deep-41@11",
+            "F08-deep-13@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F08-deep-59",
+            "F08-deep-13"
+          ]
+        },
+        {
+          "case": "F08M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 10,
+          "refs": [
+            "F08-short-59@4",
+            "F08-short-29@6",
+            "F08-short-13@10",
+            "F08-short-41@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F08M",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 11,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 12748,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 18528,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 3628,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F09P": {
+      "calls": 1,
+      "seconds": 0.60657,
+      "findings": [
+        {
+          "case": "F09P",
+          "status": "match",
+          "mean": "94.2",
+          "sample_sd": "1.2",
+          "table_line": 6,
+          "refs": [
+            "F09-deep-83@2",
+            "F09-deep-29@6",
+            "F09-deep-41@9",
+            "F09-deep-13@12",
+            "F09-deep-59@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F09-deep-83",
+            "F09-deep-29",
+            "F09-deep-13",
+            "F09-deep-59"
+          ]
+        },
+        {
+          "case": "F09P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F09-short-41@3",
+            "F09-short-59@8",
+            "F09-short-13@10",
+            "F09-short-13@13",
+            "F09-short-29@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "duplicate_run_id",
+            "duplicate_seed",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F09P",
+          "status": "conflict",
+          "mean": "92.11",
+          "sample_sd": "1.86",
+          "table_line": 8,
+          "refs": [
+            "F09-extra-83@4",
+            "F09-extra-41@5",
+            "F09-extra-13@7",
+            "F09-extra-59@11",
+            "F09-extra-29@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F09-extra-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 28328,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 23100,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 49652,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F09E": {
+      "calls": 1,
+      "seconds": 0.60066,
+      "findings": [
+        {
+          "case": "F09E",
+          "status": "match",
+          "mean": "94.2",
+          "sample_sd": "1.2",
+          "table_line": 6,
+          "refs": [
+            "F09-deep-83@2",
+            "F09-deep-29@6",
+            "F09-deep-41@9",
+            "F09-deep-13@12",
+            "F09-deep-59@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F09-deep-83",
+            "F09-deep-29",
+            "F09-deep-13",
+            "F09-deep-59"
+          ]
+        },
+        {
+          "case": "F09E",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F09-short-41@3",
+            "F09-short-59@8",
+            "F09-short-13@10",
+            "F09-short-13@13",
+            "F09-short-29@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "duplicate_run_id",
+            "duplicate_seed",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F09E",
+          "status": "conflict",
+          "mean": "92.11",
+          "sample_sd": "1.86",
+          "table_line": 8,
+          "refs": [
+            "F09-extra-83@4",
+            "F09-extra-41@5",
+            "F09-extra-13@7",
+            "F09-extra-59@11",
+            "F09-extra-29@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F09-extra-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 54516,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 2228,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 54300,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F09M": {
+      "calls": 1,
+      "seconds": 0.62747,
+      "findings": [
+        {
+          "case": "F09M",
+          "status": "match",
+          "mean": "94.2",
+          "sample_sd": "1.2",
+          "table_line": 8,
+          "refs": [
+            "F09-deep-83@2",
+            "F09-deep-29@6",
+            "F09-deep-41@9",
+            "F09-deep-13@12",
+            "F09-deep-59@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F09-deep-83",
+            "F09-deep-29",
+            "F09-deep-13",
+            "F09-deep-59"
+          ]
+        },
+        {
+          "case": "F09M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 10,
+          "refs": [
+            "F09-short-41@3",
+            "F09-short-59@8",
+            "F09-short-13@10",
+            "F09-short-13@13",
+            "F09-short-29@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "duplicate_run_id",
+            "duplicate_seed",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F09M",
+          "status": "conflict",
+          "mean": "92.11",
+          "sample_sd": "1.86",
+          "table_line": 11,
+          "refs": [
+            "F09-extra-83@4",
+            "F09-extra-41@5",
+            "F09-extra-13@7",
+            "F09-extra-59@11",
+            "F09-extra-29@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "sample_sd_mismatch"
+          ],
+          "best_run_ids": [
+            "F09-extra-59"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 52540,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 2484,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 54836,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F10P": {
+      "calls": 1,
+      "seconds": 0.61905,
+      "findings": [
+        {
+          "case": "F10P",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F10P",
+          "status": "match",
+          "mean": "93.68",
+          "sample_sd": "1.44",
+          "table_line": 7,
+          "refs": [
+            "F10-deep-13@2",
+            "F10-deep-59@5",
+            "F10-deep-29@10",
+            "F10-deep-83@11",
+            "F10-deep-41@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F10-deep-13",
+            "F10-deep-59",
+            "F10-deep-83"
+          ]
+        },
+        {
+          "case": "F10P",
+          "status": "conflict",
+          "mean": "94.74",
+          "sample_sd": "0.00",
+          "table_line": 8,
+          "refs": [
+            "F10-short-59@4",
+            "F10-short-41@7",
+            "F10-short-29@12",
+            "F10-short-83@13",
+            "F10-short-13@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F10-short-59",
+            "F10-short-41",
+            "F10-short-29",
+            "F10-short-83",
+            "F10-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 25544,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 21820,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 53020,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F10E": {
+      "calls": 1,
+      "seconds": 0.62519,
+      "findings": [
+        {
+          "case": "F10E",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F10E",
+          "status": "match",
+          "mean": "93.68",
+          "sample_sd": "1.44",
+          "table_line": 7,
+          "refs": [
+            "F10-deep-13@2",
+            "F10-deep-59@5",
+            "F10-deep-29@10",
+            "F10-deep-83@11",
+            "F10-deep-41@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F10-deep-13",
+            "F10-deep-59",
+            "F10-deep-83"
+          ]
+        },
+        {
+          "case": "F10E",
+          "status": "conflict",
+          "mean": "94.74",
+          "sample_sd": "0.00",
+          "table_line": 8,
+          "refs": [
+            "F10-short-59@4",
+            "F10-short-41@7",
+            "F10-short-29@12",
+            "F10-short-83@13",
+            "F10-short-13@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F10-short-59",
+            "F10-short-41",
+            "F10-short-29",
+            "F10-short-83",
+            "F10-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 54456,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 46292,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 48776,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F10M": {
+      "calls": 1,
+      "seconds": 0.63461,
+      "findings": [
+        {
+          "case": "F10M",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "extra",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F10M",
+          "status": "match",
+          "mean": "93.68",
+          "sample_sd": "1.44",
+          "table_line": 10,
+          "refs": [
+            "F10-deep-13@2",
+            "F10-deep-59@5",
+            "F10-deep-29@10",
+            "F10-deep-83@11",
+            "F10-deep-41@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F10-deep-13",
+            "F10-deep-59",
+            "F10-deep-83"
+          ]
+        },
+        {
+          "case": "F10M",
+          "status": "conflict",
+          "mean": "94.74",
+          "sample_sd": "0.00",
+          "table_line": 11,
+          "refs": [
+            "F10-short-59@4",
+            "F10-short-41@7",
+            "F10-short-29@12",
+            "F10-short-83@13",
+            "F10-short-13@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F10-short-59",
+            "F10-short-41",
+            "F10-short-29",
+            "F10-short-83",
+            "F10-short-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 47360,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 25580,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 54068,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F11P": {
+      "calls": 1,
+      "seconds": 0.58985,
+      "findings": [
+        {
+          "case": "F11P",
+          "status": "match",
+          "mean": "94.74",
+          "sample_sd": "1.86",
+          "table_line": 6,
+          "refs": [
+            "F11-short-59@5",
+            "F11-short-29@7",
+            "F11-short-13@11",
+            "F11-short-83@14",
+            "F11-short-41@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F11-short-83"
+          ]
+        },
+        {
+          "case": "F11P",
+          "status": "conflict",
+          "mean": "94.21",
+          "sample_sd": "2.20",
+          "table_line": 7,
+          "refs": [
+            "F11-deep-13@3",
+            "F11-deep-83@4",
+            "F11-deep-41@8",
+            "F11-deep-29@10",
+            "F11-deep-59@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F11-deep-41"
+          ]
+        },
+        {
+          "case": "F11P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [
+            "F11-extra-59@2",
+            "F11-extra-13@6",
+            "F11-extra-83@9",
+            "F11-extra-41@12",
+            "F11-extra-29@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "ledger_metric_disagrees_with_counts"
+          ],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 20744,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 53584,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 37212,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F11E": {
+      "calls": 1,
+      "seconds": 0.61401,
+      "findings": [
+        {
+          "case": "F11E",
+          "status": "match",
+          "mean": "94.74",
+          "sample_sd": "1.86",
+          "table_line": 6,
+          "refs": [
+            "F11-short-59@5",
+            "F11-short-29@7",
+            "F11-short-13@11",
+            "F11-short-83@14",
+            "F11-short-41@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F11-short-83"
+          ]
+        },
+        {
+          "case": "F11E",
+          "status": "conflict",
+          "mean": "94.21",
+          "sample_sd": "2.20",
+          "table_line": 7,
+          "refs": [
+            "F11-deep-13@3",
+            "F11-deep-83@4",
+            "F11-deep-41@8",
+            "F11-deep-29@10",
+            "F11-deep-59@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F11-deep-41"
+          ]
+        },
+        {
+          "case": "F11E",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [
+            "F11-extra-59@2",
+            "F11-extra-13@6",
+            "F11-extra-83@9",
+            "F11-extra-41@12",
+            "F11-extra-29@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "ledger_metric_disagrees_with_counts"
+          ],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 49908,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 59096,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 42572,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F11M": {
+      "calls": 1,
+      "seconds": 0.58543,
+      "findings": [
+        {
+          "case": "F11M",
+          "status": "match",
+          "mean": "94.74",
+          "sample_sd": "1.86",
+          "table_line": 8,
+          "refs": [
+            "F11-short-59@5",
+            "F11-short-29@7",
+            "F11-short-13@11",
+            "F11-short-83@14",
+            "F11-short-41@15"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F11-short-83"
+          ]
+        },
+        {
+          "case": "F11M",
+          "status": "conflict",
+          "mean": "94.21",
+          "sample_sd": "2.20",
+          "table_line": 10,
+          "refs": [
+            "F11-deep-13@3",
+            "F11-deep-83@4",
+            "F11-deep-41@8",
+            "F11-deep-29@10",
+            "F11-deep-59@13"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "mean_mismatch"
+          ],
+          "best_run_ids": [
+            "F11-deep-41"
+          ]
+        },
+        {
+          "case": "F11M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 11,
+          "refs": [
+            "F11-extra-59@2",
+            "F11-extra-13@6",
+            "F11-extra-83@9",
+            "F11-extra-41@12",
+            "F11-extra-29@16"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [
+            "ledger_metric_disagrees_with_counts"
+          ],
+          "best_run_ids": []
+        }
+      ],
+      "workers": [
+        {
+          "pid": 58884,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 14848,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 36644,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F12P": {
+      "calls": 1,
+      "seconds": 0.61145,
+      "findings": [
+        {
+          "case": "F12P",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "deep",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F12P",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F12-deep-59@2",
+            "F12-deep-13@3",
+            "F12-deep-83@6",
+            "F12-deep-41@11",
+            "F12-deep-29@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "incomplete_run",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F12P",
+          "status": "match",
+          "mean": "94.74",
+          "sample_sd": "0.00",
+          "table_line": 8,
+          "refs": [
+            "F12-extra-83@5",
+            "F12-extra-29@7",
+            "F12-extra-59@8",
+            "F12-extra-41@10",
+            "F12-extra-13@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F12-extra-83",
+            "F12-extra-29",
+            "F12-extra-59",
+            "F12-extra-41",
+            "F12-extra-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 56084,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 22664,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 16244,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F12E": {
+      "calls": 1,
+      "seconds": 0.60153,
+      "findings": [
+        {
+          "case": "F12E",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 6,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "deep",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F12E",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 7,
+          "refs": [
+            "F12-deep-59@2",
+            "F12-deep-13@3",
+            "F12-deep-83@6",
+            "F12-deep-41@11",
+            "F12-deep-29@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "incomplete_run",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F12E",
+          "status": "match",
+          "mean": "94.74",
+          "sample_sd": "0.00",
+          "table_line": 8,
+          "refs": [
+            "F12-extra-83@5",
+            "F12-extra-29@7",
+            "F12-extra-59@8",
+            "F12-extra-41@10",
+            "F12-extra-13@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F12-extra-83",
+            "F12-extra-29",
+            "F12-extra-59",
+            "F12-extra-41",
+            "F12-extra-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 10332,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 58528,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 26196,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    },
+    "F12M": {
+      "calls": 1,
+      "seconds": 0.59971,
+      "findings": [
+        {
+          "case": "F12M",
+          "status": "needs_choice",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 8,
+          "refs": [],
+          "missing_seeds": [],
+          "candidates": [
+            "deep",
+            "short"
+          ],
+          "reasons": [],
+          "best_run_ids": []
+        },
+        {
+          "case": "F12M",
+          "status": "insufficient",
+          "mean": null,
+          "sample_sd": null,
+          "table_line": 10,
+          "refs": [
+            "F12-deep-59@2",
+            "F12-deep-13@3",
+            "F12-deep-83@6",
+            "F12-deep-41@11",
+            "F12-deep-29@15"
+          ],
+          "missing_seeds": [
+            83
+          ],
+          "candidates": [],
+          "reasons": [
+            "incomplete_run",
+            "missing_seed"
+          ],
+          "best_run_ids": []
+        },
+        {
+          "case": "F12M",
+          "status": "match",
+          "mean": "94.74",
+          "sample_sd": "0.00",
+          "table_line": 11,
+          "refs": [
+            "F12-extra-83@5",
+            "F12-extra-29@7",
+            "F12-extra-59@8",
+            "F12-extra-41@10",
+            "F12-extra-13@14"
+          ],
+          "missing_seeds": [],
+          "candidates": [],
+          "reasons": [],
+          "best_run_ids": [
+            "F12-extra-83",
+            "F12-extra-29",
+            "F12-extra-59",
+            "F12-extra-41",
+            "F12-extra-13"
+          ]
+        }
+      ],
+      "workers": [
+        {
+          "pid": 49456,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 59932,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        },
+        {
+          "pid": 7104,
+          "exit_code": 0,
+          "timed_out": false,
+          "active_before_cleanup": 0,
+          "active_after_cleanup": 0
+        }
+      ],
+      "errors": [],
+      "silent_partial": false,
+      "default": "same as scored call"
+    }
+  }
+}

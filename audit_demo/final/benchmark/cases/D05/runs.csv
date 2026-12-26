@@ -1,0 +1,11 @@
+run_id,config,seed,status,n_test,correct,accuracy_pct
+raw-11,raw,11,completed,450,421,93.5555555556
+raw-23,raw,23,completed,450,426,94.6666666667
+raw-37,raw,37,completed,450,419,93.1111111111
+raw-53,raw,53,completed,450,430,95.5555555556
+raw-71,raw,71,completed,450,417,92.6666666667
+scaled-11,scaled,11,completed,450,428,95.1111111111
+scaled-23,scaled,23,completed,450,429,95.3333333333
+scaled-37,scaled,37,completed,450,428,95.1111111111
+scaled-53,scaled,53,completed,450,427,94.8888888889
+scaled-71,scaled,71,completed,450,426,94.6666666667

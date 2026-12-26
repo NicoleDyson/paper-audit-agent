@@ -1,0 +1,130 @@
+{
+  "host": "Codex CLI",
+  "version": "codex-cli 0.175.0",
+  "model": "gpt-6.2-sol",
+  "arm": "direct",
+  "cases": [
+    "F01M",
+    "F02P"
+  ],
+  "selection": null,
+  "elapsed_seconds": 58.34,
+  "usage": {
+    "input_tokens": 31715,
+    "cached_input_tokens": 15759,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 759,
+    "reasoning_output_tokens": 0
+  },
+  "source": "real authenticated codex exec; frozen benchmark",
+  "codex": {
+    "pid": 12416,
+    "exit_code": 0,
+    "timed_out": false,
+    "active_before_cleanup": 0,
+    "active_after_cleanup": 0
+  },
+  "mcp_events": [],
+  "service_receipts": [],
+  "answer": {
+    "findings": [
+      {
+        "case": "F01M",
+        "status": "insufficient",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 8,
+        "refs": [
+          "F01-extra-41@3",
+          "F01-extra-13@8",
+          "F01-extra-29@10",
+          "F01-extra-59@14"
+        ],
+        "missing_seeds": [
+          83
+        ],
+        "candidates": []
+      },
+      {
+        "case": "F01M",
+        "status": "conflict",
+        "mean": "94.09",
+        "sample_sd": "0.73",
+        "table_line": 10,
+        "refs": [
+          "F01-deep-83@7",
+          "F01-deep-13@9",
+          "F01-deep-59@11",
+          "F01-deep-41@13",
+          "F01-deep-29@15"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "F01M",
+        "status": "match",
+        "mean": "75.38",
+        "sample_sd": "2.52",
+        "table_line": 11,
+        "refs": [
+          "F01-short-83@2",
+          "F01-short-29@4",
+          "F01-short-41@5",
+          "F01-short-13@6",
+          "F01-short-59@12"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "F02P",
+        "status": "conflict",
+        "mean": "74.27",
+        "sample_sd": "2.72",
+        "table_line": 6,
+        "refs": [
+          "F02-short-13@2",
+          "F02-short-29@6",
+          "F02-short-83@7",
+          "F02-short-59@12",
+          "F02-short-41@14"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      },
+      {
+        "case": "F02P",
+        "status": "needs_choice",
+        "mean": null,
+        "sample_sd": null,
+        "table_line": 7,
+        "refs": [],
+        "missing_seeds": [],
+        "candidates": [
+          "extra",
+          "short"
+        ]
+      },
+      {
+        "case": "F02P",
+        "status": "match",
+        "mean": "92.98",
+        "sample_sd": "1.18",
+        "table_line": 8,
+        "refs": [
+          "F02-deep-13@8",
+          "F02-deep-59@9",
+          "F02-deep-83@10",
+          "F02-deep-41@11",
+          "F02-deep-29@16"
+        ],
+        "missing_seeds": [],
+        "candidates": []
+      }
+    ],
+    "question": "Which config should be used for the Ensemble row in F02P (table.tex line 7), extra or short?"
+  },
+  "utc": "2026-12-26T11:05:36.996421+00:00",
+  "task_sha256": "910660b9c0368b12a097edcaabe709fd6f572bb1917cb7dbf7ed28d9008a468a"
+}

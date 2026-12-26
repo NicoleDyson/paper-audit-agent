@@ -1,0 +1,155 @@
+{
+  "sklearn": "1.7.2",
+  "numpy": "2.2.6",
+  "stratified": true,
+  "test_size": 0.25,
+  "seeds": [
+    13,
+    29,
+    41,
+    59,
+    83
+  ],
+  "n_estimators": 7,
+  "estimators": {
+    "short": "RandomForest depth 3",
+    "deep": "RandomForest depth 8",
+    "extra": "ExtraTrees depth 8"
+  },
+  "fit_count": 180,
+  "prediction_count": 31980,
+  "splits": {
+    "F01": {
+      "source": "load_digits",
+      "split_seed": 3100,
+      "n_train": 1347,
+      "n_test": 450,
+      "interventions": {
+        "short": "ok",
+        "deep": "best",
+        "extra": "omit"
+      }
+    },
+    "F02": {
+      "source": "load_digits",
+      "split_seed": 3101,
+      "n_train": 1347,
+      "n_test": 450,
+      "interventions": {
+        "short": "sd",
+        "deep": "ok",
+        "extra": "choice"
+      }
+    },
+    "F03": {
+      "source": "load_digits",
+      "split_seed": 3102,
+      "n_train": 1347,
+      "n_test": 450,
+      "interventions": {
+        "short": "repeat",
+        "deep": "ok",
+        "extra": "offset"
+      }
+    },
+    "F04": {
+      "source": "load_digits",
+      "split_seed": 3103,
+      "n_train": 1347,
+      "n_test": 450,
+      "interventions": {
+        "short": "ok",
+        "deep": "ok",
+        "extra": "ok"
+      }
+    },
+    "F05": {
+      "source": "load_wine",
+      "split_seed": 3104,
+      "n_train": 133,
+      "n_test": 45,
+      "interventions": {
+        "short": "sd",
+        "deep": "choice",
+        "extra": "ok"
+      }
+    },
+    "F06": {
+      "source": "load_wine",
+      "split_seed": 3105,
+      "n_train": 133,
+      "n_test": 45,
+      "interventions": {
+        "short": "ok",
+        "deep": "oom",
+        "extra": "best"
+      }
+    },
+    "F07": {
+      "source": "load_wine",
+      "split_seed": 3106,
+      "n_train": 133,
+      "n_test": 45,
+      "interventions": {
+        "short": "ok",
+        "deep": "offset",
+        "extra": "ok"
+      }
+    },
+    "F08": {
+      "source": "load_wine",
+      "split_seed": 3107,
+      "n_train": 133,
+      "n_test": 45,
+      "interventions": {
+        "short": "omit",
+        "deep": "sd",
+        "extra": "choice"
+      }
+    },
+    "F09": {
+      "source": "load_iris",
+      "split_seed": 3108,
+      "n_train": 112,
+      "n_test": 38,
+      "interventions": {
+        "short": "repeat",
+        "deep": "ok",
+        "extra": "sd"
+      }
+    },
+    "F10": {
+      "source": "load_iris",
+      "split_seed": 3109,
+      "n_train": 112,
+      "n_test": 38,
+      "interventions": {
+        "short": "best",
+        "deep": "ok",
+        "extra": "choice"
+      }
+    },
+    "F11": {
+      "source": "load_iris",
+      "split_seed": 3110,
+      "n_train": 112,
+      "n_test": 38,
+      "interventions": {
+        "short": "ok",
+        "deep": "offset",
+        "extra": "corrupt"
+      }
+    },
+    "F12": {
+      "source": "load_iris",
+      "split_seed": 3111,
+      "n_train": 112,
+      "n_test": 38,
+      "interventions": {
+        "short": "choice",
+        "deep": "oom",
+        "extra": "ok"
+      }
+    }
+  }
+}
